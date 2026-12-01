@@ -1,0 +1,10 @@
+{
+ "creacion":    {"archivo": "Michelangelo - Creation of Adam (cropped).jpg", "fx": 0.5, "fy": 0.45, "credito": "Miguel Ángel, La creación de Adán (c. 1512) · dominio público"},
+ "trinidad":    {"archivo": "Andrey Rublev - Св. Троица - Google Art Project.jpg", "fx": 0.5, "fy": 0.42, "credito": "Andréi Rubliov, La Trinidad (c. 1425) · dominio público"},
+ "pentecostes": {"archivo": "Pentecostés (El Greco, 1597).jpg", "fx": 0.5, "fy": 0.3, "credito": "El Greco, Pentecostés (c. 1600) · dominio público"},
+ "jeronimo":    {"archivo": "Saint Jerome Writing-Caravaggio (1605-6).jpg", "fx": 0.62, "fy": 0.42, "credito": "Caravaggio, San Jerónimo escribiendo (c. 1606) · dominio público"},
+ "sacramentos": {"archivo": "Seven Sacraments Rogier.jpg", "fx": 0.5, "fy": 0.5, "credito": "Rogier van der Weyden, Los siete sacramentos (c. 1445) · dominio público"},
+ "prodigo":     {"archivo": "Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg", "fx": 0.38, "fy": 0.5, "credito": "Rembrandt, El regreso del hijo pródigo (c. 1668) · dominio público"},
+ "moises":      {"archivo": "Rembrandt - Moses with the Ten Commandments - Google Art Project.jpg", "fx": 0.5, "fy": 0.38, "credito": "Rembrandt, Moisés con las Tablas de la Ley (1659) · dominio público"},
+ "angelus":     {"archivo": "Jean-François Millet (II) 001.jpg", "fx": 0.5, "fy": 0.55, "credito": "Jean-François Millet, El Ángelus (1859) · dominio público"}
+}

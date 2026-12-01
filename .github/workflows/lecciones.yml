@@ -1,0 +1,21 @@
+name: Imágenes de las lecciones
+# Baja de Wikimedia Commons las pinturas de las lecciones de «Ven y verás» a assets/lec/.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['.github/workflows/lecciones.yml','tareas/lecciones.py','tareas/lecciones.json']
+permissions:
+  contents: write
+concurrency: lecciones
+jobs:
+  lecciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - run: python3 tareas/lecciones.py
+      - run: |
+          git config user.name "Recursos"; git config user.email "actions@users.noreply.github.com"
+          git add -A assets/lec && (git diff --cached --quiet || (git commit -m "Imágenes de las lecciones" && git pull --rebase && git push))
