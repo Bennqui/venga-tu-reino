@@ -807,6 +807,43 @@ details.mini>summary{padding:6px 2px 6px 0}
 .ph .kick{align-items:flex-start}.ph .kick .dot{margin-top:.3em;flex:none}
 .resp .pos{max-width:42%}
 .sil .seg{gap:2px;padding:4px 0}.sil .seg button{padding:6px 9px;font-size:.88rem}
+/* ===== Diseño 5 (dic 2026): más fácil para quien llega por primera vez ===== */
+/* «Empieza aquí» en Hoy */
+.d5k{display:flex;align-items:center;gap:8px;margin:18px 2px 6px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600}
+.d5k::before{content:"";width:18px;height:2px;border-radius:2px;background:var(--red)}
+/* Tarjetas de imagen que llevan a cada sección */
+.d5g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 4px}
+.d5g .art{margin:0;min-height:172px;border-radius:18px}
+.d5g .art .at{left:12px;right:12px;bottom:12px}
+.d5g .art .at b{font-size:1.12rem;display:block}
+.d5g .art .at b::after{content:" →";font-family:var(--fb);font-size:.95rem;opacity:.9;white-space:nowrap}
+.d5g .art .at span{font-size:.78rem}
+.d5g .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 20%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.85) 100%);pointer-events:none}
+.d5g .art .at{z-index:2}
+.d5h{margin:22px 2px 2px;font-size:1.15rem}
+.d5s{margin:0 2px 6px;font-size:.86rem;color:var(--mut)}
+/* Una frase que explica cada pestaña */
+.d5d{margin:4px 2px 12px;padding:2px 0 2px 12px;border-left:3px solid var(--red);font-size:.92rem;line-height:1.45;color:var(--ink)}
+/* Palabras de la fe que se explican al tocarlas */
+.d5t{all:unset;cursor:pointer;color:inherit;text-decoration:underline dotted;text-decoration-color:var(--red);text-decoration-thickness:1.5px;text-underline-offset:3px;-webkit-tap-highlight-color:transparent}
+.d5t:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:3px}
+#d5pop{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:60;max-width:520px;margin:0 auto;background:var(--card,#fff);color:var(--ink);border-radius:18px;padding:16px 18px 14px;box-shadow:0 12px 40px rgba(0,0,0,.22);border:1px solid var(--line)}
+#d5pop b{display:block;font-size:1.05rem;margin:0 0 4px;color:var(--red)}
+#d5pop p{margin:0 0 10px;line-height:1.5}
+#d5pop .row{margin:0;gap:8px}
+#d5pop .btn{min-height:44px}
+/* Bienvenida nueva */
+#bienv .d5l{list-style:none;padding:0;margin:6px 0 4px;text-align:left}
+#bienv .d5l li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);line-height:1.35}
+#bienv .d5l li:last-child{border-bottom:0}
+#bienv .d5l b{min-width:84px;color:var(--red)}
+#bienv .fzrow{justify-content:center;margin:10px 0 4px}
+/* Accesibilidad: áreas de toque de al menos 44 px */
+.seg button{min-height:44px}
+details.mini>summary{min-height:44px}
+.lk{min-height:44px;display:inline-flex;align-items:center}
+.d5big{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;padding:12px 14px;border-radius:14px;background:var(--soft)}
+.d5big .btn{min-height:44px;padding:8px 16px}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -2981,6 +3018,130 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d3]');if(!
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const b=$('#busq');if(b&&!b.hidden)D3.cerrarBusq()}});
 if(!store.get('bienv',0))setTimeout(()=>{if(!ajAbierto())D3.bienv(0)},900);
 VIEWS.hoy=viewHoy;VIEWS.apr=viewApr;
+/* ===== Diseño 5 (dic 2026): más fácil para quien llega por primera vez =====
+   1. Bienvenida nueva (qué es la app, las 5 pestañas, por dónde empezar, letra a tu medida).
+   2. Hoy: «Empieza aquí» y tarjetas de imagen que llevan a cada sección.
+   3. Una frase que explica cada pestaña.
+   4. Palabras de la fe subrayadas con puntos: al tocarlas, se explican.
+   5. Letra más grande a la vista y áreas de toque de 44 px.
+   Versión anterior: rama `antes-facil`. */
+const D5={};
+/* --- 1. Bienvenida --- */
+D5.fzRow=()=>{const fz=store.get('fz',1),i=FZ.indexOf(fz);return '<div class="fzrow"><button class="btn ghost" data-d5="fz" data-v="-1" aria-label="Letra más pequeña"'+(i<=0?' disabled':'')+'>A−</button><span class="v">'+(fz===1?'Normal':Math.round(fz*100)+' %')+'</span><button class="btn ghost" data-d5="fz" data-v="1" aria-label="Letra más grande"'+(i>=FZ.length-1?' disabled':'')+'>A+</button></div>'};
+D3.BV=[
+ {a:D3.BV[2].a,t:'Bienvenido',d:'Venga tu Reino te acompaña a acercarte a Dios cada día: el Evangelio, la Misa y la oración, explicados con sencillez. No necesitas saber nada antes.'},
+ {a:CIERRES.apr.a,t:'Cinco pestañas, abajo',h:()=>'<ul class="d5l"><li><b>Hoy</b><span>Lo de cada día. Empieza siempre aquí.</span></li><li><b>Encuentro</b><span>Tu reunión semanal del Regnum Christi.</span></li><li><b>Misa</b><span>Qué decir y qué hacer en cada parte.</span></li><li><b>Orar</b><span>Rosario y oraciones, paso a paso.</span></li><li><b>Aprender</b><span>La fe explicada: personas, Catecismo, palabras.</span></li></ul>'},
+ {a:CIERRES.dia.a,t:'Empieza por Hoy',d:'Toca el botón rojo «Empieza aquí» para orar con el Evangelio. Las imágenes de abajo te llevan a las demás secciones. Si ves una palabra subrayada con puntos, tócala: te explica qué significa.'},
+ {a:CIERRES.orar.a,t:'A tu medida',h:()=>'<p>Elige el tamaño de letra que te sea cómodo. Puedes cambiarlo después con el botón «Aa» de arriba, y buscar cualquier oración con la lupa.</p>'+D5.fzRow()}
+];
+D3.bienv=i=>{i=i||0;let e=$('#bienv');if(!e){document.body.insertAdjacentHTML('beforeend','<div id="bienv" role="dialog" aria-modal="true" aria-label="Bienvenida"></div>');e=$('#bienv')}
+  const S=D3.BV[i],last=i===D3.BV.length-1;e.hidden=false;document.documentElement.classList.add('noscroll');
+  e.innerHTML='<div class="bvin"><div class="kk">Venga tu Reino · '+(i+1)+' de '+D3.BV.length+'</div><svg class="ca" viewBox="0 0 120 124" aria-hidden="true">'+S.a+'</svg><h2>'+esc(S.t)+'</h2>'+(S.h?S.h():'<p>'+esc(S.d)+'</p>')+'<div class="dots">'+D3.BV.map((x,j)=>'<i class="'+(j===i?'on':'')+'"></i>').join('')+'</div><div class="row">'+(i>0?'<button class="btn ghost" data-d3="bvn" data-v="'+(i-1)+'">‹ Atrás</button>':'<button class="btn ghost" data-d3="bvx">Saltar</button>')+'<button class="btn" data-d3="bvn" data-v="'+(i+1)+'">'+(last?'Empezar':'Siguiente ›')+'</button></div></div>';
+  D5.bvI=i;requestAnimationFrame(()=>e.querySelector('.bvin').classList.add('vis'))};
+const bienvFin0=D3.bienvFin;D3.bienvFin=()=>{store.set('bienv2',1);bienvFin0()};
+/* Quien ya vio la bienvenida anterior ve la nueva una sola vez */
+if(store.get('bienv',0)&&!store.get('bienv2',0))setTimeout(()=>{if(!ajAbierto())D3.bienv(0)},900);
+
+/* --- 2. Hoy: «Empieza aquí» y tarjetas que llevan a cada sección --- */
+D5.CARDS=[
+ ['cena','La Misa','Vive la Misa','Qué decir y hacer en cada parte','misa','vivo'],
+ ['virgen','Orar','Reza el Rosario','Guiado, unos 20 minutos','orar','ros'],
+ ['plaza','Encuentro','Descubre el Encuentro','Qué es y cómo vivirlo','enc','guia'],
+ ['basilica','Aprender','Conoce tu Iglesia','Una persona y un hecho de hoy','apr','con']
+];
+D5.ALT=['inmaculada','corazon','resurreccion','getsemani','pieta'];
+const viewHoy5=viewHoy;
+viewHoy=function(){let h=viewHoy5.apply(this,arguments);
+  const dk=state.shareCard&&state.shareCard.k,used=[dk];
+  const cards=D5.CARDS.map(c=>{let k=c[0];if(used.includes(k))k=D5.ALT.find(x=>!used.includes(x)&&x!==dk)||k;used.push(k);return artCard(k,c[1],c[2],c[3],'data-act="go" data-v="'+c[4]+'" data-s="'+c[5]+'"')}).join('');
+  const grid='<h2 class="sec d5h">Explora la app</h2><p class="d5s">Toca una imagen para ir a esa sección.</p><div class="d5g">'+cards+'</div>';
+  const a='<div class="row"><button class="btn big" data-act="pray">';
+  const k=h.indexOf(a);
+  if(k>=0){
+    h=h.slice(0,k)+'<div class="d5k">Empieza aquí</div>'+h.slice(k);
+    h=h.replace('>Orar con el Evangelio de hoy</button>','>Ora con el Evangelio · 5 min</button>');
+    const s=h.indexOf('data-act="share"',k),e=s<0?-1:h.indexOf('</button></div>',s);
+    if(e>0)h=h.slice(0,e+15)+grid+h.slice(e+15);else h+=grid;
+  }else h+=grid;
+  return h};
+
+/* --- 3. Una frase que explica cada pestaña --- */
+D5.DESC={
+ enc:'La reunión semanal de tu equipo del Regnum Christi. Aquí la preparas y la vives, paso a paso, con el Evangelio del día.',
+ apo:'Tu meditación del día, la dirección espiritual y tu apostolado: llevar a Cristo a los demás.',
+ misa:'Qué se dice y qué se hace en cada parte de la Misa, para seguirla y participar más. «Paso a paso» te acompaña en vivo.',
+ orar:'Oraciones, el Rosario guiado, la Adoración al Santísimo y más. Todo explicado paso a paso.',
+ dia:'Tu rutina con Dios: lo que vas cumpliendo, el examen de la noche, la confesión y tu cuaderno.',
+ apr:'La fe explicada: personas y hechos de la Iglesia, el Catecismo, el año litúrgico y el significado de las palabras.'
+};
+VIEWS.hoy=viewHoy;
+['enc','apo','misa','orar','dia','apr'].forEach(t=>{const f=VIEWS[t];if(!f)return;
+  VIEWS[t]=function(){const h=f.apply(this,arguments);if(document.documentElement.classList.contains('zen'))return h;return '<p class="d5d">'+esc(D5.DESC[t])+'</p>'+h}});
+
+/* --- 4. Palabras de la fe: subrayadas con puntos, se explican al tocarlas --- */
+D5.PAL=[
+ ['Encuentro','Reunión semanal de un equipo del Regnum Christi: se medita el Evangelio del día, se comparte la vida a su luz y se toma un propósito para la semana.'],
+ ['Regnum Christi','Movimiento de la Iglesia Católica formado por laicos, consagrados y sacerdotes (los Legionarios de Cristo) que buscan vivir el amor de Cristo y llevarlo a los demás. Su lema es «¡Venga tu Reino!».'],
+ ['Evangelio','Los cuatro libros (Mateo, Marcos, Lucas y Juan) que narran la vida y las palabras de Jesús. En cada Misa se proclama un pasaje.'],
+ ['novena','Oración que se reza nueve días seguidos para prepararse a una fiesta o pedir una gracia, como los apóstoles que oraron con María esperando al Espíritu Santo.'],
+ ['tiempo litúrgico','Cada etapa del año de la Iglesia: Adviento, Navidad, Cuaresma, Pascua y Tiempo Ordinario. Cada una tiene su sentido y su color.'],
+ ['Color de hoy','El color de las vestiduras del sacerdote: verde en el Tiempo Ordinario; morado en Adviento y Cuaresma; blanco en Navidad, Pascua y fiestas de Jesús, de la Virgen y de santos no mártires; rojo en la Pasión, Pentecostés, apóstoles y mártires; rosa en dos domingos del año.'],
+ ['Adviento','Las cuatro semanas antes de Navidad: tiempo de preparar el corazón y esperar con alegría la venida de Jesús. Su color es el morado.'],
+ ['Cuaresma','Los cuarenta días de preparación para la Pascua, con oración, ayuno y limosna. Empieza el Miércoles de Ceniza.'],
+ ['Pascua','La fiesta de la Resurrección de Jesús, la más grande del año. El tiempo de Pascua dura cincuenta días, hasta Pentecostés.'],
+ ['ciclo','Las lecturas de los domingos se reparten en tres años (ciclos A, B y C); las de entre semana del Tiempo Ordinario, en años pares e impares. Así, en pocos años se escucha buena parte de la Biblia.'],
+ ['Ángelus','Oración a mediodía que recuerda que el Hijo de Dios se hizo hombre en el seno de María. En el tiempo de Pascua se reza en su lugar el Regina Coeli.'],
+ ['Regina Coeli','Oración a la Virgen que sustituye al Ángelus durante el tiempo de Pascua; celebra la alegría de la Resurrección.'],
+ ['Rosario','Oración a María en la que se meditan los misterios de la vida de Jesús mientras se rezan Avemarías en grupos de diez, llamados decenas.'],
+ ['misterios','Momentos de la vida de Jesús y de María que se meditan en el Rosario: gozosos, luminosos, dolorosos y gloriosos.'],
+ ['decena','Un Padre Nuestro, diez Avemarías y un Gloria, mientras se medita un misterio. El Rosario completo tiene cinco decenas.'],
+ ['Santísimo','Jesús presente en la Eucaristía, que se guarda en el sagrario. «Visitar al Santísimo» es ir a acompañarlo un rato en una iglesia.'],
+ ['Adoración','Un tiempo de oración ante Jesús en la Eucaristía, en el sagrario o expuesto en la custodia.'],
+ ['Hora Santa','Una hora de oración ante el Santísimo, acompañando a Jesús como Él lo pidió a sus apóstoles en Getsemaní.'],
+ ['Liturgia de las Horas','La oración oficial de la Iglesia a lo largo del día (Laudes en la mañana, Vísperas en la tarde, Completas en la noche y otras), con salmos y lecturas.'],
+ ['Completas','La última oración del día en la Liturgia de las Horas, antes de dormir.'],
+ ['examen','El examen de conciencia: repasar el día con Dios, agradecer lo bueno, reconocer las faltas, pedir perdón y proponerse mejorar.'],
+ ['Confesión','El sacramento de la Reconciliación: el sacerdote, en nombre de Cristo, perdona los pecados de quien se arrepiente y los confiesa.'],
+ ['Catecismo','El Catecismo de la Iglesia Católica: libro que explica de forma ordenada lo que la Iglesia cree, celebra, vive y ora.'],
+ ['apostolado','Todo lo que haces para acercar a otros a Cristo: servir, enseñar, acompañar y dar testimonio con tu vida.'],
+ ['dirección espiritual','Conversación periódica con un sacerdote, un consagrado o un laico preparado que te acompaña en tu vida de fe.'],
+ ['ofrecimiento de obras','Oración de la mañana para ofrecerle a Dios todo lo que harás en el día.'],
+ ['custodia','Pieza de orfebrería, a menudo en forma de sol, en la que se expone la Hostia consagrada para adorarla.'],
+ ['Intención del Papa','El tema por el que el Papa pide rezar cada mes, a través de su Red Mundial de Oración.'],
+ ['solemnidad','El grado más alto de las celebraciones de la Iglesia, como Navidad, Pascua o la Inmaculada Concepción. Le siguen las fiestas y las memorias.'],
+ ['Santo del día','El santo o la santa que la Iglesia recuerda hoy: alguien que vivió el Evangelio y nos acompaña con su ejemplo y su oración.']
+].concat(ENC_GLOS.map(g=>[g[0],g[1]]),GLOS.filter(g=>!/^(Misa|Amén|Credo)$/.test(g.t)).map(g=>[g.t.replace(/\s*\(.*\)$/,''),g.d]));
+{const vis={};D5.PAL=D5.PAL.filter(p=>{const k=sinT(p[0]);if(vis[k])return false;vis[k]=1;return true}).sort((a,b)=>b[0].length-a[0].length)}
+D5.RX=D5.PAL.map(p=>new RegExp('(^|[^\\p{L}\\p{N}])('+p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\p{L}\\p{N}])','iu'));
+D5.NO='button,a,summary,h1,h2,h3,h4,label,input,select,textarea,option,.prayer,.oini,.art,.rbar,.story,.cierre,.ph,pre,.d5t,.seg,blockquote,figure,.d5d,.d5s,.zenbar,.say,.week,.streak,.pick,.beads,.kk,.lbl';
+D5.palabras=()=>{const m=$('#main');if(!m||document.documentElement.classList.contains('zen'))return;
+  const usadas=new Set(),W=document.createTreeWalker(m,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.trim().length<3||!n.parentElement||n.parentElement.closest(D5.NO)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodos=[];let n;while((n=W.nextNode())&&nodos.length<600)nodos.push(n);
+  let hechos=0;
+  for(const t of nodos){if(hechos>=24)break;
+    for(let i=0;i<D5.PAL.length;i++){if(usadas.has(i))continue;const r=D5.RX[i].exec(t.nodeValue);if(!r)continue;
+      const ini=r.index+r[1].length,fin=ini+r[2].length,txt=t.nodeValue;
+      const b=document.createElement('button');b.className='d5t';b.dataset.d5='t';b.dataset.v=i;b.textContent=txt.slice(ini,fin);b.setAttribute('aria-label',txt.slice(ini,fin)+': ver qué significa');
+      const f=document.createDocumentFragment();f.append(txt.slice(0,ini),b);const resto=document.createTextNode(txt.slice(fin));f.append(resto);
+      t.parentNode.replaceChild(f,t);usadas.add(i);hechos++;nodos.push(resto);break}}
+};
+D5.pop=i=>{const p=D5.PAL[i];if(!p)return;let e=$('#d5pop');if(!e){document.body.insertAdjacentHTML('beforeend','<div id="d5pop" role="dialog" aria-live="polite"></div>');e=$('#d5pop')}
+  e.innerHTML='<b>'+esc(cap(p[0]))+'</b><p>'+esc(p[1])+'</p><div class="row"><button class="btn" data-d5="px">Entendido</button><button class="btn ghost" data-d5="glos">Más palabras</button></div>';e.hidden=false;e.querySelector('.btn').focus({preventScroll:true})};
+D5.popX=()=>{const e=$('#d5pop');if(e)e.hidden=true};
+const decorate5=decorate;
+decorate=function(){decorate5.apply(this,arguments);D5.popX();try{D5.palabras()}catch(e){}
+  /* --- 5. Letra a la vista en Aprender › Glosario y en Mi día --- */
+  const m=$('#main');if(m&&((state.tab==='apr'&&state.sub.apr==='glos')||state.tab==='dia')&&!m.querySelector('.d5big')){const d=m.querySelector('.d5d');if(d)d.insertAdjacentHTML('afterend','<div class="d5big"><span class="small">¿Te cuesta leer? Agranda la letra</span><button class="btn ghost" data-act="aa">Aa</button></div>')}};
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d5]');
+  if(!b){const p=$('#d5pop');if(p&&!p.hidden&&!e.target.closest('#d5pop'))D5.popX();return}
+  const a=b.dataset.d5,v=b.dataset.v;
+  if(a==='t'){e.preventDefault();e.stopPropagation();D5.pop(+v)}
+  else if(a==='px')D5.popX();
+  else if(a==='glos'){D5.popX();state.tab='apr';state.sub.apr='glos';state.gq='';store.set('sub',state.sub);store.set('tab','apr');render()}
+  else if(a==='fz'){const i=Math.max(0,Math.min(FZ.length-1,FZ.indexOf(store.get('fz',1))+(+v)));store.set('fz',FZ[i]);aplicarPrefs();D3.bienv(D5.bvI||0);render(true)}
+},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')D5.popX()});
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
