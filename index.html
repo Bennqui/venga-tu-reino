@@ -1017,7 +1017,8 @@ html.vyv .seg button{min-height:48px;font-size:1rem}
 .vvfin p{margin:0}
 /* ===== Diseño 11: píldora del camino y engranaje ===== */
 .aa .ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
-.aa.modo{width:auto;right:64px;padding:0 14px 0 11px;gap:6px;border-radius:999px;font-family:var(--fb);font-size:.86rem;font-weight:600}
+.ph .fe-cr{opacity:.6}
+.aa.modo{width:auto;right:auto;left:14px;padding:0 14px 0 11px;gap:6px;border-radius:999px;font-family:var(--fb);font-size:.86rem;font-weight:600}
 .aa.modo .ic{width:18px;height:18px;color:#FFE39A}
 .ajtop{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
 .ajtop .btn{min-height:50px;padding:8px 10px;font-size:.92rem;gap:6px}
@@ -3946,6 +3947,7 @@ const AJ={};
 AJ.pill=()=>{const v=vyv();return '<button class="aa modo" data-d11="modo" aria-label="Camino actual: '+(v?'Ven y verás':'Apóstol')+'. Toca para cambiar a '+(v?'Apóstol':'Ven y verás')+'">'+(v?ic('eye'):ic('flame'))+'<span>'+(v?'Ven y verás':'Apóstol')+'</span></button>'};
 {const f=phHtml;phHtml=function(){let h=f.apply(this,arguments);
   h=h.replace(/<button class="aa bus"[\s\S]*?<\/button>/,'').replace(/<button class="aa tm"[\s\S]*?<\/button>/,'');
+  h=h.replace(/<button class="ib" data-act="cr"[\s\S]*?<\/button>/,'');
   return h.replace(/<button class="aa" data-act="aa"[^>]*>Aa<\/button>/,AJ.pill()+'<button class="aa" data-act="aa" aria-label="Ajustes: letra, buscar, modo oscuro y más">'+GEAR+'</button>')}}
 /* Ajustes: buscar y modo oscuro arriba de todo */
 {const f=viewAjustes;viewAjustes=function(){const dk=temaOscuro();return '<div class="ajtop"><button class="btn ghost" data-d11="bq">'+ic('search','sm')+' Buscar</button><button class="btn ghost" data-act="tmq">'+(dk?ic('sun','sm')+' Modo claro':ic('moon','sm')+' Modo oscuro')+'</button></div>'+f.apply(this,arguments)}}
