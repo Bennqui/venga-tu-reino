@@ -145,6 +145,7 @@ function validarCodigo(codigo, fechaEsperada) {
   pide(lista(ev.hoy, 2, 10), 'evangelio.hoy debe tener 3 sugerencias');
   pide(txt(ev.pregunta, 10), 'falta evangelio.pregunta');
   pide(txt(ev.oracion, 20) && /Amén\.$/.test((ev.oracion || '').trim()), 'evangelio.oracion debe terminar en «Amén.»');
+  if (ev.sencillo !== undefined) pide(lista(ev.sencillo, 2, 15), 'evangelio.sencillo debe tener 3 frases cortas');
   const evL = L.find(l => l && l.tipo === 'Evangelio');
   if (evL && txt(ev.cita)) pide((evL.cita || '').split(' ')[0] === ev.cita.split(' ')[0], 'la cita del Evangelio no coincide entre lecturas y evangelio');
 

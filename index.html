@@ -844,6 +844,62 @@ details.mini>summary{min-height:44px}
 .lk{min-height:44px;display:inline-flex;align-items:center}
 .d5big{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;padding:12px 14px;border-radius:14px;background:var(--soft)}
 .d5big .btn{min-height:44px;padding:8px 16px}
+/* ===== Diseño 6: Ven y verás / Apóstol ===== */
+.vvsw{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0 4px;padding:5px;border-radius:18px;background:var(--soft)}
+.vvsw button{border:0;border-radius:14px;padding:9px 8px;min-height:52px;background:transparent;color:var(--mut);font:inherit;text-align:center;cursor:pointer}
+.vvsw button b{display:block;font-size:.98rem;color:var(--ink)}
+.vvsw button span{display:block;font-size:.74rem}
+.vvsw button[aria-pressed="true"]{background:var(--card,#fff);box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.vvsw button[aria-pressed="true"] b{color:var(--red)}
+.vn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:.9rem}
+ol.vvst{list-style:none;padding:0;margin:6px 0 14px}
+ol.vvst>li{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+ol.vvst>li>div{flex:1;min-width:0}
+ol.vvst>li b{font-size:1.1rem}
+ol.vvst p.small{margin:2px 0 8px}
+.vvev p{font-family:var(--fp,var(--fb));font-size:1.06rem;line-height:1.55;margin:0 0 8px}
+.vvcards{display:grid;gap:10px}
+.vvcards .card{margin:0}
+details.vvora{border:1px solid var(--line);border-radius:16px;margin:10px 0;background:var(--card,#fff);overflow:hidden}
+details.vvora>summary{display:flex;gap:12px;align-items:center;padding:12px 14px;min-height:56px}
+details.vvora .in{padding:0 14px 14px}
+.vvimg{position:relative;border-radius:16px;overflow:hidden;height:150px;margin:4px 0 10px;background:#2A2316}
+.vvimg.big{height:220px}
+.vvimg img{width:100%;height:100%;object-fit:cover}
+.vvimg .vn{position:absolute;left:12px;top:12px;width:36px;height:36px;font-size:1.05rem}
+.vvfig{display:flex;gap:12px;align-items:center;margin:6px 0 10px}
+.vvfig ol{margin:0;padding-left:18px;line-height:1.5}
+svg.vvi{width:110px;height:auto;flex:none;fill:none;stroke:var(--red);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+svg.vvi .vvn circle{fill:var(--red);stroke:none}
+svg.vvi .vvn text{fill:#fff;stroke:none;font:700 8px var(--fb);text-anchor:middle}
+.vvparte{margin:0 0 18px}
+.vvparte h3{margin:2px 0 4px}
+.vvparte p{margin:0;line-height:1.55}
+.vvpos{display:grid;gap:8px}
+.vvpos .card{margin:0;padding:12px 14px;display:grid;grid-template-columns:56px 1fr;column-gap:14px;align-items:center}
+.vvpos svg.vvi{width:56px;grid-row:span 2}
+.vvpos p{margin:4px 0 0;line-height:1.35}
+.vvresp p{margin:0 0 12px;line-height:1.45}
+.vvresp p:last-child{margin:0}
+.vvresp b{color:var(--red)}
+.vvcta{margin:22px 0 6px;padding:16px;border-radius:18px;background:var(--red-bg)}
+.vvcta p{margin:2px 0 10px}
+.vvprog{margin:4px 0 12px}
+.vvprog .bar,.vvlec .bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:4px}
+.vvprog .bar i{display:block;height:100%;background:var(--red);border-radius:6px}
+.vvlist{display:grid;gap:8px}
+.vvli{display:flex;gap:12px;align-items:center;width:100%;border:1px solid var(--line);border-radius:16px;background:var(--card,#fff);padding:8px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:76px}
+.vvli .vimg{flex:none;width:62px;height:62px;border-radius:12px;overflow:hidden;background:#2A2316}
+.vvli .vimg img{width:100%;height:100%;object-fit:cover}
+.vvli>span:nth-child(2){flex:1}
+.vvli.ok{background:var(--soft)}
+.vvli .ic{color:var(--ok)}
+.vvlec h2{margin:2px 0 8px}
+.vvtx{font-family:var(--fp,var(--fb));font-size:1.2rem;line-height:1.6;min-height:7.5em}
+.vvch{display:grid;gap:10px;margin:12px 0 6px;text-align:left}
+.vvch button{border:1.5px solid var(--line);border-radius:16px;background:var(--card,#fff);padding:14px;font:inherit;color:var(--ink);cursor:pointer}
+.vvch button b{display:block;font-size:1.02rem;color:var(--red)}
+.vvch button span{display:block;font-size:.86rem;color:var(--mut);margin-top:2px}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -3142,6 +3198,165 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d5]');
   else if(a==='fz'){const i=Math.max(0,Math.min(FZ.length-1,FZ.indexOf(store.get('fz',1))+(+v)));store.set('fz',FZ[i]);aplicarPrefs();D3.bienv(D5.bvI||0);render(true)}
 },true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')D5.popX()});
+/* ===== Diseño 6 (dic 2026): dos caminos en una sola app =====
+   «Ven y verás» (Jn 1, 39): para quien se está acercando a la fe. 4 pestañas, una idea por pantalla, con imágenes.
+   «Apóstol»: la app completa para quien vive el Regnum Christi (Encuentro, dirección espiritual, apostolado…).
+   Se elige al final de la bienvenida y se cambia con el interruptor de arriba en Hoy o en Ajustes.
+   Versión anterior: rama `antes-ven-y-veras`. */
+const VV={};
+const vyv=()=>store.get('modo','')==='vyv';
+VV.TABS=['hoy','misa','orar','apr'];
+VV.N={hoy:'Hoy',misa:'Misa',orar:'Orar',apr:'Aprender'};
+VV.sw=()=>'<div class="vvsw" role="group" aria-label="Elige tu camino"><button data-d6="modo" data-v="vyv" aria-pressed="'+vyv()+'"><b>Ven y verás</b><span>Estoy empezando</span></button><button data-d6="modo" data-v="apo" aria-pressed="'+!vyv()+'"><b>Apóstol</b><span>Regnum Christi</span></button></div>';
+VV.set=m=>{store.set('modo',m);if(m==='vyv'&&!VV.TABS.includes(state.tab)){state.tab='hoy';store.set('tab','hoy')}state.vvL=null;render()};
+
+/* --- Dibujos de línea (mismo trazo que los finales de cada pestaña) --- */
+const SV=(w,h,d)=>'<svg class="vvi" viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'+d+'</svg>';
+VV.POS={
+ pie:SV(80,120,'<circle cx="40" cy="16" r="9"/><path d="M40 25v42M40 34l-14 22M40 34l14 22M40 67l-10 42M40 67l10 42"/><path d="M22 112h36"/>'),
+ sent:SV(80,120,'<circle cx="34" cy="20" r="9"/><path d="M34 29v36M34 38l12 18M34 65h26v42M8 74h56M14 74v34M58 74v34"/>'),
+ rod:SV(80,120,'<circle cx="38" cy="18" r="9"/><path d="M38 27v38M38 36l14 10-4 10M38 65l-4 28h28M34 93l-8 14"/><path d="M10 106h60"/><path d="M60 52h12v20H60z"/>')
+};
+VV.CRUZ=SV(120,130,'<circle cx="60" cy="24" r="14"/><path d="M60 38v14M34 58c6-6 16-6 26-6s20 0 26 6v54H34z"/><circle cx="60" cy="10" r="0"/>'+
+ '<g class="vvn"><circle cx="60" cy="19" r="8"/><text x="60" y="22.5">1</text><circle cx="60" cy="84" r="8"/><text x="60" y="87.5">2</text><circle cx="82" cy="66" r="8"/><text x="82" y="69.5">3</text><circle cx="38" cy="66" r="8"/><text x="38" y="69.5">4</text></g>');
+
+/* --- HOY: tres pasos --- */
+VV.ev=()=>{const H=window.HOY,t=new Date();if(!H||!H.evangelio||H.fecha!==ymd(t))return null;const E=H.evangelio;
+  let S=E.sencillo&&E.sencillo.length?E.sencillo:null;
+  if(!S){/* Días preparados antes de dic 2026: las primeras frases del resumen */const fr=(E.resumen||[]).join(' ').match(/[^.!?]+[.!?»]+/g)||[];S=fr.slice(0,3).map(x=>x.trim())}
+  return {cita:E.cita,S,P:E.preguntaSencilla||E.pregunta,O:E.oracion,url:misaURL(t)}};
+VV.hoy=function(){
+  const t=new Date(),nvh=novenaHoy(t),dk=feHoy(t,nvh),FD=fraseDia(t),E=VV.ev(),hecho=!!oreDays()[ymd(t)];
+  let h=phHtml(dk,'<i class="dot"></i>'+esc(misaHoy().titulo)+' · '+esc(cap(fmt(t))),'«'+esc(FD[1])+'»',esc(FD[0]),true);
+  h+=VV.sw();
+  h+='<div class="d5k">Tu rato con Dios hoy · 5 minutos</div>';
+  h+='<ol class="vvst">';
+  h+='<li><span class="vn">1</span><div><b>Escucha</b><p class="small mut">Lo que Jesús dice hoy en el Evangelio'+(E?' ('+esc(E.cita)+')':'')+'.</p>'+
+     (E?'<div class="vvev">'+E.S.map(x=>'<p>'+esc(x)+'</p>').join('')+'</div><div class="row">'+sayBtn('vvev',E.S.join(' '))+'<a class="btn ghost" href="'+esc(E.url)+'" target="_blank" rel="noopener noreferrer">Leerlo completo</a></div>'
+       :'<p>El Evangelio de hoy se publica pasada la medianoche. Mientras tanto, puedes leerlo en Vatican News.</p><a class="btn ghost" href="'+esc(misaURL(t))+'" target="_blank" rel="noopener noreferrer">Leer el Evangelio de hoy</a>')+'</div></li>';
+  h+='<li><span class="vn">2</span><div><b>Piensa</b><p class="small mut">Llévate esta pregunta durante el día.</p><div class="say">'+esc(E?E.P:'¿Qué quiere decirme Jesús hoy a mí?')+'</div></div></li>';
+  h+='<li><span class="vn">3</span><div><b>Habla con Dios</b><p class="small mut">Rezar es hablar con Él como con un amigo. Puedes usar estas palabras o las tuyas.</p><p class="prayer">'+esc(E&&E.O?E.O:'Señor Jesús, gracias por este día. Ayúdame a conocerte y a quererte un poco más. Amén.')+'</p></div></li>';
+  h+='</ol><button class="btn big'+(hecho?' ghost':'')+'" data-act="oredone">'+(hecho?'Ya oraste hoy '+ic('tick','sm'):'Lo hice hoy')+'</button>';
+  {const n=rachaN();if(n)h+='<p class="small mut" style="text-align:center;margin:8px 0 0">'+n+(n===1?' día':' días seguidos')+' orando. ¡Sigue así!</p>'}
+  /* Hoy en la Iglesia, explicado */
+  {const MH=misaHoy(),L=liturgia(t),SH=santoHoy(t),cw=colorPor(MH.color,MH.titulo);
+   h+='<h2 class="sec">Hoy en la Iglesia</h2><div class="vvcards">';
+   h+='<div class="card"><div class="lbl">Tiempo litúrgico</div><b>'+esc(L.tiempo)+'</b><p class="small" style="margin:4px 0 0">'+esc(VV.TIEMPO[L.tiempo]||'')+'</p></div>';
+   h+='<div class="card"><div class="lbl">Color de hoy</div><b><i class="dot" style="background:'+esc(litColor(MH.color))+';display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px"></i>'+esc(cap(MH.color))+'</b><p class="small" style="margin:4px 0 0">'+esc(cw||'Es el color que viste el sacerdote en la Misa.')+'</p></div>';
+   if(SH)h+='<div class="card"><div class="lbl">Santo del día</div><b>'+esc(SH.nombre)+'</b>'+(SH.nota?'<p class="small" style="margin:4px 0 0">'+esc(SH.nota)+'</p>':'')+'</div>';
+   h+='</div>'}
+  /* Tu camino */
+  {const i=VV.sig();h+='<h2 class="sec">Tu camino</h2><p class="d5s">Lecciones cortas para conocer la fe, una a la vez.</p>'+(i<VV.LEC.length?artCard(VV.LEC[i].k,'Lección '+(i+1)+' de '+VV.LEC.length,VV.LEC[i].t,VV.LEC[i].s,'data-d6="lec" data-v="'+i+'"'):'<div class="card tint"><b>¡Terminaste el camino!</b><p class="small" style="margin:4px 0 0">Puedes repasar cualquier lección en Aprender. Si quieres ir más hondo, prueba el modo Apóstol.</p></div>')}
+  h+='<h2 class="sec d5h">Explora</h2><p class="d5s">Toca una imagen para ir a esa sección.</p><div class="d5g">'+
+    artCard('cruz' in FE?'cruz':'virgen','Orar','Las oraciones básicas','Padre Nuestro, Ave María…','data-act="go" data-v="orar"')+
+    artCard('cena','Misa','La Misa en imágenes','Cuándo sentarse y qué responder','data-act="go" data-v="misa"')+'</div>';
+  h+='<figure class="quote"><span class="qm">“</span><blockquote>'+esc(FD[1])+'</blockquote><figcaption><b>'+esc(FD[0])+'</b>'+(FD[2]?' · '+esc(FD[2]):'')+'</figcaption><div class="kk">Frase del día</div></figure>';
+  return h};
+VV.TIEMPO={'Adviento':'Cuatro semanas para preparar el corazón y esperar a Jesús en Navidad.','Navidad':'Celebramos que Dios se hizo niño y nació entre nosotros.','Cuaresma':'Cuarenta días para volver a Dios con oración, ayuno y obras de caridad antes de la Pascua.','Triduo Pascual':'Los tres días más santos del año: la Última Cena, la muerte y la Resurrección de Jesús.','Pascua':'Cincuenta días de alegría porque Jesús resucitó y está vivo.','Tiempo Ordinario':'El tiempo de caminar con Jesús en lo de cada día y aprender de su vida.'};
+
+/* --- ORAR: oraciones básicas + Rosario guiado --- */
+VV.ORA=[['cruz','virgen','Al empezar y terminar cualquier oración.'],['padre','corazon','La oración que Jesús mismo nos enseñó.'],['ave','inmaculada','Saludamos a María con las palabras del ángel.'],['gloria','resurreccion','Una alabanza corta a Dios: Padre, Hijo y Espíritu Santo.'],['guarda','plaza','Antes de dormir o al salir de casa.'],['contri','getsemani','Para pedir perdón a Dios, por la noche o al confesarte.'],['credoap','basilica','Lo que creemos los católicos, en pocas líneas.']];
+VV.orar=function(){
+  const s=state.vvo||'bas';
+  let h='<div class="seg" role="group" aria-label="Secciones">'+[['bas','Oraciones básicas'],['ros','Rosario']].map(([id,n])=>'<button data-d6="vvo" data-v="'+id+'" aria-pressed="'+(s===id)+'">'+n+'</button>').join('')+'</div>';
+  if(s==='ros'){state.sub.orar='ros';return h+'<p class="d5s">María te acompaña: baja con el dedo y reza cuenta por cuenta. No necesitas saberlo de memoria.</p>'+VV.sinSeg(VV.V0.orar())}
+  h+='<p class="d5s">Empieza por la primera y avanza a tu ritmo. Toca «Escuchar» para oírla.</p>';
+  VV.ORA.forEach(([id,k,cuando],i)=>{const o=ORACIONES.find(x=>x.id===id);if(!o)return;
+    h+='<details class="vvora"'+(i===0?' open':'')+'><summary><span class="vn">'+(i+1)+'</span><span><b>'+esc(o.n)+'</b><br><span class="small mut">'+esc(cuando)+'</span></span></summary><div class="in">'+
+      (id==='cruz'?'<div class="vvfig">'+VV.CRUZ+'<ol class="small"><li>En el nombre del Padre: <b>en la frente</b>.</li><li>y del Hijo: <b>en el pecho</b>.</li><li>y del Espíritu: <b>hombro izquierdo</b>…</li><li>…Santo: <b>hombro derecho</b>. Amén.</li></ol></div>':'<div class="vvimg">'+feImg(FE[k]||FE.basilica,true)+'</div>')+
+      '<p class="prayer">'+esc(o.t)+'</p><div class="row">'+sayBtn('vo_'+id,o.t.replace(/\n/g,' '))+'</div><p class="small">'+esc(o.m)+'</p></div></details>'});
+  return h};
+VV.sinSeg=h=>h.replace(/<p class="d5d">[\s\S]*?<\/p>/,'').replace(/<div class="seg" role="group" aria-label="Secciones">[\s\S]*?<\/div>/,'').replace(/<button class="btn ghost" style="min-height:36px;margin:10px 0 0" data-act="sub" data-v="mas">‹ Más<\/button>/,'');
+
+/* --- MISA en imágenes --- */
+VV.PARTES=[
+ ['basilica','1','Nos reunimos','Ritos iniciales','Llegamos como familia. Hacemos la señal de la cruz, saludamos al Señor y le pedimos perdón por nuestros pecados para empezar con el corazón limpio.'],
+ ['plaza','2','Dios nos habla','Liturgia de la Palabra','Escuchamos lecturas de la Biblia y el Evangelio, que es Jesús mismo hablándonos. El sacerdote lo explica en la homilía y luego rezamos por todos.'],
+ ['cena','3','Jesús se hace presente','Liturgia Eucarística','Se presentan el pan y el vino. En la consagración, por las palabras de Jesús que dice el sacerdote, se convierten en el Cuerpo y la Sangre de Cristo. Es el centro de la Misa.'],
+ ['resurreccion','4','Lo recibimos y somos enviados','Comunión y despedida','Rezamos el Padre Nuestro, nos damos la paz y quien está preparado comulga. Al final, el sacerdote nos bendice y nos envía a vivir lo que celebramos.']
+];
+VV.RESP=[['El Señor esté con ustedes.','Y con tu espíritu.'],['Palabra de Dios.','Te alabamos, Señor.'],['Lectura del santo Evangelio según san…','Gloria a ti, Señor.'],['Palabra del Señor.','Gloria a ti, Señor Jesús.'],['Levantemos el corazón.','Lo tenemos levantado hacia el Señor.'],['Demos gracias al Señor, nuestro Dios.','Es justo y necesario.'],['Este es el sacramento de nuestra fe.','Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!'],['Este es el Cordero de Dios… Dichosos los invitados a la cena del Señor.','Señor, no soy digno de que entres en mi casa, pero una palabra tuya bastará para sanarme.'],['El Cuerpo de Cristo.','Amén.'],['Pueden ir en paz.','Demos gracias a Dios.']];
+VV.misa=function(){
+  if(state.vvm!=='vivo')state.sub.misa='chu';
+  if(state.vvm==='vivo'){state.sub.misa='vivo';return '<button class="btn ghost" data-d6="vvm" data-v="" style="margin:0 0 10px">‹ Volver a la Misa en imágenes</button>'+VV.sinSeg(VV.V0.misa())}
+  let h='<p class="d5s">La Misa es el encuentro más grande con Jesús. Aquí la entiendes en 4 partes y aprendes qué hacer y qué responder.</p>';
+  h+='<h2 class="sec">La Misa en 4 partes</h2>';
+  VV.PARTES.forEach(([k,n,t,s,d])=>{h+='<div class="vvparte"><div class="vvimg">'+feImg(FE[k],true)+'<span class="vn">'+n+'</span></div><div class="lbl">'+esc(s)+'</div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div>'});
+  h+='<h2 class="sec">¿De pie, sentado o de rodillas?</h2><p class="d5s">Lo más común en las parroquias. Si tienes dudas, haz lo que hace la gente a tu alrededor.</p><div class="vvpos">'+
+    [['pie','De pie','Al empezar, en el Evangelio, el Credo, la oración de los fieles, desde el «Oren, hermanos» y al final.'],['sent','Sentado','En las primeras lecturas y el salmo, la homilía y mientras se preparan el pan y el vino.'],['rod','De rodillas','En la consagración, cuando el sacerdote eleva el Cuerpo y la Sangre de Cristo. Quien no puede arrodillarse, se queda de pie con respeto.']]
+    .map(([k,n,d])=>'<div class="card">'+VV.POS[k]+'<b>'+n+'</b><p class="small">'+esc(d)+'</p></div>').join('')+'</div>';
+  h+='<h2 class="sec">Lo que respondes</h2><p class="d5s">En gris lo que dice el sacerdote; en rojo, lo que respondes tú.</p><div class="card vvresp">'+VV.RESP.map(([a,b])=>'<p><span class="mut">'+esc(a)+'</span><br><b>'+esc(b)+'</b></p>').join('')+'</div>';
+  h+='<h2 class="sec">¿Puedo comulgar?</h2><div class="card tint"><p style="margin-top:0">Para recibir la Comunión hay que estar <b>bautizado en la Iglesia católica</b>, haber hecho la <b>Primera Comunión</b>, estar <b>en gracia de Dios</b> (si hay un pecado grave, confesarse antes) y guardar <b>una hora de ayuno</b>.</p><p style="margin-bottom:0">Si aún no puedes, acércate en la fila con los <b>brazos cruzados sobre el pecho</b> para que el sacerdote te bendiga, o haz desde tu puesto una <b>comunión espiritual</b>: dile a Jesús que deseas recibirlo.</p></div>';
+  h+='<div class="vvcta"><b>¿Estás en Misa ahora?</b><p class="small">Te acompaño paso a paso: qué pasa y qué decir en cada momento.</p><button class="btn big" data-d6="vvm" data-v="vivo">Seguir la Misa paso a paso</button></div>';
+  return h};
+
+/* --- APRENDER: el camino de 12 lecciones --- */
+VV.LEC=[
+ {k:'corazon',t:'Dios te ama',s:'Lo primero que hay que saber',p:['Dios no es una idea lejana: es Alguien que te conoce por tu nombre y te quiere.','Te creó por amor y para que seas feliz con Él. No eres un accidente.','La Biblia lo dice en una frase: «Dios es amor» (1 Juan 4, 8).'],c:'Dios me conoce y me ama tal como soy.'},
+ {k:'getsemani',t:'¿Quién es Jesús?',s:'El centro de nuestra fe',p:['Jesús es el Hijo de Dios que se hizo hombre. Nació de la Virgen María hace más de dos mil años.','Es verdadero Dios y verdadero hombre: sintió, trabajó, tuvo amigos, lloró.','Murió en la cruz por nuestros pecados y resucitó al tercer día. Hoy está vivo y lo puedes conocer.'],c:'Jesús está vivo y quiere ser mi amigo.'},
+ {k:'basilica',t:'Un solo Dios, tres Personas',s:'La Santísima Trinidad',p:['Hay un solo Dios, pero en tres Personas: el Padre, el Hijo y el Espíritu Santo.','No son tres dioses: es un solo Dios que es amor entre ellos.','Por eso empezamos la oración diciendo: «En el nombre del Padre, y del Hijo, y del Espíritu Santo».'],c:'Dios es familia de amor, y me invita a entrar en ella.'},
+ {k:'resurreccion',t:'El Espíritu Santo',s:'Dios que vive en ti',p:['El Espíritu Santo es Dios. Jesús lo envió a sus discípulos después de subir al cielo, en Pentecostés.','Lo recibimos en el Bautismo y en la Confirmación. Nos ayuda a rezar, a entender y a hacer el bien.','Cuando no sepas qué decirle a Dios, pídele: «Ven, Espíritu Santo».'],c:'No estoy solo: el Espíritu Santo me ayuda.'},
+ {k:'inmaculada',t:'La Virgen María',s:'Madre de Jesús y madre nuestra',p:['María es la madre de Jesús. Como Jesús es Dios, la llamamos Madre de Dios.','Desde la cruz, Jesús nos la dio también como madre a todos (Juan 19, 27).','No la adoramos: solo a Dios se adora. A María la honramos y le pedimos que rece por nosotros.'],c:'Tengo una madre en el cielo que me lleva a Jesús.'},
+ {k:'plaza',t:'La Iglesia',s:'La familia de los hijos de Dios',p:['Jesús fundó la Iglesia sobre sus apóstoles para que su mensaje llegara a todos.','El Papa es el sucesor de san Pedro; los obispos, de los apóstoles. Pero la Iglesia somos todos los bautizados.','Es una familia: no se vive la fe solo, sino acompañado.'],c:'Pertenezco a una gran familia.'},
+ {k:'virgen',t:'La Biblia',s:'Dios te habla',p:['La Biblia es la Palabra de Dios, escrita por hombres a quienes Dios inspiró.','Tiene 73 libros: 46 del Antiguo Testamento, antes de Jesús, y 27 del Nuevo, sobre Jesús y los primeros cristianos.','Un buen comienzo es el Evangelio de cada día: está en la pestaña Hoy.'],c:'Cuando leo el Evangelio, Jesús me habla.'},
+ {k:'basilica',t:'Los siete sacramentos',s:'Signos donde Dios actúa',p:['Los sacramentos son signos que Jesús nos dejó para darnos su gracia, es decir, su vida.','Son siete: Bautismo, Confirmación, Eucaristía, Confesión, Unción de los enfermos, Orden sacerdotal y Matrimonio.','Acompañan toda la vida: desde el nacimiento hasta la enfermedad.'],c:'Dios me sale al encuentro en los sacramentos.'},
+ {k:'cena',t:'La Misa y la Eucaristía',s:'Jesús de verdad presente',p:['En la Misa, el pan y el vino se convierten en el Cuerpo y la Sangre de Jesús. No es un símbolo: Él está realmente.','Por eso la Eucaristía es el regalo más grande que tenemos.','Los católicos vamos a Misa cada domingo, el día en que Jesús resucitó.'],c:'El domingo tengo una cita con Jesús.'},
+ {k:'corazon',t:'La Confesión',s:'Dios siempre perdona',p:['Todos fallamos. En la Confesión, Jesús, a través del sacerdote, perdona nuestros pecados.','Cómo confesarte: 1) Revisa tu conciencia. 2) Arrepiéntete de corazón. 3) Propón cambiar. 4) Di tus pecados al sacerdote. 5) Cumple la penitencia que te dé.','No tengas miedo ni vergüenza: el sacerdote no puede contar nada de lo que oye, y Dios te recibe como un padre.'],c:'No hay pecado que Dios no quiera perdonar.'},
+ {k:'pieta',t:'Los Mandamientos',s:'El camino para amar',p:['Jesús los resumió en dos: amar a Dios sobre todas las cosas y al prójimo como a ti mismo.','Los diez: 1) Amarás a Dios sobre todas las cosas. 2) No tomarás el nombre de Dios en vano. 3) Santificarás las fiestas. 4) Honrarás a tu padre y a tu madre. 5) No matarás.','6) No cometerás actos impuros. 7) No robarás. 8) No darás falso testimonio ni mentirás. 9) No consentirás pensamientos ni deseos impuros. 10) No codiciarás los bienes ajenos.'],c:'Los mandamientos no me quitan libertad: me enseñan a amar.'},
+ {k:'virgen',t:'Rezar cada día',s:'Hablar con Dios como con un amigo',p:['Rezar no es repetir palabras: es hablar con Dios y escucharlo.','Empieza con poco: cinco minutos al día, a la misma hora. La pestaña Hoy te guía en tres pasos.','Jesús les dijo a sus primeros amigos: «Vengan y lo verán» (Juan 1, 39). Esa misma invitación es para ti.'],c:'Cinco minutos al día con Dios pueden cambiar mi vida.'}
+];
+VV.sig=()=>{const L=store.get('vvl',{});for(let i=0;i<VV.LEC.length;i++)if(!L[i])return i;return VV.LEC.length};
+VV.apr=function(){
+  if(state.vvGlos){state.sub.apr='glos';return '<div style="margin:0 0 12px"><button class="btn ghost" data-d6="vvg">‹ Volver a Tu camino</button></div>'+VV.sinSeg(VV.V0.apr())}
+  if(state.vvL!=null)return VV.leccion(state.vvL,state.vvP||0);
+  const L=store.get('vvl',{}),n=Object.keys(L).length;
+  let h='<div class="vvprog"><div class="small mut">'+n+' de '+VV.LEC.length+' lecciones</div><div class="bar"><i style="width:'+Math.round(n/VV.LEC.length*100)+'%"></i></div></div>';
+  h+='<div class="vvlist">'+VV.LEC.map((x,i)=>'<button class="vvli'+(L[i]?' ok':'')+'" data-d6="lec" data-v="'+i+'"><span class="vimg">'+feImg(FE[x.k],true)+'</span><span><span class="small mut">Lección '+(i+1)+(L[i]?' · hecha':'')+'</span><br><b>'+esc(x.t)+'</b><br><span class="small mut">'+esc(x.s)+'</span></span>'+(L[i]?ic('check','sm'):'')+'</button>').join('')+'</div>';
+  h+='<h2 class="sec">Palabras de la fe</h2><p class="d5s">Si una palabra te resulta extraña, aquí está explicada.</p><button class="btn ghost" data-d5="glos">Abrir el glosario</button>';
+  h+='<div class="card tint" style="margin-top:20px"><b>¿Quieres ir más hondo?</b><p class="small" style="margin:4px 0 8px">El modo Apóstol tiene el Catecismo en un año, la historia de la Iglesia, el Encuentro del Regnum Christi y mucho más.</p><button class="btn ghost" data-d6="modo" data-v="apo">Probar el modo Apóstol</button></div>';
+  return h};
+VV.leccion=(i,p)=>{const x=VV.LEC[i],N=x.p.length+1,fin=p>=x.p.length;
+  let h='<div class="vvlec"><div class="vvprog"><div class="small mut">Lección '+(i+1)+' de '+VV.LEC.length+' · '+(p+1)+' de '+N+'</div><div class="bar"><i style="width:'+Math.round((p+1)/N*100)+'%"></i></div></div>';
+  h+='<div class="vvimg big">'+feImg(FE[x.k])+'</div><div class="lbl">'+esc(x.s)+'</div><h2>'+esc(x.t)+'</h2>';
+  h+=fin?'<div class="say"><b>Para llevar</b>'+esc(x.c)+'</div>':'<p class="vvtx">'+esc(x.p[p])+'</p>';
+  h+='<div class="gnav"><button class="btn ghost" data-d6="lp" data-v="'+(p-1)+'">'+(p?'‹ Atrás':'‹ Lecciones')+'</button>'+(fin?'<button class="btn" data-d6="lok" data-v="'+i+'">'+(i<VV.LEC.length-1?'Siguiente lección ›':'Terminar')+'</button>':'<button class="btn" data-d6="lp" data-v="'+(p+1)+'">Siguiente ›</button>')+'</div></div>';
+  return h};
+
+/* --- Conexión con la app --- */
+VV.V0={hoy:VIEWS.hoy,misa:VIEWS.misa,orar:VIEWS.orar,apr:VIEWS.apr};
+VV.DESC={misa:'La Misa explicada con imágenes: sus partes, cuándo sentarse o arrodillarse y qué responder.',orar:'Las oraciones de todo católico, una por una, y el Rosario guiado.',apr:'Tu camino: 12 lecciones cortas para conocer la fe, a tu ritmo.'};
+VV.TABS.forEach(t=>{const f=VIEWS[t];VIEWS[t]=function(){if(!vyv())return f.apply(this,arguments);
+  if(!VV.TABS.includes(state.tab))state.tab='hoy';
+  if(t==='hoy')return VV.hoy();
+  return (t==='apr'&&state.vvL!=null?'':'<p class="d5d">'+esc(VV.DESC[t])+'</p>')+'<div class="vvw">'+VV[t]()+'</div>'}});
+/* En Apóstol, el interruptor va justo debajo de la portada de Hoy */
+{const f=VIEWS.hoy;VIEWS.hoy=function(){const h=f.apply(this,arguments);if(vyv())return h;const k=h.indexOf('</header>');return k<0?VV.sw()+h:h.slice(0,k+9)+VV.sw()+h.slice(k+9)}}
+const renderNav6=renderNav;
+renderNav=function(){if(!vyv())return renderNav6.apply(this,arguments);
+  $('#tabs').innerHTML='<div class="in">'+VV.TABS.map(id=>{const t=TABS.find(x=>x.id===id);return '<button data-act="tab" data-v="'+id+'"'+(state.tab===id?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" aria-hidden="true">'+t.ic+'</svg>'+VV.N[id]+'</button>'}).join('')+'</div>'};
+/* Si se llega a una sección de Apóstol (por ejemplo desde el buscador), se cambia a Apóstol */
+const ir6=D3.ir;D3.ir=g=>{if(vyv()&&!VV.TABS.includes(g.tab))store.set('modo','apo');ir6(g)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act="tab"],[data-act="go"]');if(!b||!vyv())return;
+  if(!VV.TABS.includes(b.dataset.v)){store.set('modo','apo')}else{state.vvL=null;state.vvm='';state.vvGlos=false;if(b.dataset.v==='orar'&&b.dataset.s==='ros')state.vvo='ros'}},true);
+/* Ajustes */
+const viewAjustes6=viewAjustes;
+viewAjustes=function(){return '<div class="card"><h3>Tu camino</h3>'+VV.sw()+'<p class="note" style="margin:6px 0 0"><b>Ven y verás</b>: lo básico, explicado con imágenes. <b>Apóstol</b>: la app completa del Regnum Christi. Lo que guardaste se mantiene al cambiar.</p></div>'+viewAjustes6.apply(this,arguments)};
+/* Bienvenida: la última pantalla pregunta qué camino quieres */
+D3.BV=[D3.BV[0],D3.BV[3],{a:CIERRES.enc.a,t:'¿Cómo quieres empezar?',h:()=>'<p>Puedes cambiar cuando quieras desde Hoy.</p><div class="vvch"><button data-d6="elige" data-v="vyv"><b>Estoy empezando en la fe</b><span>Ven y verás: lo básico, paso a paso y con imágenes.</span></button><button data-d6="elige" data-v="apo"><b>Ya camino en el Regnum Christi</b><span>Apóstol: Encuentro, dirección espiritual, apostolado y más.</span></button></div>'}];
+const bienv6=D3.bienv;D3.bienv=i=>{bienv6(i);if((i||0)===D3.BV.length-1){const r=document.querySelector('#bienv .row');if(r)r.innerHTML='<button class="btn ghost" data-d3="bvn" data-v="'+(D3.BV.length-2)+'">‹ Atrás</button>'}};
+/* Quien ya usaba la app (y aún no eligió) ve solo la pregunta, una vez */
+if(store.get('bienv2',0)&&!store.get('modo',''))setTimeout(()=>{if(!ajAbierto()&&!(document.getElementById('bienv')&&!document.getElementById('bienv').hidden))D3.bienv(D3.BV.length-1)},1000);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d6]');if(!b)return;const a=b.dataset.d6,v=b.dataset.v;
+  if(a==='modo'){VV.set(v);if(ajAbierto())$('#shc').innerHTML=viewAjustes();window.scrollTo(0,0)}
+  else if(a==='elige'){store.set('modo',v);D3.bienvFin();VV.set(v)}
+  else if(a==='vvg'){state.vvGlos=false;render()}
+  else if(a==='vvo'){state.vvo=v;render()}
+  else if(a==='vvm'){state.vvm=v;render()}
+  else if(a==='lec'){state.tab='apr';store.set('tab','apr');state.vvL=+v;state.vvP=0;render()}
+  else if(a==='lp'){if(+v<0){state.vvL=null}else state.vvP=+v;render()}
+  else if(a==='lok'){const L=store.get('vvl',{});L[v]=1;store.set('vvl',L);celebrar();const n=+v+1;if(n<VV.LEC.length){state.vvL=n;state.vvP=0}else state.vvL=null;render()}
+});
+window.addEventListener('click',e=>{if(vyv()&&e.target.closest('[data-d5="glos"]'))state.vvGlos=true},true);
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}

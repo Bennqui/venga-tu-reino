@@ -32,6 +32,8 @@ Parafrasea con tus palabras. No copies el texto bíblico: como máximo una frase
 - `evangelio.hoy`: 3 sugerencias concretas para vivirlo hoy.
 - `evangelio.pregunta`: una pregunta personal.
 - `evangelio.oracion`: 2 o 3 frases en primera persona, terminada en «Amén.».
+- `evangelio.sencillo`: el Evangelio contado para alguien que se está acercando a la fe (modo «Ven y verás» de la app): 3 frases cortas (máximo 25 palabras cada una), sin palabras técnicas, que digan qué pasó y qué nos dice Jesús hoy. Fiel al texto y a la enseñanza de la Iglesia; no inventes detalles.
+- `evangelio.preguntaSencilla`: una pregunta muy simple para pensar durante el día (máximo 15 palabras).
 
 ## 3. Encuentro (`encuentro`)
 
@@ -121,7 +123,7 @@ Escribe el día como **JSON** en un archivo temporal (por ejemplo `/tmp/2026-11-
 ```json
 {"fecha":"AAAA-MM-DD","titulo":"…","fuente":"https://www.ewtn.com/es/catolicismo/lecturas/AAAA-MM-DD",
  "lecturas":[{"tipo":"Primera lectura","cita":"…","resumen":"…"},{"tipo":"Salmo responsorial","cita":"…","resumen":"…"},{"tipo":"Evangelio","cita":"…","resumen":"…"}],
- "evangelio":{"cita":"…","resumen":["…","…","…"],"contexto":"…","significado":"…","hoy":["…","…","…"],"pregunta":"…","oracion":"…"},
+ "evangelio":{"cita":"…","resumen":["…","…","…"],"contexto":"…","significado":"…","hoy":["…","…","…"],"pregunta":"…","oracion":"…","sencillo":["…","…","…"],"preguntaSencilla":"…"},
  "misa":{"celebracion":"…","rango":"…","color":"…","gloria":false,"credo":false,"segunda":false,"salmo":{"cita":"…","respuesta":"…"},"evangelioIntro":"Lectura del santo Evangelio según san …","relato":{"tipo":"…","titulo":"…","resumen":"…","ensenanza":"…"},"homilia":"…","fieles":"Te rogamos, óyenos.","aviso":"…"},
  "encuentro":{"frase":{"texto":"…","cita":"…"},"luces":["…","…","…"],"conexion":{"cita":"…","idea":"…"},"ver":["…","…","…"],"juzgar":["…","…","…"],"actuar":["Conversión: …","Apostolado: …"],"compartir":"…"},
  "santo":{"nombre":"…","nota":"…"},
