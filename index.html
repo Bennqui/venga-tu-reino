@@ -900,6 +900,35 @@ svg.vvi .vvn text{fill:#fff;stroke:none;font:700 8px var(--fb);text-anchor:middl
 .vvch button{border:1.5px solid var(--line);border-radius:16px;background:var(--card,#fff);padding:14px;font:inherit;color:var(--ink);cursor:pointer}
 .vvch button b{display:block;font-size:1.02rem;color:var(--red)}
 .vvch button span{display:block;font-size:.86rem;color:var(--mut);margin-top:2px}
+/* ===== Diseño 7: Apóstol ===== */
+.aptoca>*{margin-top:10px}
+.apl{padding:4px 14px}
+.aprow{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.aprow:last-child{border-bottom:0}
+.aprow>span{flex:1;min-width:0;line-height:1.4}
+.aprow .btn{min-height:40px;padding:6px 14px;flex:none}
+.aprow .ic{color:var(--red);flex:none}
+.aprow.tarde b{color:var(--red)}
+.aplinks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
+.aplinks .btn{min-height:46px;padding:8px 10px;font-size:.9rem}
+.apcono{display:grid;gap:10px}
+.apcono .card{display:block;width:100%;text-align:left;font:inherit;color:inherit;margin:0;cursor:pointer;border:1px solid var(--line)}
+.apcono .card b{display:block;font-family:var(--fd);font-weight:400;font-size:1.3rem;margin:2px 0}
+.apcono .card p{margin:6px 0}
+.apcono .lbl{display:flex;align-items:center;gap:6px}
+.aplk{color:var(--red);font-weight:600}
+.aphub{display:grid;gap:8px;margin-top:6px}
+.aph{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card,#fff);text-align:left;font:inherit;color:inherit;cursor:pointer}
+.aph .ic{color:var(--red);width:24px;height:24px;flex:none}
+.aph>span:nth-of-type(1){flex:1;min-width:0}
+.aparr{color:var(--mut);font-size:1.3rem}
+.aph input{width:22px;height:22px;accent-color:var(--red)}
+.apback{margin:4px 0 2px}
+.aptt{display:flex;align-items:center;gap:8px;margin:10px 0 4px}
+.aptt .ic{color:var(--red)}
+.api{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px/1.4 var(--fb);padding:10px 12px;margin-top:4px;min-height:44px}
+textarea.api{min-height:90px}
+.apsel{border:0;background:transparent;color:var(--red);font:inherit;font-size:.86rem;padding:0}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -3169,7 +3198,7 @@ D5.PAL=[
 ].concat(ENC_GLOS.map(g=>[g[0],g[1]]),GLOS.filter(g=>!/^(Misa|Amén|Credo)$/.test(g.t)).map(g=>[g.t.replace(/\s*\(.*\)$/,''),g.d]));
 {const vis={};D5.PAL=D5.PAL.filter(p=>{const k=sinT(p[0]);if(vis[k])return false;vis[k]=1;return true}).sort((a,b)=>b[0].length-a[0].length)}
 D5.RX=D5.PAL.map(p=>new RegExp('(^|[^\\p{L}\\p{N}])('+p[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\p{L}\\p{N}])','iu'));
-D5.NO='button,a,summary,h1,h2,h3,h4,label,input,select,textarea,option,.prayer,.oini,.art,.rbar,.story,.cierre,.ph,pre,.d5t,.seg,blockquote,figure,.d5d,.d5s,.zenbar,.say,.week,.streak,.pick,.beads,.kk,.lbl';
+D5.NO='button,a,summary,h1,h2,h3,h4,label,input,select,textarea,option,.prayer,.oini,.art,.rbar,.story,.cierre,.ph,pre,.d5t,.seg,blockquote,figure,.d5d,.d5s,.zenbar,.say,.week,.streak,.pick,.beads,.kk,.lbl,.aprow,.aph,.aptt,.apcono .lbl';
 D5.palabras=()=>{const m=$('#main');if(!m||document.documentElement.classList.contains('zen'))return;
   const usadas=new Set(),W=document.createTreeWalker(m,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.trim().length<3||!n.parentElement||n.parentElement.closest(D5.NO)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
   const nodos=[];let n;while((n=W.nextNode())&&nodos.length<600)nodos.push(n);
@@ -3357,6 +3386,246 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d6]');if(!
   else if(a==='lok'){const L=store.get('vvl',{});L[v]=1;store.set('vvl',L);celebrar();const n=+v+1;if(n<VV.LEC.length){state.vvL=n;state.vvP=0}else state.vvL=null;render()}
 });
 window.addEventListener('click',e=>{if(vyv()&&e.target.closest('[data-d5="glos"]'))state.vvGlos=true},true);
+/* ===== Diseño 7 (dic 2026): Apóstol ordenado y completo, sin saturar =====
+   Reglas: Hoy muestra solo lo de hoy (Empieza aquí · Te toca hoy · Evangelio · Conoce tu Iglesia) y lo demás va en «Ver más de hoy».
+   Lo que te toca aparece solo cuando te toca (dirección, retiro, compromisos atrasados, actividades, Encuentro).
+   Apóstol en tres secciones: Mi vida espiritual · Mi apostolado · Formación. «Mis herramientas»: cada uno activa lo que usa.
+   La persona y el hecho del día, a la vista en los dos caminos. Versión anterior: rama `antes-apostol-3`. */
+const AP={};
+const dHoy=()=>ymd(new Date());
+const dias=f=>f?Math.round((new Date(dHoy()+'T12:00')-new Date(f+'T12:00'))/864e5):null; /* días desde f (negativo si es futuro) */
+const fCorta=f=>{if(!f)return '';const d=new Date(f+'T12:00'),n=-dias(f);return n===0?'hoy':n===1?'mañana':n===-1?'ayer':cap(DIAS[d.getDay()])+' '+d.getDate()+' de '+MESES[d.getMonth()]};
+AP.get=k=>store.get('ap_'+k,null);
+AP.set=(k,v)=>store.set('ap_'+k,v);
+AP.obj=(k,def)=>Object.assign({},def,AP.get(k)||{});
+
+/* --- Herramientas --- */
+AP.HUB={
+ vida:{n:'Mi vida espiritual',d:'Tu propio camino: tu dirección espiritual, tu plan de vida, tus retiros y tu lectura.',t:[['dirp','Mi dirección espiritual','chat'],['plan','Mi plan de vida','path'],['ret','Retiros','flame'],['lec','Lectura espiritual','book']]},
+ apos:{n:'Mi apostolado',d:'Llevar a Cristo a los demás: a quién acompañas, cómo hablar de fe, charlas y actividades.',t:[['apo','Propuesta de hoy y hablar de fe','heart'],['fichas','Acompañados','link'],['dir','Cómo acompañar a otros','eye'],['charla','Charlas y anuncio','quote'],['acts','Misiones y actividades','cross'],['oapo','Oraciones para el apostolado','dove']]}
+};
+AP.on=id=>(AP.get('herr')||{})[id]!==false;
+AP.estado=id=>{
+  if(id==='dirp'){const D=AP.obj('dirp',{});return D.prox?(dias(D.prox)>0?'La cita del '+fCorta(D.prox)+' ya pasó: anota lo acordado':'Próxima cita: '+fCorta(D.prox)):D.log&&D.log.length?'Última cita: '+fCorta(D.log[0].f):'Prepara tu próxima cita'}
+  if(id==='plan'){const v=AP.vencidos();return v.length?v.length+(v.length===1?' compromiso pendiente':' compromisos pendientes'):'Al día'}
+  if(id==='ret'){const R=AP.obj('ret',{lista:[]});return R.prox?'Próximo: '+fCorta(R.prox):R.lista.length?'Último: '+fCorta(R.lista[0].f):'Prepara tu próximo retiro'}
+  if(id==='lec'){const L=AP.obj('lec',{});return L.libro?'Leyendo: '+L.libro:'Elige un libro'}
+  if(id==='acts'){const A=(AP.get('acts')||[]).filter(a=>a.f&&dias(a.f)<=0);return A.length?A.length+(A.length===1?' actividad próxima':' actividades próximas'):'Organiza una misión o visita'}
+  if(id==='fichas'){const F=store.get('fichas',[]);return Array.isArray(F)&&F.length?F.length+' conversaciones guardadas':'Anota tus conversaciones'}
+  return ''};
+
+/* --- Plan de vida: compromisos de la semana y del mes --- */
+AP.PLAN=[['misa','Misa del domingo',7],['enc','Encuentro con tu equipo',7],['ado','Hora eucarística',7],['conf','Confesión',30],['dir','Dirección espiritual',30],['ret','Retiro mensual',30]];
+AP.FREQ=[[7,'cada semana'],[14,'cada 2 semanas'],[30,'cada mes'],[60,'cada 2 meses']];
+AP.ult=id=>(AP.get('planu')||{})[id]||null;
+AP.freq=id=>{const f=(AP.get('planf')||{})[id];return f||AP.PLAN.find(x=>x[0]===id)[2]};
+AP.hecho=id=>{const u=AP.get('planu')||{};u[id]=dHoy();AP.set('planu',u)};
+AP.vencidos=()=>AP.PLAN.filter(([id])=>{const u=AP.ult(id);return u&&dias(u)>AP.freq(id)});
+
+/* --- Te toca hoy: solo lo que corresponde --- */
+AP.toca=t=>{const L=[];const go=(ic0,txt,sub,btn,attr)=>L.push('<div class="aprow">'+ic(ic0,'sm')+'<span>'+txt+(sub?'<br><span class="small mut">'+sub+'</span>':'')+'</span>'+(btn?'<button class="btn ghost" '+attr+'>'+btn+'</button>':'')+'</div>');
+  const D=AP.obj('dirp',{}),R=AP.obj('ret',{});
+  if(D.prox){const n=-dias(D.prox);if(n===0)go('chat','<b>Hoy tienes dirección espiritual</b>','Repasa lo que quieres hablar.','Preparar','data-d7="tool" data-v="vida:dirp"');else if(n===1)go('chat','<b>Mañana tienes dirección espiritual</b>','Un buen momento para prepararla.','Preparar','data-d7="tool" data-v="vida:dirp"');else if(n<0)go('chat','<b>¿Cómo te fue en la dirección?</b>','Anota lo que acordaron antes de que se te olvide.','Anotar','data-d7="tool" data-v="vida:dirp"')}
+  if(R.prox){const n=-dias(R.prox);if(n===0)go('flame','<b>Hoy es tu retiro</b>','Silencio, meditación y un propósito.','Abrir la guía','data-d7="tool" data-v="vida:ret"');else if(n===1)go('flame','<b>Mañana es tu retiro</b>','Deja todo listo para estar en silencio.','Ver','data-d7="tool" data-v="vida:ret"')}
+  (AP.get('acts')||[]).filter(a=>a.f&&(-dias(a.f))>=0&&(-dias(a.f))<=1).forEach(a=>go('cross','<b>'+(dias(a.f)===0?'Hoy':'Mañana')+': '+esc(a.n)+'</b>',a.tareas.filter(x=>!x.ok).length+' tareas pendientes','Ver','data-d7="tool" data-v="apos:acts"'));
+  if(t.getDay()===1)go('path','<b>Mañana es tu Encuentro</b>','Prepara el Evangelio y tu caso.','Preparar','data-act="go" data-v="enc" data-s="martes"');
+  AP.vencidos().slice(0,2).forEach(([id,n])=>go('tick',esc(n)+': <b>hace '+dias(AP.ult(id))+' días</b>','Tu plan dice '+AP.FREQ.find(x=>x[0]===AP.freq(id))[1]+'.','Ver mi plan','data-d7="tool" data-v="vida:plan"'));
+  return L};
+
+/* --- Conoce tu Iglesia: persona y hecho del día, a la vista --- */
+AP.cono=(attr)=>{const C=conoHoy();if(!C||!(C.persona||C.hecho))return '';
+  const fr=s=>{const m=(s||'').match(/[^.!?]+[.!?»]+/g)||[s||''];return m.slice(0,2).join(' ').trim()};
+  return '<h2 class="sec">Conoce tu Iglesia</h2><p class="d5s">Cada día, una persona y un hecho que marcaron la historia de la Iglesia.</p><div class="apcono">'+
+   [['persona','Persona del día','flame'],['hecho','Hecho del día','book']].filter(x=>C[x[0]]).map(([k,l,i])=>{const x=C[k];
+     return '<button class="card" '+attr(k)+'><div class="lbl">'+ic(i,'sm')+' '+l+'</div><b>'+esc(x.nombre)+'</b><span class="small mut">'+esc([x.tipo,x.fechas].filter(Boolean).join(' · '))+'</span><p class="small">'+esc(fr(x.resumen))+'</p><span class="small aplk">Leer su historia ›</span></button>'}).join('')+'</div>'};
+
+/* ===== HOY de Apóstol, en 4 bloques ===== */
+{const f=VIEWS.hoy;VIEWS.hoy=function(){const h=f.apply(this,arguments);if(vyv())return h;try{return AP.hoy(h)}catch(e){return h}}}
+AP.hoy=h=>{
+  const t=new Date(),W=document.createElement('div');W.innerHTML=h;
+  const q=s=>W.querySelector(s),qa=s=>[...W.querySelectorAll(s)],out=[];const take=el=>{if(el){el.remove();out.push(el)}return el};
+  const frag=()=>{const d=document.createElement('div');out.splice(0).forEach(x=>d.appendChild(x));return d.innerHTML};
+  /* piezas */
+  const head=q('header.ph'),sw=q('.vvsw'),k=q('.d5k'),row=q('[data-act="pray"]')&&q('[data-act="pray"]').closest('.row'),strk=q('.streak');
+  const vela=q('.velad'),ang=q('.angelus'),cor=q('.corona'),viejo=q('.nota');
+  const exH=qa('h2.d5h')[0],exP=exH&&exH.nextElementSibling&&exH.nextElementSibling.classList.contains('d5s')?exH.nextElementSibling:null,exG=q('.d5g');
+  const rezo=qa('.card.tint').find(x=>/¿Qué rezo ahora\?/.test(x.textContent));
+  const novs=qa('.novnow'),col=q('.colhoy'),mas=q('details.mashoy');
+  const evH=qa('h2.sec').find(x=>x.textContent==='El Evangelio de hoy');
+  /* bloque Evangelio: desde su título hasta antes de «Más de hoy» */
+  const evN=[];if(evH){let n=evH;while(n&&n!==mas&&!(n.matches&&n.matches('.row')&&n.querySelector('[data-s="martes"]'))){evN.push(n);n=n.nextElementSibling}}
+  const marRow=qa('.row').find(x=>x.querySelector('[data-s="martes"]'));
+  const kids=[...W.children],iEv=evH?kids.indexOf(evH):kids.length;const rest=kids.filter(x=>![head,sw,k,row,strk,vela,ang,cor,exH,exP,exG,rezo,col,mas,marRow,viejo].includes(x)&&!novs.includes(x)&&!evN.includes(x));const antes=rest.filter(x=>kids.indexOf(x)<iEv),despues=rest.filter(x=>kids.indexOf(x)>iEv);
+  /* 0. portada e interruptor */
+  let o=(head?head.outerHTML:'')+(sw?sw.outerHTML:'');
+  /* 1. Empieza aquí */
+  o+=(k?k.outerHTML:'<div class="d5k">Empieza aquí</div>')+(row?row.outerHTML:'')+(strk?strk.outerHTML:'')+(vela?vela.outerHTML:'');
+  /* 2. Te toca hoy */
+  const T=AP.toca(t);
+  const corT=cor&&t.getDay()===0;o+='<h2 class="sec">Te toca hoy</h2><div class="aptoca">'+(ang?ang.outerHTML:'')+(corT?cor.outerHTML:'')+novs.map(x=>x.outerHTML).join('')+(rezo?rezo.outerHTML:'')+(T.length?'<div class="card apl">'+T.join('')+'</div>':'')+'</div>'+
+     '<div class="aplinks"><button class="btn ghost" data-d7="hub" data-v="vida">'+ic('path','sm')+' Mi vida espiritual</button><button class="btn ghost" data-d7="hub" data-v="apos">'+ic('heart','sm')+' Mi apostolado</button></div>';
+  /* 3. Evangelio */
+  o+=(viejo?viejo.outerHTML:'')+evN.map(x=>x.outerHTML).join('');
+  /* 4. Conoce tu Iglesia */
+  o+=AP.cono(k=>'data-act="go" data-v="apr" data-s="con"');
+  /* Ver más de hoy: tiempo, corona, color y santo, lecturas, Catecismo, Papa, frase, Explora */
+  let m='';if(cor&&!corT)m+=cor.outerHTML;if(col)m+=col.outerHTML;m+=antes.map(x=>x.outerHTML).join('');
+  if(mas){const inn=mas.querySelector('.in');if(inn){const tmp=document.createElement('div');tmp.innerHTML=inn.innerHTML;
+     /* la persona y el hecho ya están arriba */
+     const ck=[...tmp.querySelectorAll('.conk')].find(x=>/Conoce tu Iglesia/.test(x.textContent));if(ck){const nx=ck.nextElementSibling;if(nx&&nx.classList.contains('nextf'))nx.remove();ck.remove()}
+     m+=tmp.innerHTML}}
+  if(marRow&&t.getDay()!==1)m+=marRow.outerHTML;
+  if(exH)m+=exH.outerHTML+(exP?exP.outerHTML:'')+(exG?exG.outerHTML:'');
+  const ab=!!store.get('mashoy',0);
+  o+='<details class="mashoy"'+(ab?' open':'')+'><summary><b>Ver más de hoy</b><span class="small mut">Color y santo, lecturas, Catecismo, Papa, frase y accesos</span></summary><div class="in">'+m+'</div></details>';
+  o+=despues.map(x=>x.outerHTML).join('');
+  return o};
+
+/* ===== APÓSTOL: tres secciones ===== */
+SUBS.apo=[['vida','Mi vida'],['apos','Apostolado'],['med','Formación']];
+D5.DESC.apo='Para quien vive el Regnum Christi: tu vida espiritual, tu apostolado y tu formación, cada cosa en su lugar.';
+state.apt={vida:null,apos:null};
+AP.V0=VIEWS.apo;
+AP.strip=h=>h.replace(/<p class="d5d">[\s\S]*?<\/p>/,'').replace(/<div class="seg" role="group" aria-label="Secciones">[\s\S]*?<\/div>/,'');
+AP.viejo=(sub)=>{const k=state.sub.apo;state.sub.apo=sub;let h;try{h=AP.V0()}finally{state.sub.apo=k}return AP.strip(h)};
+VIEWS.apo=function(){
+  if(vyv())return AP.V0.apply(this,arguments);
+  let s=state.sub.apo;
+  if(['dir','apo','fichas'].includes(s)){state.apt.apos=s;s=state.sub.apo='apos';store.set('sub',state.sub)}
+  if(!['vida','apos','med'].includes(s))s=state.sub.apo='vida';
+  let h='<p class="d5d">'+esc(D5.DESC.apo)+'</p>'+segHtml('apo');
+  if(s==='med')return h+AP.viejo('med')+'<h2 class="sec">Para seguir formándote</h2><div class="aphub">'+[['book','El Catecismo en un año','apr','cat'],['quote','Ensayos del Regnum Christi','apr','ens'],['path','Año litúrgico','apr','anio']].map(([i,n,a,b])=>'<button class="aph" data-act="go" data-v="'+a+'" data-s="'+b+'">'+ic(i)+'<span><b>'+n+'</b></span><span class="aparr">›</span></button>').join('')+'</div>';
+  const tool=state.apt[s];
+  if(tool&&(AP.on(tool)||state.apEdit)){h+='<button class="btn ghost apback" data-d7="back" data-v="'+s+'">‹ '+esc(AP.HUB[s].n)+'</button>';
+    const n=AP.HUB[s].t.find(x=>x[0]===tool);h+='<h2 class="aptt">'+ic(n[2])+esc(n[1])+'</h2>';
+    return h+(AP.T[tool]?AP.T[tool]():AP.viejo(tool))}
+  return h+AP.hub(s)};
+AP.hub=s=>{const H=AP.HUB[s],ed=!!state.apEdit;
+  let h='<p class="d5s">'+esc(H.d)+'</p><div class="aphub">';
+  H.t.forEach(([id,n,i])=>{const on=AP.on(id);if(!on&&!ed)return;
+    h+=ed?'<label class="aph"><input type="checkbox" data-d7="herr" data-v="'+id+'"'+(on?' checked':'')+'>'+ic(i)+'<span><b>'+esc(n)+'</b></span></label>'
+      :'<button class="aph" data-d7="tool" data-v="'+s+':'+id+'">'+ic(i)+'<span><b>'+esc(n)+'</b><br><span class="small mut">'+esc(AP.estado(id)||'')+'</span></span><span class="aparr">›</span></button>'});
+  h+='</div><button class="btn ghost" data-d7="edit" style="margin-top:12px">'+(ed?'Listo':'Mis herramientas: elegir qué ver')+'</button>';
+  if(ed)h+='<p class="note">Desmarca lo que no uses y desaparecerá de aquí y de «Te toca hoy». Puedes volver a activarlo cuando quieras.</p>';
+  return h};
+
+/* ===== Herramientas nuevas ===== */
+AP.T={};
+const inp=(path,val,ph,type)=>'<input class="api" data-ap="'+path+'" type="'+(type||'text')+'" value="'+esc(val||'')+'" placeholder="'+esc(ph||'')+'">';
+const txa=(path,val,ph,rows)=>'<textarea class="api" data-ap="'+path+'" rows="'+(rows||4)+'" placeholder="'+esc(ph||'')+'">'+esc(val||'')+'</textarea>';
+
+/* --- Mi dirección espiritual (la tuya) --- */
+AP.DIRT=['Mi oración: cómo va, cuánto tiempo, qué me cuesta','Mi plan de vida: qué cumplo y qué no','Mi lucha principal: la virtud que busco y el defecto que combato','Mi familia, mi trabajo o mis estudios','Mi apostolado y mi equipo','Lo que me alegra, me inquieta o no entiendo','Una pregunta o decisión que quiero discernir'];
+AP.T.dirp=()=>{const D=AP.obj('dirp',{log:[]});
+  let h='<div class="card"><label class="small mut">Quién me acompaña</label>'+inp('dirp.quien',D.quien,'Nombre de tu director o directora')+'<label class="small mut" style="display:block;margin-top:10px">Próxima cita</label>'+inp('dirp.prox',D.prox,'','date')+'<p class="note" style="margin:6px 0 0">Un día antes te lo recordará la pestaña Hoy.</p></div>';
+  h+='<h2 class="sec">Para mi próxima cita</h2><p class="d5s">Anota durante la semana lo que quieres hablar, para no llegar en blanco.</p>'+txa('dirp.notas',D.notas,'Lo que quiero contar o preguntar…',5);
+  h+='<details class="mini"><summary>Ideas de temas</summary><div class="in"><ul class="tight">'+AP.DIRT.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><p class="small mut">Sé sincero y concreto: la dirección ayuda en la medida en que te muestras como eres.</p></div></details>';
+  h+='<h2 class="sec">Después de la cita</h2>'+txa('dirp.acuerdo',D.acuerdo,'Lo que acordamos: propósitos, consejos, lecturas…',4)+'<div class="row"><button class="btn" data-d7="dirok">Guardar cita</button></div><p class="note" style="margin-top:0">Al guardar, la cita pasa al historial, se marca en tu plan de vida y quedan en blanco las notas para la siguiente.</p>';
+  if(D.log&&D.log.length)h+='<h2 class="sec">Citas anteriores</h2>'+D.log.slice(0,12).map(x=>'<details class="mini"><summary>'+esc(cap(fCorta(x.f)))+'</summary><div class="in">'+(x.n?'<p class="small mut">Lo que llevé:</p><p>'+esc(x.n)+'</p>':'')+'<p class="small mut">Lo que acordamos:</p><p>'+esc(x.a||'—')+'</p></div></details>').join('');
+  return h};
+
+/* --- Mi plan de vida --- */
+AP.T.plan=()=>{const n=typeof rutDone==='function'?rutDone().length:0;
+  let h='<p class="d5s">Tu plan tiene dos partes: lo de cada día y los compromisos de la semana y del mes. Revísalo con tu director espiritual y crece despacio.</p>';
+  h+='<div class="card"><div class="lbl">Cada día</div><b>Tu rutina de hoy: '+n+' de '+RUTINA.length+'</b><div class="bar" style="margin:8px 0"><i style="width:'+Math.round(n/RUTINA.length*100)+'%"></i></div><button class="btn ghost" data-act="go" data-v="dia" data-s="rutina">Abrir mi rutina</button></div>';
+  h+='<h2 class="sec">Semana y mes</h2><div class="card apl">'+AP.PLAN.map(([id,nm])=>{const u=AP.ult(id),d=dias(u),f=AP.freq(id),tarde=u&&d>f;
+    return '<div class="aprow'+(tarde?' tarde':'')+'"><span><b>'+esc(nm)+'</b><br><span class="small mut">'+(u?(d===0?'Hoy':'Hace '+d+(d===1?' día':' días')):'Aún sin registrar')+' · <select class="apsel" data-d7f="'+id+'" aria-label="Frecuencia">'+AP.FREQ.map(([v,l])=>'<option value="'+v+'"'+(v===f?' selected':'')+'>'+l+'</option>').join('')+'</select></span></span><button class="btn'+(d===0?' ghost':'')+'" data-d7="plan" data-v="'+id+'">'+(d===0?ic('tick','sm'):'Lo hice')+'</button></div>'}).join('')+'</div>';
+  h+='<p class="note">Si algo se atrasa, aparece en Hoy, en «Te toca hoy». Sin culpas: es solo un recordatorio.</p>';
+  return h};
+
+/* --- Retiros --- */
+AP.TIPOS=['Retiro mensual','Retiro de un día','Retiro de fin de semana','Ejercicios espirituales'];
+AP.RPASOS=[['Silencio','Llega con tiempo, apaga las notificaciones y pide luz al Espíritu Santo.'],['Primera meditación','Unos 45 minutos con uno de los temas de abajo: lee el pasaje despacio y habla con Jesús.'],['Santa Misa','El centro del día. Ofrécele lo que estás viviendo en el retiro.'],['Segunda meditación','Otro tema, o vuelve sobre lo que más te movió en la primera.'],['Confesión','Si es posible, aprovecha para confesarte.'],['Examen del mes','¿Cómo voy con mi plan de vida y con el propósito del retiro anterior?'],['Propósito','Uno solo, concreto y que puedas revisar el próximo mes. Escríbelo abajo.']];
+AP.RTEMAS=[['Para qué fui creado','Mt 16, 24-26','Dios me creó para conocerlo, amarlo y servirlo. ¿Qué lugar ocupa Él en mis decisiones?'],['El pecado y la misericordia','Lc 15, 11-32','El Padre sale corriendo a abrazar al hijo que vuelve. ¿De qué necesito volver?'],['El llamado de Cristo Rey','Mt 4, 18-22','Jesús llama a seguirlo y a trabajar por su Reino. ¿Qué me pide hoy a mí?'],['La Encarnación','Lc 1, 26-38','Dios se hace hombre y María dice sí. ¿Dónde necesito decir sí?'],['Dos señores','Mt 6, 19-24','No se puede servir a Dios y al dinero. ¿Qué me ata el corazón?'],['La Pasión','Lc 22, 39-46','Jesús ora en Getsemaní y acepta la voluntad del Padre. Acompáñalo.'],['La Resurrección','Jn 20, 11-18','Jesús vivo llama a María por su nombre. Déjate encontrar por Él.'],['Para alcanzar amor','1 Jn 4, 7-19','Todo lo que tengo es don de Dios. ¿Cómo le respondo con amor?']];
+AP.T.ret=()=>{const R=AP.obj('ret',{lista:[]});
+  let h='';const ul=R.lista[0];
+  if(ul&&ul.p)h+='<div class="card tint"><div class="lbl">Tu propósito del último retiro</div><p style="margin:2px 0 4px"><b>'+esc(ul.p)+'</b></p><p class="small mut" style="margin:0">'+esc(ul.t)+' · '+esc(fCorta(ul.f))+'. ¿Cómo te ha ido con él?</p></div>';
+  h+='<div class="card"><label class="small mut">Próximo retiro</label>'+inp('ret.prox',R.prox,'','date')+'<label class="small mut" style="display:block;margin-top:10px">Tipo</label><select class="api" data-ap="ret.tipo">'+AP.TIPOS.map(x=>'<option'+(x===(R.tipo||AP.TIPOS[0])?' selected':'')+'>'+x+'</option>').join('')+'</select></div>';
+  h+='<h2 class="sec">El día del retiro</h2><p class="d5s">Si el retiro es organizado, sigue el horario de quien lo dirige. Si lo haces tú solo, esta es una guía.</p><ol class="vvst">'+AP.RPASOS.map(([a,b],i)=>'<li><span class="vn">'+(i+1)+'</span><div><b>'+esc(a)+'</b><p class="small" style="margin:2px 0 0">'+esc(b)+'</p></div></li>').join('')+'</ol>';
+  h+='<div class="row"><button class="btn ghost" data-act="go" data-v="orar" data-s="sil">Temporizador de silencio</button></div>';
+  h+='<h2 class="sec">Temas para meditar</h2><p class="d5s">Inspirados en los Ejercicios Espirituales de san Ignacio de Loyola.</p>'+AP.RTEMAS.map(([a,c,d])=>'<details class="mini"><summary>'+esc(a)+' <span class="mut small" style="font-weight:400">· '+esc(c)+'</span></summary><div class="in"><p>'+esc(d)+'</p></div></details>').join('');
+  h+='<h2 class="sec">Mi propósito</h2>'+txa('ret.prop',R.prop,'Un propósito concreto para este mes…',3)+'<div class="row"><button class="btn" data-d7="retok">Guardar retiro</button></div>';
+  if(R.lista.length)h+='<h2 class="sec">Retiros anteriores</h2><div class="card apl">'+R.lista.slice(0,12).map(x=>'<div class="aprow"><span><b>'+esc(x.t)+'</b> · <span class="small mut">'+esc(cap(fCorta(x.f)))+'</span><br><span class="small">'+esc(x.p||'Sin propósito anotado')+'</span></span></div>').join('')+'</div>';
+  return h};
+
+/* --- Lectura espiritual --- */
+AP.LIBROS=[['Imitación de Cristo','Tomás de Kempis'],['Introducción a la vida devota','San Francisco de Sales'],['Historia de un alma','Santa Teresa de Lisieux'],['Confesiones','San Agustín'],['Jesús de Nazaret','Benedicto XVI'],['Señor, enséñanos a orar','Regnum Christi']];
+AP.T.lec=()=>{const L=AP.obj('lec',{frases:[]});
+  let h='<div class="card"><label class="small mut">Libro</label>'+inp('lec.libro',L.libro,'Qué estás leyendo')+'<label class="small mut" style="display:block;margin-top:10px">Autor</label>'+inp('lec.autor',L.autor,'')+'<label class="small mut" style="display:block;margin-top:10px">Voy por</label>'+inp('lec.donde',L.donde,'Capítulo o página')+'</div>';
+  h+='<p class="note">Diez minutos al día rinden más que una hora de vez en cuando.</p>';
+  h+='<h2 class="sec">Frases que me tocaron</h2>'+txa('lec.nueva',L.nueva,'Copia una frase que quieras recordar…',3)+'<div class="row"><button class="btn ghost" data-d7="frase">Guardar frase</button></div>';
+  if(L.frases.length)h+='<div class="card">'+L.frases.slice(0,30).map(x=>'<p class="prayer" style="margin:0 0 4px">«'+esc(x.t)+'»</p><p class="small mut" style="margin:0 0 12px">'+esc(x.l||'')+'</p>').join('')+'</div>';
+  h+='<details class="mini"><summary>Libros para empezar</summary><div class="in">'+AP.LIBROS.map(([a,b])=>'<div class="aprow"><span><b>'+esc(a)+'</b><br><span class="small mut">'+esc(b)+'</span></span><button class="btn ghost" data-d7="libro" data-v="'+esc(a)+'|'+esc(b)+'">Leer este</button></div>').join('')+'</div></details>';
+  return h};
+
+/* --- Charlas y anuncio --- */
+AP.KER=[['Dios te ama','Jn 3, 16','Dios te creó por amor y tiene un plan para tu vida.'],['El pecado nos aleja de Él','Rm 3, 23','Todos hemos fallado, y solos no podemos volver.'],['Jesús murió y resucitó por ti','Rm 5, 8','En la cruz y en la Resurrección, Dios mismo viene a buscarnos.'],['Tu respuesta: creer y convertirte','Mc 1, 15','Abrirle la puerta a Jesús y dejar que cambie tu vida.'],['El Espíritu Santo y la Iglesia','Hch 2, 38','Dios te da su Espíritu y una familia para vivir la fe.']];
+AP.GUION=['Pregunta o historia para empezar (1 min)','Texto de la Biblia','Idea 1','Idea 2','Idea 3','Testimonio breve','Propuesta concreta para la semana','Oración final'];
+AP.DIN=[['Una palabra','Al empezar, cada uno dice en una palabra cómo llega. Rompe el hielo y ayuda a conocerse.'],['Lectio en grupo','Se lee el Evangelio dos veces. Cada uno comparte la palabra o frase que le tocó, sin debatir.'],['Propósito cruzado','Cada uno escribe su propósito de la semana y lo intercambia: rezará por el del otro.'],['Ver, juzgar y actuar','Un caso real: qué pasa, cómo lo ve Jesús y qué hacemos. Es el método del Encuentro.']];
+AP.T.charla=()=>{const C=AP.obj('charla',{});
+  let h='<h2 class="sec">El anuncio en 5 minutos</h2><p class="d5s">Lo esencial de la fe para contarlo a alguien que no conoce a Jesús.</p><ol class="vvst">'+AP.KER.map(([a,c,d],i)=>'<li><span class="vn">'+(i+1)+'</span><div><b>'+esc(a)+'</b> <span class="small mut">'+esc(c)+'</span><p class="small" style="margin:2px 0 0">'+esc(d)+'</p></div></li>').join('')+'</ol>';
+  h+='<h2 class="sec">Arma tu charla</h2><p class="d5s">Una charla de 15 a 20 minutos con esta estructura.</p><button class="btn ghost" data-d7="guion">Poner la estructura en mi guion</button>'+txa('charla.guion',C.guion,'Tema de tu charla…',9)+'<div class="row"><button class="btn ghost" data-d7="share" data-v="charla.guion">Compartir</button></div>';
+  h+='<h2 class="sec">Tu testimonio en 3 partes</h2><div class="card"><p style="margin-top:0"><b>1. Antes:</b> cómo era tu vida sin Cristo o lejos de Él.<br><b>2. El encuentro:</b> qué pasó y quién te ayudó.<br><b>3. Ahora:</b> qué cambió y qué sigues luchando.</p><p class="small mut" style="margin:0">Tres minutos, concreto y centrado en Jesús, no en ti. Sin detalles que no ayuden.</p></div>'+txa('charla.test',C.test,'Escribe tu testimonio…',5);
+  h+='<h2 class="sec">Dinámicas para grupos</h2>'+AP.DIN.map(([a,b])=>'<details class="mini"><summary>'+esc(a)+'</summary><div class="in"><p>'+esc(b)+'</p></div></details>').join('');
+  h+='<h2 class="sec">Para abrir y cerrar</h2><details class="mini"><summary>Al empezar: Ven, Espíritu Santo</summary><div class="in"><p class="prayer">'+esc(oraT('vensp'))+'</p></div></details><details class="mini"><summary>Al terminar: Bajo tu amparo</summary><div class="in"><p class="prayer">'+esc(oraT('amparo'))+'\n\n'+esc(oraT('rcinv'))+'</p></div></details>';
+  return h};
+
+/* --- Oraciones para el apostolado --- */
+AP.OAPO=[['Antes de comer','Bendícenos, Señor, y bendice estos alimentos que por tu bondad vamos a recibir. Por Cristo, nuestro Señor. Amén.',0],['Con un enfermo','Señor Jesús, que pasaste haciendo el bien y sanando a los enfermos: mira a tu hijo (tu hija) que sufre. Dale tu paz, alivia su dolor y, si es tu voluntad, devuélvele la salud. Que sienta que no está solo. Amén.',1],['Antes de un apostolado','Señor, voy en tu nombre. Habla tú por mis palabras, ama tú por mis gestos. Que no me busque a mí, sino a ti en los demás. ¡Cristo, Rey nuestro! ¡Venga tu Reino! Amén.',1],['Por las vocaciones','«Rueguen al dueño de la mies que envíe trabajadores a su mies» (Mt 9, 38). Señor, envía a tu Iglesia sacerdotes, consagrados y familias santas, y dame un corazón dispuesto a lo que me pidas. Amén.',1]];
+AP.T.oapo=()=>'<p class="d5s">Para visitas, reuniones y actividades. Las marcadas «de la app» son sencillas, escritas para ayudarte; puedes usar tus palabras.</p>'+AP.OAPO.map(([a,t,m],i)=>'<details class="mini"'+(i===0?' open':'')+'><summary>'+esc(a)+(m?' <span class="small mut" style="font-weight:400">· de la app</span>':'')+'</summary><div class="in"><p class="prayer">'+esc(t)+'</p><div class="row">'+sayBtn('oapo'+i,t)+'</div></div></details>').join('')+'<div class="row" style="margin-top:12px"><button class="btn ghost" data-act="go" data-v="orar" data-s="ora">Todas las oraciones</button></div>';
+
+/* --- Misiones y actividades --- */
+AP.PLANT={
+ vacio:['Actividad nueva',[]],
+ mision:['Misión de Semana Santa',['Hablar con el párroco del lugar y pedir permiso','Formar el equipo y repartir encargos','Programa por día: visitas, catequesis, Misa','Materiales: evangelios, rosarios, estampas','Transporte, comida y alojamiento','Permisos de los padres (si van menores)','Misa de envío','Reunión de evaluación al volver']],
+ enfermos:['Visita a enfermos',['Avisar a la familia y acordar la hora','Preguntar si desea confesarse, comulgar o recibir la Unción, y avisar al sacerdote','Llevar una estampa o un rosario','Rezar con él o con ella','Anotar sus intenciones','Acordar la próxima visita']],
+ jovenes:['Actividad con jóvenes',['Objetivo y tema','Lugar, fecha y hora','Invitar (lista de nombres)','Dinámica de apertura','Charla o testimonio','Momento de oración','Algo para compartir','Seguimiento de cada uno']],
+ ayuda:['Campaña de ayuda',['A quién se ayuda y qué se necesita','Coordinar con la parroquia o la institución','Difundir','Recoger y organizar','Entregar','Agradecer y contar cómo salió']]
+};
+AP.T.acts=()=>{const A=AP.get('acts')||[];
+  let h='<div class="card"><div class="lbl">Nueva</div><select class="api" id="actp">'+Object.keys(AP.PLANT).map(k=>'<option value="'+k+'">'+AP.PLANT[k][0]+'</option>').join('')+'</select><input class="api" id="actf" type="date" style="margin-top:8px"><div class="row" style="margin-bottom:0"><button class="btn" data-d7="actnew">Crear</button></div><p class="note" style="margin:6px 0 0">Cada plantilla trae su lista de tareas; puedes cambiarla después.</p></div>';
+  if(!A.length)return h+'<p class="note">Aún no tienes actividades. Crea una con una plantilla.</p>';
+  A.slice().sort((a,b)=>(a.f||'9')<(b.f||'9')?-1:1).forEach(a=>{const i=A.indexOf(a),hechas=a.tareas.filter(x=>x.ok).length;
+    h+='<details class="vvora"'+(state.actO===a.id?' open':'')+' data-id="'+a.id+'"><summary><span><b>'+esc(a.n)+'</b><br><span class="small mut">'+(a.f?esc(cap(fCorta(a.f)))+' · ':'')+hechas+' de '+a.tareas.length+' tareas</span></span></summary><div class="in">'+
+     inp('acts.'+i+'.n',a.n,'Nombre')+inp('acts.'+i+'.f',a.f,'','date')+
+     '<div class="apl" style="margin:8px 0">'+a.tareas.map((x,j)=>'<label class="chk"><input type="checkbox" data-d7="tarea" data-v="'+i+':'+j+'"'+(x.ok?' checked':'')+'><span>'+esc(x.t)+'</span></label>').join('')+'</div>'+
+     '<div class="row" style="margin:0"><input class="api" id="tn'+i+'" placeholder="Agregar tarea" style="flex:1"><button class="btn ghost" data-d7="tnew" data-v="'+i+'">Agregar</button></div>'+
+     txa('acts.'+i+'.notas',a.notas,'Notas, nombres, teléfonos…',3)+
+     '<div class="row"><button class="btn ghost" data-d7="actshare" data-v="'+i+'">Compartir por WhatsApp</button><button class="btn ghost" data-d7="actdel" data-v="'+i+'">'+(state.actDel===a.id?'¿Seguro? Toca otra vez':'Borrar')+'</button></div></div></details>'});
+  return h};
+
+/* ===== Persona y hecho del día en Ven y verás ===== */
+{const f=VV.hoy;VV.hoy=function(){let h=f.apply(this,arguments);const c=AP.cono(k=>'data-d7="vvcon" data-v="'+k+'"');if(!c)return h;const k=h.indexOf('<h2 class="sec">Tu camino</h2>');return k<0?h+c:h.slice(0,k)+c+h.slice(k)}}
+{const f=VV.apr;VV.apr=function(){if(state.vvCon){const C=conoHoy(),x=C&&C[state.vvCon];if(x)return '<div style="margin:0 0 12px"><button class="btn ghost" data-d7="vvconx">‹ Volver</button></div>'+conoHtml(x,state.vvCon,'hoy')}return f.apply(this,arguments)}}
+
+/* ===== Eventos ===== */
+AP.path=(p,v)=>{const [k,...r]=p.split('.');let o=AP.get(k);if(o==null)o=/^\d/.test(r[0]||'')?[]:{};let c=o;for(let i=0;i<r.length-1;i++)c=c[r[i]];c[r[r.length-1]]=v;AP.set(k,o)};
+const apInput=e=>{const el=e.target.closest('[data-ap]');if(el)AP.path(el.dataset.ap,el.value);const s=e.target.closest('[data-d7f]');if(s&&e.type==='change'){const f=AP.get('planf')||{};f[s.dataset.d7f]=+s.value;AP.set('planf',f);render(true)}};
+document.addEventListener('input',apInput);document.addEventListener('change',apInput);
+document.addEventListener('toggle',e=>{const d=e.target;if(d.matches&&d.matches('details.mashoy'))store.set('mashoy',d.open?1:0);if(d.matches&&d.matches('details.vvora[data-id]')&&d.open)state.actO=d.dataset.id},true);
+AP.compartir=txt=>{try{if(navigator.share){navigator.share({text:txt}).catch(()=>{});return}}catch(e){}window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank','noopener')};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d7]');if(!b)return;const a=b.dataset.d7,v=b.dataset.v;
+  if(a==='hub'){state.tab='apo';store.set('tab','apo');state.sub.apo=v;state.apt[v]=null;store.set('sub',state.sub);render()}
+  else if(a==='tool'){const [s,t]=v.split(':');state.tab='apo';store.set('tab','apo');state.sub.apo=s;state.apt[s]=t;store.set('sub',state.sub);render()}
+  else if(a==='back'){state.apt[v]=null;render()}
+  else if(a==='edit'){state.apEdit=!state.apEdit;render(true)}
+  else if(a==='herr'){const H=AP.get('herr')||{};H[v]=b.checked;AP.set('herr',H)}
+  else if(a==='plan'){AP.hecho(v);celebrar();render(true)}
+  else if(a==='dirok'){const D=AP.obj('dirp',{log:[]});D.log=[{f:dHoy(),n:D.notas||'',a:D.acuerdo||''}].concat(D.log||[]);D.notas='';D.acuerdo='';if(D.prox&&dias(D.prox)>=0)D.prox='';AP.set('dirp',D);AP.hecho('dir');celebrar();render(true)}
+  else if(a==='retok'){const R=AP.obj('ret',{lista:[]});R.lista=[{f:dHoy(),t:R.tipo||AP.TIPOS[0],p:R.prop||''}].concat(R.lista);R.prop='';if(R.prox&&dias(R.prox)>=0)R.prox='';AP.set('ret',R);if(/mensual/i.test(R.lista[0].t))AP.hecho('ret');celebrar();render(true)}
+  else if(a==='frase'){const L=AP.obj('lec',{frases:[]});if((L.nueva||'').trim()){L.frases=[{t:L.nueva.trim(),l:L.libro||''}].concat(L.frases);L.nueva='';AP.set('lec',L);render(true)}}
+  else if(a==='libro'){const [t,au]=v.split('|'),L=AP.obj('lec',{frases:[]});L.libro=t;L.autor=au;L.donde='';AP.set('lec',L);render(true)}
+  else if(a==='guion'){const C=AP.obj('charla',{});C.guion=AP.GUION.map(x=>x+':\n').join('\n')+(C.guion?'\n'+C.guion:'');AP.set('charla',C);render(true)}
+  else if(a==='share'){const [k,f]=v.split('.');const t=(AP.get(k)||{})[f];if(t)AP.compartir(t)}
+  else if(a==='actnew'){const A=AP.get('acts')||[],p=AP.PLANT[$('#actp').value]||AP.PLANT.vacio,id='a'+Date.now();A.push({id,n:p[0],f:$('#actf').value||'',tareas:p[1].map(t=>({t,ok:false})),notas:''});AP.set('acts',A);state.actO=id;render(true)}
+  else if(a==='tarea'){const [i,j]=v.split(':').map(Number),A=AP.get('acts')||[];if(A[i]){A[i].tareas[j].ok=b.checked;AP.set('acts',A);state.actO=A[i].id}}
+  else if(a==='tnew'){const A=AP.get('acts')||[],x=$('#tn'+v);if(A[+v]&&x&&x.value.trim()){A[+v].tareas.push({t:x.value.trim(),ok:false});AP.set('acts',A);state.actO=A[+v].id;render(true)}}
+  else if(a==='actshare'){const x=(AP.get('acts')||[])[+v];if(x)AP.compartir(x.n+(x.f?' · '+cap(fCorta(x.f)):'')+'\n\n'+x.tareas.map(t=>(t.ok?'✅ ':'⬜ ')+t.t).join('\n')+(x.notas?'\n\n'+x.notas:''))}
+  else if(a==='actdel'){const A=AP.get('acts')||[],x=A[+v];if(!x)return;if(state.actDel===x.id){A.splice(+v,1);AP.set('acts',A);state.actDel=null}else state.actDel=x.id;render(true)}
+  else if(a==='vvcon'){state.tab='apr';store.set('tab','apr');state.vvCon=v;state.vvL=null;render()}
+  else if(a==='vvconx'){state.vvCon=null;state.tab='hoy';store.set('tab','hoy');render()}
+});
+document.addEventListener('click',e=>{if(e.target.closest('[data-act="tab"],[data-act="go"]'))state.vvCon=null},true);
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
