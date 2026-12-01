@@ -68,14 +68,16 @@ async def main():
         await debe(pg, '.d5g .art', 'Explora con 4 imágenes', 4)
         await debe(pg, '.aa.modo', 'píldora del camino')
         await clic(pg, '[data-d10="r"][data-v="0"]', 'Empezar el rato con Dios')
-        for i in range(3): await clic(pg, '.vvrato .gnav .btn:last-child', 'paso %d' % (i + 1))
+        await debe(pg, '.vvrato .vvpaso', 'los 3 pasos seguidos', 3)
+        await clic(pg, '.vvrato > .btn.big', 'Amén. Terminé')
         await debe(pg, '.vvmain.ok', 'rato con Dios marcado como hecho')
         for t, extra in [('misa', '.vvparte'), ('orar', 'details.vvora'), ('apr', '.vvli')]:
             await clic(pg, '#tabs [data-v="%s"]' % t, 'pestaña ' + t); await debe(pg, extra, 'contenido de ' + t)
         await clic(pg, '#tabs [data-v="orar"]', 'Orar')
         await clic(pg, '[data-d6="vvo"][data-v="noche"]', 'Oración de la noche'); await debe(pg, 'ol.vvst li', 'pasos de la noche', 6)
         await clic(pg, '[data-d6="vvo"][data-v="ros"]', 'Rosario'); await debe(pg, '#rflow', 'Rosario guiado')
-        await clic(pg, '#tabs [data-v="apr"]', 'Aprender'); await clic(pg, '[data-d6="lec"][data-v="0"]', 'lección 1'); await debe(pg, '.vvlec', 'lección abierta')
+        await clic(pg, '#tabs [data-v="apr"]', 'Aprender'); await clic(pg, '[data-d6="lec"][data-v="0"]', 'lección 1'); await debe(pg, '.vvlec .vvtx', 'lección completa', 3)
+        await clic(pg, '#tabs [data-v="misa"]', 'Misa'); await clic(pg, '[data-d6="vvm"][data-v="vivo"]', 'Misa paso a paso'); await debe(pg, '.mvp', 'Misa paso a paso completa', 10)
         await ctx.close()
 
         print('3. Apóstol')
