@@ -1037,6 +1037,7 @@ html.vyv .seg button{min-height:48px;font-size:1rem}
 .mvp{scroll-margin-top:12px;min-height:0!important;margin:10px 0}
 .mvp.omite{opacity:.6}
 .mvs{margin-top:22px}
+.lcr{margin:-4px 2px 10px;font-size:.74rem}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -4017,6 +4018,14 @@ VV.leccion=(i)=>{const x=VV.LEC[i],L=store.get('vvl',{});
   h+='<div class="say"><b>Para llevar</b>'+esc(x.c)+'</div>';
   h+='<div class="gnav"><button class="btn ghost" data-d6="lp" data-v="-1">‹ Lecciones</button><button class="btn" data-d6="lok" data-v="'+i+'">'+(i<VV.LEC.length-1?'Hecha · siguiente ›':'Terminar')+'</button></div></div>';
   return h};
+/* ===== Diseño 14 (dic 2026): una pintura distinta para cada una de las 12 lecciones =====
+   8 pinturas nuevas de dominio público (assets/lec/, ver tareas/lecciones.json) + 4 de la app. Ninguna se repite. */
+const LECI={"creacion": "Miguel Ángel, La creación de Adán (c. 1512) · dominio público", "trinidad": "Andréi Rubliov, La Trinidad (c. 1425) · dominio público", "pentecostes": "El Greco, Pentecostés (c. 1600) · dominio público", "jeronimo": "Caravaggio, San Jerónimo escribiendo (c. 1606) · dominio público", "sacramentos": "Rogier van der Weyden, Los siete sacramentos (c. 1445) · dominio público", "prodigo": "Rembrandt, El regreso del hijo pródigo (c. 1668) · dominio público", "moises": "Rembrandt, Moisés con las Tablas de la Ley (1659) · dominio público", "angelus": "Jean-François Millet, El Ángelus (1859) · dominio público"};
+const LECK=['creacion','corazon','trinidad','pentecostes','virgen','plaza','jeronimo','sacramentos','cena','prodigo','moises','angelus'];
+LECK.forEach((k,i)=>{if(VV.LEC[i])VV.LEC[i].k=k});
+{const f=thImg;thImg=k=>LECI[k]?'<img src="assets/lec/'+k+'-t.webp" alt="" decoding="async" loading="lazy" style="object-position:50% 50%" onerror="this.onerror=null;this.src=\'assets/img/basilica-t.webp\'">':f(k)}
+artCard=function(k,kick,title,sub,attrs){k=(FE[k]||LECI[k])?k:'basilica';return '<button class="art" '+attrs+' aria-label="'+esc(title)+'">'+thImg(k)+'<span class="at">'+(kick?'<span class="kk">'+esc(kick)+'</span>':'')+'<b>'+esc(title)+'</b>'+(sub?'<span>'+esc(sub)+'</span>':'')+'</span></button>'};
+{const f=VV.leccion;VV.leccion=i=>{const k=VV.LEC[i].k,c=LECI[k]||(FE[k]&&FE[k][3])||'';return f(i).replace('</div><div class="lbl">','</div>'+(c?'<p class="small mut lcr">'+esc(c)+'</p>':'')+'<div class="lbl">')}}
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
