@@ -3338,7 +3338,9 @@ VV.hoy=function(){
   /* Tu camino */
   {const i=VV.sig();h+='<h2 class="sec">Tu camino</h2><p class="d5s">Lecciones cortas para conocer la fe, una a la vez.</p>'+(i<VV.LEC.length?artCard(VV.LEC[i].k,'Lección '+(i+1)+' de '+VV.LEC.length,VV.LEC[i].t,VV.LEC[i].s,'data-d6="lec" data-v="'+i+'"'):'<div class="card tint"><b>¡Terminaste el camino!</b><p class="small" style="margin:4px 0 0">Puedes repasar cualquier lección en Aprender. Si quieres ir más hondo, prueba el modo Apóstol.</p></div>')}
   h+='<h2 class="sec d5h">Explora</h2><p class="d5s">Toca una imagen para ir a esa sección.</p><div class="d5g">'+
-    artCard('cruz' in FE?'cruz':'virgen','Orar','Las oraciones básicas','Padre Nuestro, Ave María…','data-act="go" data-v="orar"')+
+    artCard('virgen','Orar','Reza el Rosario','Guiado, cuenta por cuenta','data-act="go" data-v="orar" data-vvo="ros"')+
+    artCard('getsemani','Orar','Oración de la noche','5 minutos antes de dormir','data-act="go" data-v="orar" data-vvo="noche"')+
+    artCard('corazon','Orar','Las oraciones básicas','Padre Nuestro, Ave María…','data-act="go" data-v="orar" data-vvo="bas"')+
     artCard('cena','Misa','La Misa en imágenes','Cuándo sentarse y qué responder','data-act="go" data-v="misa"')+'</div>';
   h+='<figure class="quote"><span class="qm">“</span><blockquote>'+esc(FD[1])+'</blockquote><figcaption><b>'+esc(FD[0])+'</b>'+(FD[2]?' · '+esc(FD[2]):'')+'</figcaption><div class="kk">Frase del día</div></figure>';
   return h};
@@ -3348,7 +3350,8 @@ VV.TIEMPO={'Adviento':'Cuatro semanas para preparar el corazón y esperar a Jes�
 VV.ORA=[['cruz','virgen','Al empezar y terminar cualquier oración.'],['padre','corazon','La oración que Jesús mismo nos enseñó.'],['ave','inmaculada','Saludamos a María con las palabras del ángel.'],['gloria','resurreccion','Una alabanza corta a Dios: Padre, Hijo y Espíritu Santo.'],['guarda','plaza','Antes de dormir o al salir de casa.'],['contri','getsemani','Para pedir perdón a Dios, por la noche o al confesarte.'],['credoap','basilica','Lo que creemos los católicos, en pocas líneas.']];
 VV.orar=function(){
   const s=state.vvo||'bas';
-  let h='<div class="seg" role="group" aria-label="Secciones">'+[['bas','Oraciones básicas'],['ros','Rosario']].map(([id,n])=>'<button data-d6="vvo" data-v="'+id+'" aria-pressed="'+(s===id)+'">'+n+'</button>').join('')+'</div>';
+  let h='<div class="seg" role="group" aria-label="Secciones">'+[['bas','Oraciones'],['ros','Rosario'],['noche','Noche']].map(([id,n])=>'<button data-d6="vvo" data-v="'+id+'" aria-pressed="'+(s===id)+'">'+n+'</button>').join('')+'</div>';
+  if(s==='noche')return h+VV.noche();
   if(s==='ros'){state.sub.orar='ros';return h+'<p class="d5s">María te acompaña: baja con el dedo y reza cuenta por cuenta. No necesitas saberlo de memoria.</p>'+VV.sinSeg(VV.V0.orar())}
   h+='<p class="d5s">Empieza por la primera y avanza a tu ritmo. Toca «Escuchar» para oírla.</p>';
   VV.ORA.forEach(([id,k,cuando],i)=>{const o=ORACIONES.find(x=>x.id===id);if(!o)return;
@@ -3356,6 +3359,14 @@ VV.orar=function(){
       (id==='cruz'?'<div class="vvfig">'+VV.CRUZ+'<ol class="small"><li>En el nombre del Padre: <b>en la frente</b>.</li><li>y del Hijo: <b>en el pecho</b>.</li><li>y del Espíritu: <b>hombro izquierdo</b>…</li><li>…Santo: <b>hombro derecho</b>. Amén.</li></ol></div>':'<div class="vvimg">'+feImg(FE[k]||FE.basilica,true)+'</div>')+
       '<p class="prayer">'+esc(o.t)+'</p><div class="row">'+sayBtn('vo_'+id,o.t.replace(/\n/g,' '))+'</div><p class="small">'+esc(o.m)+'</p></div></details>'});
   return h};
+VV.NOCHE=[
+ ['Ponte en presencia de Dios','Busca un momento tranquilo. Haz la Señal de la Cruz y dile a Dios: «Aquí estoy».',null],
+ ['Da gracias','Piensa en tres cosas buenas de hoy, por pequeñas que sean, y dale gracias a Dios por cada una.',null],
+ ['Mira tu día con Jesús','Repasa el día como una película. ¿Dónde amé? ¿Dónde fallé? Sin angustia: Él lo mira contigo con cariño.',null],
+ ['Pide perdón','Si fallaste en algo, díselo con sencillez. Puedes usar esta oración:','contri'],
+ ['Pon en sus manos a los tuyos','Reza un Ave María por tu familia y por alguien que lo necesite, y pide la ayuda de tu ángel.','guarda'],
+ ['Descansa en Dios','Termina con estas palabras de Jesús en la cruz, que la Iglesia reza cada noche: «En tus manos, Señor, encomiendo mi espíritu» (Lc 23, 46). Haz la Señal de la Cruz.',null]];
+VV.noche=()=>'<div class="vvimg big">'+feImg(FE.getsemani,true)+'</div><p class="d5s">Cinco minutos antes de dormir para terminar el día con Dios. Sigue los pasos con calma.</p><ol class="vvst">'+VV.NOCHE.map(([t,d,o],i)=>'<li><span class="vnum">'+(i+1)+'</span><div><b>'+esc(t)+'</b><p class="small" style="margin:2px 0 6px">'+esc(d)+'</p>'+(o?'<p class="prayer">'+esc(oraT(o))+'</p>':'')+'</div></li>').join('')+'</ol><div class="row">'+sayBtn('vvnoche',VV.NOCHE.map(x=>x[0]+'. '+x[1]).join(' '))+'<button class="btn" data-act="oredone">Terminé mi oración</button></div>';
 VV.sinSeg=h=>h.replace(/<p class="d5d">[\s\S]*?<\/p>/,'').replace(/<div class="seg" role="group" aria-label="Secciones">[\s\S]*?<\/div>/,'').replace(/<button class="btn ghost" style="min-height:36px;margin:10px 0 0" data-act="sub" data-v="mas">‹ Más<\/button>/,'');
 
 /* --- MISA en imágenes --- */
@@ -3427,7 +3438,7 @@ renderNav=function(){if(!vyv())return renderNav6.apply(this,arguments);
 /* Si se llega a una sección de Apóstol (por ejemplo desde el buscador), se cambia a Apóstol */
 const ir6=D3.ir;D3.ir=g=>{if(vyv()&&!VV.TABS.includes(g.tab))store.set('modo','apo');ir6(g)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act="tab"],[data-act="go"]');if(!b||!vyv())return;
-  if(!VV.TABS.includes(b.dataset.v)){store.set('modo','apo')}else{state.vvL=null;state.vvm='';state.vvGlos=false;if(b.dataset.v==='orar'&&b.dataset.s==='ros')state.vvo='ros'}},true);
+  if(!VV.TABS.includes(b.dataset.v)){store.set('modo','apo')}else{state.vvL=null;state.vvm='';state.vvGlos=false;if(b.dataset.vvo)state.vvo=b.dataset.vvo;else if(b.dataset.v==='orar'&&b.dataset.s==='ros')state.vvo='ros'}},true);
 /* Ajustes */
 const viewAjustes6=viewAjustes;
 viewAjustes=function(){return '<div class="card"><h3>Tu camino</h3>'+VV.sw()+'<p class="note" style="margin:6px 0 0"><b>Ven y verás</b>: lo básico, explicado con imágenes. <b>Apóstol</b>: la app completa del Regnum Christi. Lo que guardaste se mantiene al cambiar.</p></div>'+viewAjustes6.apply(this,arguments)};
