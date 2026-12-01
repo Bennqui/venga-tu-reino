@@ -1,0 +1,94 @@
+{
+ "clave": "santo-nuestra-senora-de-guadalupe",
+ "origen": "2026-12-12",
+ "celebracionOrigen": "Nuestra Señora de Guadalupe, Patrona de América",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Zacarías 2, 14-17",
+   "resumen": "El profeta invita a la hija de Sión a gritar de alegría, porque el Señor viene a habitar en medio de ella. Muchas naciones se unirán al Señor y serán su pueblo, y toda la humanidad debe guardar silencio ante Él."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Judit 13, 18-19",
+   "resumen": "En lugar de un salmo se proclama un canto del libro de Judit: el pueblo bendice a la mujer valiente que lo salvó, bendita entre todas las mujeres, cuya esperanza nunca se borrará del corazón de quienes recuerdan el poder de Dios."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 39-47",
+   "resumen": "María va de prisa a la montaña de Judea para visitar a su prima Isabel. Al oír su saludo, el niño salta de gozo en el seno de Isabel, que, llena del Espíritu Santo, la llama bendita entre las mujeres; y María responde alabando a Dios, su salvador."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 39-47",
+  "resumen": [
+   "Después de que el ángel le anunció que sería la Madre del Hijo de Dios, María no se queda en su casa pensando en sí misma. Se pone en camino y va de prisa a un pueblo de la montaña de Judea, donde vive su prima Isabel, que en su vejez espera un hijo.",
+   "María entra en la casa de Zacarías y saluda a Isabel. En cuanto Isabel oye el saludo, el niño que lleva en su seno, el futuro Juan el Bautista, salta de alegría. Isabel queda llena del Espíritu Santo y exclama en voz alta que María es bendita entre las mujeres y bendito el fruto de su vientre.",
+   "Isabel se pregunta con humildad quién es ella para que la madre de su Señor venga a visitarla, y llama dichosa a María por haber creído que se cumpliría lo que Dios le prometió. Entonces María rompe a cantar: su alma glorifica al Señor y su espíritu se llena de júbilo en Dios, su salvador."
+  ],
+  "contexto": "Nazaret estaba en Galilea, al norte, y la montaña de Judea, cerca de Jerusalén, al sur: eran varios días de camino a pie, por senderos difíciles. Que María hiciera ese viaje recién recibido el anuncio del ángel muestra su prontitud para servir. Las palabras de Isabel, bendita tú entre las mujeres, recuerdan las que el pueblo de Israel dijo a Judit, la heroína que lo salvó, y que hoy se cantan en lugar del salmo. La Iglesia une la escena de la Visitación a la fiesta de Guadalupe porque también en el Tepeyac María salió al encuentro de un pueblo para llevarle a su Hijo.",
+  "significado": "Zacarías anuncia que el Señor viene a habitar en medio de su pueblo y que muchas naciones se unirán a Él; en María esa promesa se cumple, porque lleva en su seno al Dios con nosotros. En la Visitación, María no lleva solo ayuda a su prima: lleva a Jesús, y su sola presencia llena de Espíritu Santo y de alegría aquella casa. Eso mismo celebramos hoy con la Virgen de Guadalupe: en 1531 María salió al encuentro de un indígena sencillo, Juan Diego, y por él de todo un continente, para mostrarle a su Hijo. Por eso la llamamos Patrona y Madre de América, también de Venezuela. En pleno Adviento, ella nos enseña a esperar a Jesús con prisa por servir y con el corazón lleno de gratitud. Quien recibe a Cristo no puede quedarse quieto: sale, visita, consuela y canta las maravillas de Dios.",
+  "hoy": [
+   "Visita o llama hoy a un familiar mayor, enfermo o solo, como María visitó a Isabel, y llévale tu tiempo y tu alegría.",
+   "Reza una decena del Rosario ante una imagen de la Virgen de Guadalupe, pidiendo por Venezuela y por toda América.",
+   "Antes de dormir, haz tu propio Magníficat: escribe tres cosas concretas por las que hoy quieres darle gracias a Dios."
+  ],
+  "pregunta": "¿A quién podría visitar yo en estos días de Adviento para llevarle, como María, la alegría de Jesús?",
+  "oracion": "Virgen de Guadalupe, Madre del verdadero Dios por quien se vive, tú que fuiste de prisa a servir a Isabel, enséñame a salir de mí mismo para llevar a Jesús a los demás. Cuida a mi familia, a Barquisimeto y a toda Venezuela bajo tu manto. Que mi alma, como la tuya, glorifique siempre al Señor. Amén.",
+  "sencillo": [
+   "María va de prisa a visitar a su prima Isabel, que espera un bebé.",
+   "Al oír su saludo, el niño salta de alegría en el vientre de Isabel.",
+   "Isabel la llama bendita, y María alaba a Dios con alegría."
+  ],
+  "preguntaSencilla": "¿Cómo puedo llevar a Jesús a alguien hoy, como María?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Judit 13, 18-19",
+   "respuesta": "Tú eres el orgullo de nuestra raza."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "La Visitación de María a Isabel",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta el encuentro de dos mujeres llenas de Dios. María llega a casa de Isabel, el niño salta de gozo en el seno de su madre, Isabel la proclama bendita y María alaba a Dios, su salvador.",
+   "ensenanza": "Quien lleva a Jesús dentro lo comunica con su sola presencia; la fe verdadera se pone en camino para servir y se convierte en alabanza."
+  },
+  "homilia": "Escucha pensando en cómo María salió al encuentro de Isabel y de Juan Diego, y en a quién te pide ella hoy que visites con el amor de Jesús.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Dichosa tú, que has creído, porque se cumplirá cuanto te fue anunciado de parte del Señor.",
+   "cita": "Lucas 1, 45"
+  },
+  "luces": [
+   "María no se queda con el regalo de Dios: sale de prisa a servir.",
+   "Donde llega María, llega Jesús, y con Él el Espíritu Santo y la alegría.",
+   "La fe de María es confianza: creyó que Dios cumpliría su palabra.",
+   "En el Tepeyac, la Virgen salió al encuentro de los pequeños para llevarles a su Hijo."
+  ],
+  "conexion": {
+   "cita": "Apocalipsis 12, 1",
+   "idea": "Juan ve en el cielo una gran señal: una mujer vestida de sol, con la luna bajo sus pies. La Iglesia ha visto en esa mujer a María, y así se representa a la Virgen de Guadalupe en la tilma de Juan Diego."
+  },
+  "ver": [
+   "¿Hay en mi familia o en mi edificio alguien mayor, enfermo o solo al que nunca visito?",
+   "¿En mi trabajo me guardo lo que sé y lo que tengo, o lo pongo al servicio de los demás?",
+   "¿Cómo vivo en Barquisimeto y en Venezuela el cariño a la Virgen: es solo costumbre o me lleva de verdad a Jesús?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús la prisa de María por servir a su prima?",
+   "¿Qué virtudes están en juego: la caridad, la humildad, la fe confiada?",
+   "Cuando recibo algo bueno de Dios, ¿lo comparto o me lo quedo para mí?"
+  ],
+  "actuar": [
+   "Conversión: esta semana, rezar cada noche el Magníficat o un Avemaría lento, dándole gracias a Dios por algo concreto del día.",
+   "Apostolado: visitar o llamar antes de Navidad a una persona sola o enferma y regalarle una estampa de la Virgen o un rato de compañía."
+  ],
+  "compartir": "Me impresionó que María, apenas supo que iba a ser la Madre de Jesús, salió corriendo a ayudar a su prima. Yo a veces recibo cosas buenas de Dios y me las quedo. Esta semana quiero visitar a mi tía, que está sola, y llevarle un poco de alegría."
+ }
+}

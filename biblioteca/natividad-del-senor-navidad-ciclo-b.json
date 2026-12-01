@@ -1,0 +1,107 @@
+{
+ "clave": "natividad-del-senor-navidad-ciclo-b",
+ "origen": "2026-12-25",
+ "celebracionOrigen": "Natividad del Señor (Misa del día)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 52, 7-10",
+   "resumen": "El profeta canta lo hermosos que son los pies del mensajero que llega por los montes anunciando la paz y la salvación. Los centinelas gritan de alegría porque ven con sus propios ojos que el Señor vuelve a Sión, y todos los confines de la tierra contemplan la salvación de Dios."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 97(98), 1bcde. 2-3ab. 3cd-4. 5-6",
+   "resumen": "Un canto nuevo al Señor que ha hecho maravillas: ha dado a conocer su salvación a todas las naciones y se ha acordado de su amor y su fidelidad; por eso toda la tierra lo aclama con música y alegría."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Hebreos 1, 1-6",
+   "resumen": "Dios, que en otro tiempo habló muchas veces por medio de los profetas, ahora nos ha hablado por medio de su Hijo, reflejo de su gloria, que sostiene todo con su palabra y es superior a los ángeles, que lo adoran."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 1-18",
+   "resumen": "El prólogo de san Juan contempla el misterio de la Navidad desde lo más alto: la Palabra que existía desde el principio junto a Dios, y que era Dios, se hizo carne y habitó entre nosotros, llena de gracia y de verdad. A los que la reciben les da el poder de ser hijos de Dios."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 1-18",
+  "resumen": [
+   "San Juan no empieza su Evangelio en Belén, sino antes del tiempo: en el principio ya existía la Palabra, que estaba junto a Dios y era Dios. Por medio de ella se hizo todo lo que existe, y en ella estaba la vida, que es la luz de los hombres. Esa luz brilla en las tinieblas, y las tinieblas no han podido apagarla.",
+   "Dios envió a un hombre, Juan el Bautista, como testigo, para que todos creyeran gracias a él; él no era la luz, sino el que la señalaba. La luz verdadera, la que ilumina a todo hombre, vino al mundo. El mundo se hizo por ella, pero no la conoció; vino a los suyos, y los suyos no la recibieron. Pero a todos los que la recibieron, a los que creen en su nombre, les dio el poder de llegar a ser hijos de Dios.",
+   "Y entonces llega la frase central: la Palabra se hizo carne y habitó entre nosotros, y hemos visto su gloria, la gloria del Hijo único del Padre, lleno de gracia y de verdad. De su plenitud todos hemos recibido gracia sobre gracia. La ley se dio por medio de Moisés; la gracia y la verdad nos llegaron por Jesucristo. A Dios nadie lo ha visto jamás: el Hijo único, que está en el seno del Padre, es quien nos lo ha dado a conocer."
+  ],
+  "contexto": "El evangelista usa la palabra griega Logos, que significa palabra y también razón o sentido: Jesús es la Palabra con la que Dios creó el mundo, como en el Génesis, donde Dios dice y las cosas existen. El verbo que se traduce como «habitó» significa literalmente «puso su tienda», y recuerda la tienda del encuentro en la que Dios acompañaba a Israel en el desierto. Este himno se lee en la Misa del día de Navidad, la cuarta de las Misas de esta solemnidad, después de la vigilia, la de la noche y la de la aurora, que proclaman los relatos de Belén según san Lucas.",
+  "significado": "En la Misa de la noche escuchamos cómo nació Jesús en Belén; en la del día, la Iglesia nos invita a contemplar quién es ese Niño. Es la Palabra eterna de Dios, por quien todo fue hecho, que ahora tiene carne humana como la nuestra. La carta a los Hebreos lo dice con otras palabras: Dios, que antes habló por los profetas, ahora nos habla por su Hijo, reflejo de su gloria. Isaías anunciaba a un mensajero que traía la paz, y hoy ese mensaje tiene rostro y nombre: Jesús. Por eso el salmo canta que todos los confines de la tierra han visto la salvación de Dios. Pero el Evangelio también advierte que se puede no recibirlo, como los suyos que no lo acogieron. La Navidad es un regalo y una invitación: a quien lo recibe, Jesús le da el poder de ser hijo de Dios.",
+  "hoy": [
+   "Antes del almuerzo o la cena de Navidad, reúne a tu familia frente al pesebre y lean juntos el prólogo de san Juan, o al menos Juan 1, 14, y den gracias porque Dios se hizo uno de nosotros.",
+   "Recibe hoy a Jesús en la Comunión con calma, pensando que es el mismo Niño de Belén y la Palabra eterna de Dios, y quédate unos minutos en silencio después.",
+   "Haz una llamada o una visita a alguien que pase esta Navidad solo, enfermo o lejos de su familia, para que la luz de Jesús le llegue a través de ti."
+  ],
+  "pregunta": "Jesús vino a los suyos y los suyos no lo recibieron: ¿qué espacio de mi vida, mi casa o mi corazón le sigo cerrando, aunque diga que es mío?",
+  "oracion": "Señor Jesús, Palabra eterna del Padre, te hiciste carne y pusiste tu tienda entre nosotros. Te recibo hoy con alegría y te pido que me hagas de verdad hijo de Dios, para vivir como tal. Que tu luz brille en mi familia, en Barquisimeto y en Venezuela, y que nunca te cierre la puerta. Amén.",
+  "sencillo": [
+   "Antes de todo existía la Palabra, que es Dios.",
+   "Esa Palabra se hizo hombre y vivió entre nosotros: es Jesús.",
+   "Él es la luz que vino al mundo, y a quienes lo reciben los hace hijos de Dios."
+  ],
+  "preguntaSencilla": "¿Le hago un lugar a Jesús en mi vida esta Navidad?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 97(98), 1bcde. 2-3ab. 3cd-4. 5-6",
+   "respuesta": "Los confines de la tierra han contemplado la salvación de nuestro Dios."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "La Palabra se hizo carne: el prólogo de san Juan",
+   "resumen": "Hoy no hay parábola: san Juan presenta a Jesús como la Palabra eterna de Dios, que existía desde el principio, por quien todo fue hecho, y que se hizo carne y habitó entre nosotros para darnos el poder de ser hijos de Dios.",
+   "ensenanza": "El Niño de Belén es Dios mismo hecho hombre: en Él Dios nos dice todo lo que nos quiere decir, y quien lo recibe se convierte en hijo de Dios."
+  },
+  "homilia": "Escucha pensando en que el Niño del pesebre es la Palabra eterna de Dios, y en qué te está diciendo hoy a ti con su venida.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Y la Palabra se hizo carne y habitó entre nosotros.",
+   "cita": "Juan 1, 14"
+  },
+  "luces": [
+   "El Niño de Belén es la Palabra eterna de Dios, por quien todo fue hecho.",
+   "Dios ya no nos habla solo por profetas: nos habla por su Hijo hecho hombre.",
+   "Jesús es la luz que las tinieblas no pueden apagar.",
+   "A quien lo recibe, Jesús le da el poder de ser hijo de Dios."
+  ],
+  "conexion": {
+   "cita": "Filipenses 2, 6-8",
+   "idea": "San Pablo explica el mismo misterio desde la humildad: Cristo, siendo de condición divina, se despojó de sí mismo y tomó la condición de siervo, haciéndose semejante a los hombres. La Palabra que hizo el mundo se hace pequeña para salvarnos."
+  },
+  "voz": {
+   "autor": "San León Magno",
+   "texto": "Hoy, queridos hermanos, ha nacido nuestro Salvador; alegrémonos.",
+   "obra": "Sermón 1 en la Natividad del Señor",
+   "url": "https://www.aciprensa.com/navidad/magno.htm",
+   "nota": "Es el comienzo del sermón de Navidad de este papa del siglo V, que invita a todos a compartir la alegría del nacimiento de Cristo."
+  },
+  "ver": [
+   "¿En qué parte de mi Navidad está realmente Jesús: en el centro o solo en el pesebre de adorno, mientras lo importante es la comida, los regalos o el estreno?",
+   "¿Hay en mi familia o entre mis amigos alguien que esta Navidad vive en tinieblas, por una pérdida, una enfermedad o un familiar que emigró de Venezuela?",
+   "¿Cómo vivo la Navidad en Barquisimeto: con gratitud por lo que tengo o con queja por lo que falta?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús, que vino a los suyos y no lo recibieron, la manera en que yo lo recibo hoy?",
+   "¿Qué virtud está en juego: la fe para reconocer a Dios en un Niño, la humildad, la gratitud?",
+   "Si soy hijo de Dios, ¿se nota en mi forma de tratar a mi familia y a los demás?"
+  ],
+  "actuar": [
+   "Conversión: dedicar hoy unos minutos de silencio frente al pesebre para agradecer que Dios se hizo hombre, y confesarme en estos días si lo necesito.",
+   "Apostolado: visitar o llamar a alguien que pase solo esta Navidad y llevarle un detalle, una palabra amable y el deseo de que Jesús nazca en su vida.",
+   "Leer con mi familia, antes de la cena, Juan 1, 1-14 y rezar juntos un padrenuestro."
+  ],
+  "compartir": "Siempre pensaba en la Navidad como el Niño en el pesebre, pero hoy me impresionó que ese Niño sea la Palabra por la que todo fue hecho. Me tocó la frase de que vino a los suyos y no lo recibieron. Quiero que esta Navidad Él tenga de verdad un lugar en mi casa."
+ }
+}

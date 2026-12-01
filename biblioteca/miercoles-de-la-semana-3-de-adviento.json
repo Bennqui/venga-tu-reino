@@ -1,0 +1,101 @@
+{
+ "clave": "miercoles-de-la-semana-3-de-adviento",
+ "origen": "2026-12-16",
+ "celebracionOrigen": "Miércoles de la III semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 45, 6c-8. 18. 21b-25",
+   "resumen": "El Señor se presenta como el único Dios, creador de la luz y de la tiniebla, que pide a los cielos que dejen caer la justicia y a la tierra que haga brotar la salvación. Invita a todos los pueblos, hasta los confines de la tierra, a volverse a Él para ser salvados."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 84(85), 9ab-10. 11-12. 13-14",
+   "resumen": "El salmista anuncia que la salvación del Señor está cerca de los que lo temen: la misericordia y la fidelidad se encuentran, la justicia y la paz se besan, y la tierra da su fruto."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 7, 19-23",
+   "resumen": "Juan el Bautista envía a dos discípulos a preguntarle a Jesús si Él es el que había de venir. Jesús responde mostrando sus obras: los ciegos ven, los cojos andan, los muertos resucitan y a los pobres se les anuncia la Buena Nueva."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 7, 19-23",
+  "resumen": [
+   "Juan el Bautista ha oído hablar de lo que Jesús está haciendo. Entonces llama a dos de sus discípulos y los manda a hacerle una pregunta muy directa: ¿eres tú el que había de venir, o tenemos que esperar a otro?",
+   "Los mensajeros llegan y le repiten la pregunta. En ese mismo momento Jesús estaba curando a muchos de sus enfermedades y dolencias, liberando a los atormentados por espíritus malos y devolviendo la vista a muchos ciegos.",
+   "Jesús no les da un discurso, sino que les pide que vuelvan y le cuenten a Juan lo que han visto y oído: los ciegos ven, los cojos caminan, los leprosos quedan limpios, los sordos oyen, los muertos resucitan y a los pobres se les anuncia la Buena Nueva. Y termina con una bienaventuranza: dichoso el que no se escandalice de Él."
+  ],
+  "contexto": "Cuando ocurre esta escena, Juan el Bautista ya estaba preso por orden de Herodes Antipas, como cuenta san Lucas al inicio de su Evangelio (Lucas 3, 19-20). La respuesta de Jesús recoge expresiones del profeta Isaías, que había anunciado que en los tiempos del Mesías los ciegos verían, los sordos oirían, los cojos saltarían y los pobres recibirían una buena noticia (Isaías 35, 5-6 y 61, 1). Así, Jesús deja que sean las Escrituras y sus propias obras las que respondan a Juan.",
+  "significado": "La primera lectura pide a los cielos que destilen la justicia y a la tierra que haga germinar la salvación; el Evangelio muestra que esa salvación ya ha llegado en Jesús. Juan esperaba quizá un Mesías que hiciera justicia con fuerza, y Jesús se presenta curando, liberando y anunciando la Buena Nueva a los pobres. No responde con títulos, sino con hechos que cumplen las promesas de Isaías. La bienaventuranza final nos advierte que podemos tropezar con un Dios que no actúa como esperábamos. En este tercer miércoles de Adviento, cuando en Venezuela comienzan las Misas de aguinaldo, la Iglesia nos invita a reconocer a Cristo en sus obras de misericordia. Y también a dejar que nuestras propias obras sean la respuesta que otros necesitan para creer.",
+  "hoy": [
+   "Si tienes una duda de fe o una pregunta difícil para Dios, llévasela con sinceridad en la oración, como hizo Juan, y luego mira con calma las obras que Dios ya ha hecho en tu vida.",
+   "Haz hoy una obra concreta de misericordia con alguien enfermo, solo o necesitado: una visita, una llamada o una ayuda práctica.",
+   "Si puedes, participa en una Misa de aguinaldo de tu parroquia en Barquisimeto, o al menos reza unos minutos ante el pesebre de tu casa preparando la Navidad."
+  ],
+  "pregunta": "Si alguien me preguntara hoy si Jesús es de verdad el Salvador, ¿qué obras de mi vida podrían servirle de respuesta?",
+  "oracion": "Señor Jesús, tú eres el que había de venir y no tengo que esperar a otro. Abre mis ojos para ver tus obras en mi vida y en mi gente, y no permitas que me escandalice de tu manera humilde de salvar. Hazme instrumento de tu misericordia con los pobres y los que sufren. Amén.",
+  "sencillo": [
+   "Juan el Bautista manda a preguntar a Jesús si Él es el Mesías.",
+   "Jesús responde con hechos: los ciegos ven, los enfermos sanan y los pobres reciben la buena noticia.",
+   "Así muestra que Dios ha llegado a su pueblo."
+  ],
+  "preguntaSencilla": "¿Dónde veo hoy las obras de Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 84(85), 9ab-10. 11-12. 13-14",
+   "respuesta": "Cielos, destilen desde lo alto al Justo; las nubes lo derramen."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La pregunta de Juan el Bautista",
+   "resumen": "Hoy no hay parábola: Juan el Bautista manda a dos discípulos a preguntarle a Jesús si Él es el Mesías esperado. Jesús responde señalando lo que hace: curaciones, ciegos que ven, muertos que resucitan y la Buena Nueva anunciada a los pobres.",
+   "ensenanza": "Jesús se da a conocer por sus obras de misericordia, y es dichoso quien lo acepta aunque no actúe como uno esperaba."
+  },
+  "homilia": "Escucha pensando en qué dudas o expectativas tienes sobre Dios y en cómo tus obras pueden mostrar a otros que Jesús es el Salvador.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Vayan a contarle a Juan lo que han visto y oído.",
+   "cita": "Lucas 7, 22"
+  },
+  "luces": [
+   "Juan no esconde su pregunta: se la lleva directamente a Jesús.",
+   "Jesús responde con obras, no con discursos.",
+   "Las promesas de Isaías se cumplen: a los pobres se les anuncia la Buena Nueva.",
+   "Es dichoso quien no se escandaliza de un Dios humilde y cercano."
+  ],
+  "conexion": {
+   "cita": "Isaías 35, 4-6",
+   "idea": "El profeta anuncia que, cuando Dios venga a salvar, se abrirán los ojos de los ciegos, los oídos de los sordos y el cojo saltará como un venado. Jesús usa esas mismas imágenes para que Juan reconozca que la promesa se está cumpliendo."
+  },
+  "voz": {
+   "autor": "San Juan de la Cruz",
+   "texto": "En Él encontrarás mucho más de lo que puedes desear o pedir.",
+   "url": "https://evangeli.net/evangelio/dia/I_24/pdf",
+   "nota": "Citado en el comentario de evangeli.net al Evangelio del miércoles de la III semana de Adviento."
+  },
+  "ver": [
+   "¿En mi trabajo la gente puede ver por mis obras que soy cristiano, o solo por lo que digo?",
+   "¿En mi familia hay alguien enfermo, solo o triste al que pueda llevarle hoy un poco de la misericordia de Jesús?",
+   "¿Qué dudas sobre Dios escucho en Barquisimeto y en Venezuela, y qué obras de la Iglesia podrían ayudar a responderlas?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quien le pregunta con sinceridad, como Juan, en medio de la oscuridad?",
+   "¿Qué virtud está en juego: la confianza, la humildad para aceptar los caminos de Dios, la caridad concreta?",
+   "¿Me escandalizo cuando Dios no actúa como yo quisiera, o sigo confiando en Él?"
+  ],
+  "actuar": [
+   "Conversión: cuando me lleguen dudas o desánimo esta semana, llevárselos a Jesús en una oración sincera en lugar de alejarme de Él.",
+   "Apostolado: visitar o llamar antes de Navidad a una persona enferma o sola, y ofrecerle mi compañía o una ayuda concreta.",
+   "Participar en al menos una Misa de aguinaldo o rezar en familia ante el pesebre uno de estos días."
+  ],
+  "compartir": "Me tocó mucho que Juan el Bautista, siendo tan grande, también tuviera preguntas, y que Jesús le respondiera con hechos. A veces yo también dudo, sobre todo cuando las cosas se ponen difíciles. Quiero llevarle mis dudas a Jesús y, al mismo tiempo, que mis obras ayuden a otros a creer."
+ }
+}

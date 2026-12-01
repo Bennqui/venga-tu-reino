@@ -1,0 +1,89 @@
+{
+ "clave": "sabado-de-la-semana-34-del-tiempo-ordinario-ano-ii",
+ "origen": "2026-11-28",
+ "celebracionOrigen": "Sábado de la XXXIV semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Apocalipsis 22, 1-7",
+   "resumen": "Un ángel le muestra a Juan el río de agua de la vida, que brota del trono de Dios y del Cordero, y a sus orillas el árbol de la vida, cuyas hojas sanan a las naciones. Ya no habrá maldición ni noche: los servidores de Dios verán su rostro, y el Señor anuncia que viene pronto."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 94(95), 1-2. 3-5. 6-7",
+   "resumen": "El salmo invita a cantar con alegría al Señor, Roca que nos salva y Rey grande sobre todo, y a postrarnos ante Él, porque somos su pueblo y las ovejas que Él guía."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 21, 34-36",
+   "resumen": "Jesús pide a sus discípulos que cuiden su corazón para que no se embote con los excesos, la borrachera y las preocupaciones de la vida, porque aquel día llegará de improviso como una trampa. Por eso deben vigilar y orar en todo tiempo, para mantenerse en pie ante el Hijo del hombre."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 21, 34-36",
+  "resumen": [
+   "Es el último día del año litúrgico, y escuchamos las últimas palabras del gran discurso de Jesús en el templo de Jerusalén sobre el final de los tiempos. Después de hablar de señales en el cielo y en la tierra, Jesús no termina con más imágenes, sino con un consejo muy práctico para la vida diaria.",
+   "Les pide a sus discípulos que tengan cuidado de su corazón, para que no se vuelva pesado y torpe por los excesos, la borrachera y los afanes de esta vida. Si eso pasa, el día del Señor los sorprenderá como una trampa que se cierra de repente, porque ese día llegará para todos los habitantes de la tierra.",
+   "Por eso Jesús concluye con una invitación clara: estar despiertos y orar en todo momento. Así tendrán fuerza para escapar de lo que ha de venir y podrán mantenerse en pie, con la cabeza en alto, ante el Hijo del hombre."
+  ],
+  "contexto": "Este pasaje es el final del discurso de Jesús sobre los últimos tiempos en el Evangelio de san Lucas (capítulo 21), que pronunció en el templo de Jerusalén pocos días antes de su Pasión. Inmediatamente después, Lucas cuenta que Jesús pasaba los días enseñando en el templo y las noches en el monte de los Olivos, y que el pueblo madrugaba para escucharlo. La imagen de la trampa que se cierra de golpe viene de la caza de aves: el pájaro distraído no la ve venir.",
+  "significado": "Con este Evangelio termina el año litúrgico, y mañana comienza el Adviento con el mismo llamado: velar. La primera lectura nos muestra la meta hacia la que caminamos: el río de la vida, el árbol que sana a las naciones y el rostro de Dios, que veremos sin velos. El salmo y la respuesta, «Maranatá, ven, Señor Jesús», ponen en nuestros labios el deseo de que Cristo venga. Jesús no quiere que vivamos con miedo, sino despiertos: el peligro no es tanto un gran pecado como un corazón adormecido por los excesos y las preocupaciones de cada día. La oración constante es lo que mantiene el corazón despierto. Así, quien vela y ora puede presentarse ante el Hijo del hombre de pie, como un amigo que lo esperaba.",
+  "hoy": [
+   "Haz un pequeño examen del año que termina: da gracias a Dios por tres cosas buenas y pídele perdón por una en la que le fallaste.",
+   "Identifica una preocupación que te está quitando la paz y entrégasela al Señor en una oración corta, varias veces durante el día.",
+   "Prepara en casa la corona de Adviento para mañana, o al menos piensa con tu familia cómo van a vivir juntos este Adviento."
+  ],
+  "pregunta": "¿Qué cosas están adormeciendo mi corazón y me impiden estar atento a Jesús que viene?",
+  "oracion": "Señor Jesús, al terminar este año te doy gracias por todo lo que me diste. Despierta mi corazón, que a veces se adormece con mis preocupaciones, y enséñame a orar en todo tiempo. Ven, Señor Jesús, y encuéntrame esperándote. Amén."
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 94(95), 1-2. 3-5. 6-7",
+   "respuesta": "Maranatá. ¡Ven, Señor Jesús!"
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "Velen y oren en todo tiempo",
+   "resumen": "Hoy no hay parábola: Jesús cierra su discurso sobre el fin de los tiempos pidiendo a sus discípulos que no dejen que su corazón se embote con los excesos y las preocupaciones, y que vigilen y oren siempre para estar en pie ante el Hijo del hombre.",
+   "ensenanza": "El día del Señor no debe encontrarnos dormidos: la oración constante mantiene despierto el corazón y nos prepara para recibir a Cristo."
+  },
+  "homilia": "Mientras escuchas, piensa en el año que termina y en el Adviento que empieza mañana: ¿qué necesito cambiar para recibir a Jesús con el corazón despierto?",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Velen y oren en todo tiempo, para que puedan mantenerse en pie ante el Hijo del hombre.",
+   "cita": "Lucas 21, 36"
+  },
+  "luces": [
+   "El corazón se puede adormecer sin darnos cuenta, por los excesos y las preocupaciones.",
+   "Jesús no pide miedo, sino vigilancia y oración constante.",
+   "La oración es lo que mantiene despierto el corazón.",
+   "Al final del camino nos espera el rostro de Dios y el río de la vida."
+  ],
+  "conexion": {
+   "cita": "1 Tesalonicenses 5, 4-6",
+   "idea": "San Pablo dice a los cristianos que son hijos de la luz y del día, y que por eso no deben dormir como los demás, sino vivir vigilantes y sobrios. Es el mismo llamado de Jesús: vivir despiertos, porque el Señor viene."
+  },
+  "ver": [
+   "¿Qué preocupaciones de mi trabajo, del dinero o de la situación del país me están quitando la paz y el tiempo para Dios?",
+   "¿Hay algún exceso, en la comida, la bebida, el teléfono o las redes, que está adormeciendo mi corazón?",
+   "¿Cómo está mi oración diaria al terminar este año: firme, irregular o casi apagada?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús mi forma de vivir: como alguien que lo espera o como alguien distraído?",
+   "¿Qué virtud está en juego: la templanza, la vigilancia, la perseverancia en la oración?",
+   "Si el Señor viniera hoy, ¿podría estar de pie ante Él con paz?"
+  ],
+  "actuar": [
+   "Conversión: durante el Adviento, dedicar un momento fijo cada día a la oración, aunque sean diez minutos, y no saltarlo.",
+   "Apostolado: invitar a mi familia o a un amigo a encender juntos la primera vela de la corona de Adviento mañana.",
+   "Renunciar esta semana a un exceso concreto que me quita tiempo o claridad, y ofrecérselo a Dios."
+  ],
+  "compartir": "A mí me tocó cuando Jesús dice que el corazón se puede embotar con las preocupaciones. Muchas veces vivo tan agobiado por las cosas del día que me olvido de rezar. En este Adviento quiero tener un rato fijo de oración cada día para mantener el corazón despierto."
+ }
+}

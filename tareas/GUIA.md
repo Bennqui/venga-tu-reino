@@ -153,6 +153,13 @@ node tareas/dias.js completar AAAA-MM-DD /tmp/AAAA-MM-DD-conoce.json
 
 Los dos comandos validan antes de guardar. Si responden `NO VÁLIDO`, no se guardó nada: corrige lo que indiquen y repite. Solo se sube a GitHub un día que respondió `OK`.
 
+## 8. Biblioteca: reutilizar lo de años anteriores
+
+Antes de escribir una fecha NUEVO, ejecuta `node tareas/dias.js reciclar FECHA`.
+- Si responde **RECICLADO**, ese día litúrgico ya se preparó otro año: `/tmp/FECHA-base.json` trae lecturas, Evangelio (con comentario y versión sencilla), salmo, relato, homilía, preces, Encuentro y, si está, el Catecismo. Sigue los pasos que imprime: confirma la cita del Evangelio de este año, agrega lo propio del año (titulo, fuente, misa.celebracion, misa.rango, misa.color, misa.aviso, santo, catecismo si falta) y SIEMPRE una persona y un hecho NUEVOS en `conoce` (no se reciclan; mira `temas`). Revisa que el texto no mencione fechas, santos ni hechos del año de origen. Guarda con `escribir`.
+- Si responde **NUEVO**, prepara el día completo como siempre.
+- `escribir` y `completar` archivan el día en `biblioteca/` (clave del día litúrgico). Sube siempre `dias` y `biblioteca` juntos: `git add dias biblioteca`.
+
 ## Revisión litúrgica de cada noche
 
 Antes de subir, ejecuta `node tareas/revisar-dias.js`: compara cada día preparado (hoy y los 7 siguientes) con el calendario de la app, lo valida y revisa que esté en español de América. Si marca algo con ✗, corrígelo o explica en el mensaje final por qué el día preparado tiene razón (por ejemplo, una memoria libre). La misma revisión corre sola en GitHub cada vez que se sube un día.

@@ -1,0 +1,101 @@
+{
+ "clave": "adviento-12-22",
+ "origen": "2026-12-22",
+ "celebracionOrigen": "Feria privilegiada de Adviento (22 de diciembre)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Samuel 1, 24-28",
+   "resumen": "Cuando Samuel ya ha sido destetado, su madre Ana lo lleva a la casa del Señor en Siló con su ofrenda y se lo presenta al sacerdote Elí. Le recuerda que ella es la mujer que rezó allí pidiendo un hijo, y le dice que, como el Señor se lo concedió, ahora ella se lo entrega al Señor para toda la vida."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "1 Samuel 2, 1. 4-5. 6-7. 8abcd",
+   "resumen": "En lugar de un salmo se canta el cántico de Ana: su corazón se alegra en el Señor, que quiebra el arco de los poderosos y llena de fuerza a los débiles, que da la muerte y la vida, y que levanta del polvo al pobre para sentarlo entre los príncipes."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 46-56",
+   "resumen": "En casa de Isabel, María alaba a Dios con el Magníficat: se alegra porque el Señor miró la pequeñez de su esclava, recuerda que su misericordia llega de generación en generación, que derriba a los poderosos y enaltece a los humildes, y que cumple lo prometido a Abraham. María se queda con Isabel unos tres meses y luego vuelve a su casa."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 46-56",
+  "resumen": [
+   "Después del saludo de Isabel, que la llamó dichosa por haber creído, María responde con un canto de alabanza. No habla de sí misma para presumir: todo su corazón se vuelve hacia Dios. Dice que su alma glorifica al Señor y que su espíritu salta de alegría en Dios, su salvador, porque Él se fijó en la humildad de su sierva.",
+   "María reconoce que desde ahora todas las generaciones la llamarán dichosa, no por méritos propios, sino porque el Poderoso ha hecho en ella grandes cosas y su nombre es santo. Su misericordia alcanza de generación en generación a los que le temen. Dios actúa con fuerza: dispersa a los soberbios, derriba de su trono a los poderosos y enaltece a los humildes; a los hambrientos los colma de bienes y a los ricos los despide sin nada.",
+   "Al final, María canta que Dios ha venido en ayuda de Israel, su siervo, acordándose de su misericordia, como lo había prometido a Abraham y a su descendencia para siempre. Lucas termina contando que María se quedó con Isabel unos tres meses y después regresó a su casa."
+  ],
+  "contexto": "El canto de María se parece mucho al cántico de Ana que hoy rezamos como salmo (1 Samuel 2, 1-10): las dos son mujeres sencillas que alaban a Dios porque levanta al humilde y abaja al soberbio. Ana había sido estéril y dio a luz a Samuel, a quien consagró al Señor en el santuario de Siló; María, virgen, lleva en su seno al Hijo de Dios. El nombre Magníficat viene de la primera palabra del canto en latín, y la Iglesia lo reza cada tarde en las Vísperas de la Liturgia de las Horas.",
+  "significado": "A tres días de Navidad, la liturgia nos pone en los labios el canto de María. Como Ana, que entregó al Señor el hijo que había pedido con lágrimas, María no se guarda para sí el regalo de Dios: lo agradece, lo alaba y lo pone en sus manos. Las dos nos enseñan que la verdadera alegría nace de reconocer que todo es gracia. El Magníficat también nos muestra cómo actúa Dios en la historia: no se impresiona con el poder ni con la riqueza, sino que mira a los pequeños y los levanta. Por eso el Adviento nos invita a hacernos humildes, a vaciarnos de orgullo para que haya lugar para Jesús. Y nos recuerda que Dios es fiel: lo que prometió a Abraham lo cumple en Belén. Quien canta con María aprende a ver las maravillas de Dios en su propia vida.",
+  "hoy": [
+   "Antes de dormir, escribe o piensa tres cosas concretas por las que hoy puedes darle gracias a Dios, como hizo María en su canto.",
+   "Reza despacio el Magníficat (Lucas 1, 46-55), solo o en familia, como preparación para la Nochebuena.",
+   "Haz un gesto de ayuda a alguien que pasa necesidad en estas fiestas: un vecino, un enfermo o una familia que no tiene para la cena de Navidad."
+  ],
+  "pregunta": "¿Qué grandes cosas ha hecho Dios en mi vida este año que todavía no le he agradecido?",
+  "oracion": "María, Madre mía, enséñame a alabar a Dios con un corazón humilde y alegre como el tuyo. Que no me apropie de los dones que recibo, sino que los reconozca como gracia y los ponga al servicio de los demás. Prepárame para recibir a tu Hijo en esta Navidad. Amén.",
+  "sencillo": [
+   "María canta de alegría porque Dios se fijó en ella, que es humilde.",
+   "Alaba a Dios, que derriba a los soberbios y levanta a los humildes.",
+   "Dios es fiel y cumple sus promesas."
+  ],
+  "preguntaSencilla": "¿Por qué le doy gracias a Dios hoy?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "1 Samuel 2, 1. 4-5. 6-7. 8abcd",
+   "respuesta": "Mi corazón se regocija en el Señor, mi Salvador."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El Magníficat: el canto de María",
+   "resumen": "Hoy no hay parábola: en casa de su prima Isabel, María alaba a Dios con un canto lleno de alegría porque miró su pequeñez, hizo en ella grandes cosas y es fiel a sus promesas; después se queda con Isabel unos tres meses.",
+   "ensenanza": "Dios mira a los humildes y los levanta; la respuesta del cristiano es la alabanza y la gratitud, reconociendo que todo lo bueno viene de Él."
+  },
+  "homilia": "Escucha pensando en qué grandes cosas ha hecho Dios en tu vida y en qué te falta humildad para dejarle actuar más.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Mi alma glorifica al Señor y mi espíritu se llena de júbilo en Dios, mi salvador.",
+   "cita": "Lucas 1, 46-47"
+  },
+  "luces": [
+   "La alegría verdadera nace de reconocer lo que Dios ha hecho en nosotros.",
+   "Dios mira la pequeñez y la humildad, no el poder ni las apariencias.",
+   "Su misericordia es fiel de generación en generación: cumple sus promesas.",
+   "Como Ana y María, lo que recibimos de Dios se agradece y se le devuelve."
+  ],
+  "conexion": {
+   "cita": "Filipenses 2, 6-9",
+   "idea": "San Pablo cuenta que Cristo, siendo Dios, se humilló haciéndose hombre y obediente hasta la cruz, y por eso Dios lo exaltó. Es el mismo camino que canta María: Dios levanta a los humildes."
+  },
+  "voz": {
+   "autor": "Benedicto XVI",
+   "texto": "María es grande precisamente porque no quiso hacerse grande a sí misma",
+   "url": "https://evangeli.net/evangelio/dia/I_35/pdf",
+   "nota": "Citado en el comentario de evangeli.net al Evangelio del 22 de diciembre, el Magníficat."
+  },
+  "ver": [
+   "¿Agradezco a Dios lo bueno de mi vida, o casi solo me acuerdo de Él para pedir o para quejarme?",
+   "¿En mi trabajo, en mi familia o con mis amigos busco quedar bien y ser reconocido, o sirvo con sencillez?",
+   "¿Quiénes son los pequeños y olvidados de Barquisimeto en esta Navidad, y me doy cuenta de ellos?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a los humildes y cómo mira mi orgullo?",
+   "¿Qué virtudes están en juego: la humildad, la gratitud, la confianza en las promesas de Dios?",
+   "Si yo escribiera hoy mi propio Magníficat, ¿qué maravillas de Dios podría nombrar en mi vida?"
+  ],
+  "actuar": [
+   "Conversión: cada noche hasta Navidad, terminar el día dándole gracias a Dios por tres cosas concretas, y pedir perdón por un momento de orgullo.",
+   "Apostolado: invitar a mi familia o a un amigo a rezar juntos el Magníficat en la Nochebuena, y contarle por qué me ayuda.",
+   "Llevar algo de comida o un pequeño regalo a una familia necesitada antes del 24 de diciembre."
+  ],
+  "compartir": "Me tocó que María, en vez de hablar de ella, solo hablara de lo que Dios hizo. Yo casi siempre rezo para pedir y poco para agradecer. Esta semana quiero hacer mi propia lista de las cosas buenas que Dios me ha dado este año."
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "clave": "adviento-12-23",
+ "origen": "2026-12-23",
+ "celebracionOrigen": "Feria privilegiada de Adviento (23 de diciembre)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Malaquías 3, 1-4. 23-24",
+   "resumen": "El Señor anuncia que enviará a su mensajero para prepararle el camino y que entrará de pronto en su Templo, como fuego de fundidor que purifica a los hijos de Leví para que su ofrenda le agrade. Antes de que llegue su gran día, enviará al profeta Elías para reconciliar a los padres con los hijos y a los hijos con los padres."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 24(25), 4-5ab. 8-9. 10 y 14",
+   "resumen": "El salmista le pide a Dios que le enseñe sus caminos, porque es bueno y recto, guía a los humildes y es fiel con quienes guardan su alianza: la liberación está cerca."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 57-66",
+   "resumen": "Isabel da a luz un hijo y sus vecinos y parientes se alegran con ella. Al octavo día quieren llamarlo Zacarías, pero Isabel dice que se llamará Juan, y Zacarías lo confirma escribiendo en una tablilla; en ese momento recupera el habla y bendice a Dios, y todos se preguntan qué llegará a ser ese niño."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 57-66",
+  "resumen": [
+   "Se le cumplió a Isabel el tiempo y dio a luz un hijo. Sus vecinos y parientes supieron que el Señor había sido muy misericordioso con ella, que había sido estéril y ya era anciana, y se alegraron con ella.",
+   "Al octavo día fueron a circuncidar al niño y querían ponerle el nombre de su padre, Zacarías. Pero Isabel se opuso: se llamaría Juan. Le dijeron que nadie en su familia tenía ese nombre y le preguntaron por señas a Zacarías cómo quería llamarlo. Él pidió una tablilla y escribió que su nombre era Juan, y todos se quedaron asombrados.",
+   "En ese mismo instante se le soltó la lengua a Zacarías, que había quedado mudo por no creer al ángel, y comenzó a bendecir a Dios. Todos los vecinos se llenaron de temor, y en toda la montaña de Judea se comentaba lo ocurrido. Quienes lo oían se preguntaban qué iba a ser de aquel niño, porque se veía que la mano del Señor estaba con él."
+  ],
+  "contexto": "Según la ley de Moisés, los niños varones eran circuncidados al octavo día de nacer (Génesis 17, 12; Levítico 12, 3), y en ese momento se les daba el nombre. Lo normal era repetir un nombre de la familia, por eso los parientes se extrañan. El nombre Juan, en hebreo Yohanán, significa más o menos «Dios ha tenido misericordia»: el mismo nombre resume lo que Dios hizo con Isabel y Zacarías. El libro de Malaquías, de la primera lectura, cierra la lista de los profetas en nuestras Biblias, y su anuncio de que Elías volvería antes del día del Señor hizo que el pueblo esperara a ese mensajero; los Evangelios ven cumplida esa promesa en Juan el Bautista.",
+  "significado": "A dos días de Navidad, la liturgia nos hace celebrar el nacimiento de Juan, el mensajero que Malaquías había anunciado para preparar el camino del Señor. Dios cumple lo que promete: Isabel, la estéril, se convierte en madre, y Zacarías, que había dudado, recupera la palabra cuando obedece y escribe el nombre que Dios había elegido. Ponerle Juan al niño fue un acto de fe, porque rompía con la costumbre de la familia para seguir lo que el ángel había dicho. Así también nosotros a veces tenemos que dejar el «siempre se ha hecho así» para hacer lo que Dios nos pide. El profeta dice que el mensajero viene a reconciliar a padres e hijos, y el salmo nos invita a levantar la cabeza porque la liberación está cerca. La pregunta de los vecinos, qué va a ser de este niño, es también una pregunta para cada uno de nosotros: qué quiere hacer Dios con nuestra vida. En estos últimos días de Adviento, Juan nos prepara para recibir a Jesús con un corazón purificado y agradecido.",
+  "hoy": [
+   "Antes de Navidad, da un paso para reconciliarte con alguien de tu familia con quien estés distanciado: una llamada, un mensaje o un abrazo en la cena del 24.",
+   "Agradécele hoy a Dios en voz alta, como Zacarías, por una promesa que ya te ha cumplido, aunque haya tardado.",
+   "Pregúntale a Dios en oración qué quiere hacer contigo en el año que viene, y anota lo que sientas en el corazón."
+  ],
+  "pregunta": "¿En qué decisión de mi vida tengo que obedecer a Dios aunque rompa con lo que todos esperan de mí, como Isabel y Zacarías al ponerle Juan a su hijo?",
+  "oracion": "Señor, tú cumpliste tu promesa a Isabel y Zacarías y les diste un hijo que preparó el camino de Jesús. Suelta también mi lengua para bendecirte, purifica mi corazón como el fuego del fundidor y ayúdame a reconciliarme con los míos antes de Navidad. Que tu mano esté siempre conmigo. Amén.",
+  "sencillo": [
+   "Isabel da a luz a un niño, y todos se alegran con ella.",
+   "Quieren llamarlo Zacarías, pero sus padres dicen que se llamará Juan.",
+   "En ese momento Zacarías vuelve a hablar y alaba a Dios."
+  ],
+  "preguntaSencilla": "¿Reconozco las cosas buenas que Dios hace en mi vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 24(25), 4-5ab. 8-9. 10 y 14",
+   "respuesta": "Levántense, alcen la cabeza: se acerca su liberación."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El nacimiento de Juan el Bautista",
+   "resumen": "Hoy no hay parábola: Isabel da a luz a Juan; al octavo día, en la circuncisión, ella y Zacarías le dan el nombre que el ángel había indicado, y Zacarías recupera el habla y alaba a Dios.",
+   "ensenanza": "Dios cumple sus promesas, y cuando obedecemos su palabra, aunque rompa con la costumbre, nuestra boca se abre para alabarlo."
+  },
+  "homilia": "Escucha pensando en qué promesas de Dios ya se han cumplido en tu vida y en qué quiere Dios hacer contigo en este tiempo.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Juan es su nombre.",
+   "cita": "Lucas 1, 63"
+  },
+  "luces": [
+   "Dios cumple sus promesas, aunque parezcan imposibles.",
+   "Obedecer a Dios a veces significa romper con la costumbre.",
+   "Cuando Zacarías cree y obedece, su boca se abre para alabar.",
+   "Juan viene a preparar el camino y a reconciliar a las familias."
+  ],
+  "conexion": {
+   "cita": "Mateo 17, 10-13",
+   "idea": "Los discípulos preguntan a Jesús por qué se decía que Elías tenía que venir primero, y Jesús les explica que Elías ya vino; entonces entienden que habla de Juan el Bautista. Así se cumple lo que anunció Malaquías."
+  },
+  "ver": [
+   "¿Hay en mi familia alguna relación rota o fría que me gustaría sanar antes de Navidad?",
+   "¿Qué costumbres de mi casa o de mi trabajo en Barquisimeto me cuesta cambiar aunque sepa que Dios me pide otra cosa?",
+   "¿Qué promesas de Dios he visto cumplirse en mi vida o en personas cercanas, aun en medio de las dificultades de Venezuela?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús la fe de Isabel, que defendió el nombre de Juan contra la opinión de todos?",
+   "¿Qué virtud está en juego: la obediencia, la fe, la gratitud?",
+   "¿Mi palabra sirve para bendecir a Dios y a los demás, o para quejarme y criticar?"
+  ],
+  "actuar": [
+   "Conversión: antes del 24 de diciembre, buscar a un familiar con quien estoy distanciado y dar el primer paso para reconciliarme.",
+   "Apostolado: en la cena de Nochebuena, proponer a mi familia una breve oración de acción de gracias antes de comer.",
+   "Cada noche hasta Navidad, decirle a Dios tres cosas por las que le doy gracias."
+  ],
+  "compartir": "Me impresionó que Zacarías recuperó el habla justo cuando obedeció a Dios. Yo a veces uso mis palabras más para quejarme que para dar gracias. En esta Navidad quiero hablar más de lo bueno que Dios ha hecho en mi familia."
+ }
+}

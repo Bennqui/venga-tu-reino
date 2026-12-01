@@ -1,0 +1,95 @@
+{
+ "clave": "adviento-12-21",
+ "origen": "2026-12-21",
+ "celebracionOrigen": "Feria privilegiada de Adviento (21 de diciembre)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Cantar de los Cantares 2, 8-14",
+   "resumen": "La amada oye la voz de su amado, que llega saltando por los montes como una gacela y la invita a levantarse y salir, porque el invierno ya pasó y la tierra se cubre de flores. Puede leerse en su lugar Sofonías 3, 14-18a: alégrate, hija de Sión, porque el Señor está en medio de ti."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 32(33), 2-3. 11-12. 20-21",
+   "resumen": "Los justos aclaman al Señor con un canto nuevo: sus planes permanecen por todas las generaciones, dichoso el pueblo que Él eligió, y en Él espera y se alegra nuestro corazón."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 39-45",
+   "resumen": "María va de prisa a la montaña de Judea a visitar a su pariente Isabel. Al oír su saludo, el niño salta de gozo en el seno de Isabel, que, llena del Espíritu Santo, bendice a María y al fruto de su vientre y la llama dichosa por haber creído."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 39-45",
+  "resumen": [
+   "Pocos días después de la Anunciación, María se pone en camino y se va de prisa a un pueblo de la montaña de Judea. El ángel le había contado que su pariente Isabel, a la que llamaban estéril, esperaba un hijo en su vejez, y María no se queda pensando en sí misma: sale a acompañarla y servirla.",
+   "Al entrar en la casa de Zacarías, María saluda a Isabel. En ese momento el niño que Isabel lleva en su seno, el futuro Juan el Bautista, salta de alegría, e Isabel queda llena del Espíritu Santo. Con voz fuerte exclama que María es bendita entre las mujeres y que es bendito el fruto de su vientre.",
+   "Isabel, con humildad, se pregunta quién es ella para que la madre de su Señor venga a visitarla, y cuenta que la criatura saltó de gozo apenas oyó el saludo. Termina llamando dichosa a María porque creyó que se cumpliría todo lo que el Señor le había anunciado."
+  ],
+  "contexto": "San Lucas cuenta esta escena con detalles que recuerdan el traslado del Arca de la Alianza en 2 Samuel 6: David se pregunta cómo va a venir a él el Arca del Señor, baila delante de ella con gran alegría, y el Arca se queda tres meses en casa de Obed-Edom. Aquí Isabel pregunta cómo es que la madre de su Señor viene a ella, el niño salta de gozo, y María se queda con Isabel unos tres meses (Lucas 1, 56). Por eso la Iglesia llama a María Arca de la Alianza: ella lleva en su seno a Dios mismo.",
+  "significado": "A cuatro días de la Navidad, la liturgia nos hace contemplar el primer encuentro entre Jesús y Juan, cuando todavía están en el seno de sus madres. La primera lectura canta al amado que llega saltando por los montes, y hoy es María la que cruza las montañas llevando a Cristo, mientras Juan salta de alegría. Donde llega Jesús nace el gozo, y el Espíritu Santo abre los ojos de Isabel para reconocer al Señor escondido. María no se guarda el regalo que ha recibido: lo lleva de prisa a quien la necesita, y así nos enseña que la fe se vuelve servicio. Isabel la llama dichosa por haber creído, y esa es la verdadera grandeza de María. Con el salmo cantamos que el Señor es nuestra ayuda y nuestra alegría. En estos últimos días de Adviento, también nosotros podemos llevar a Jesús a los demás con una visita sencilla.",
+  "hoy": [
+   "Visita o llama hoy a un familiar o amigo que esté pasando por un momento difícil, solo para acompañarlo, como María con Isabel.",
+   "Reza despacio un avemaría, fijándote en las palabras de Isabel que repetimos en ella: «bendita tú entre las mujeres».",
+   "Ofrece una ayuda concreta en tu casa o en los preparativos de Navidad sin que te la pidan, con prisa buena y alegría."
+  ],
+  "pregunta": "¿A quién podría visitar estos días para llevarle a Jesús con mi presencia, mi escucha y mi ayuda?",
+  "oracion": "Señor Jesús, que llegaste a casa de Isabel en el seno de María y llenaste de alegría a Juan, ven también a mi casa y a mi corazón. Dame la fe de María para creer en tus promesas y su prontitud para servir a los demás. Amén.",
+  "sencillo": [
+   "María va de prisa a visitar a su prima Isabel.",
+   "Cuando la saluda, el niño de Isabel salta de alegría.",
+   "Isabel exclama: «Dichosa tú, que has creído»."
+  ],
+  "preguntaSencilla": "¿Llevo alegría a los demás como María?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 32(33), 2-3. 11-12. 20-21",
+   "respuesta": "Aclamen, justos, al Señor, cántenle un cántico nuevo."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "La Visitación de María a Isabel",
+   "resumen": "Hoy no hay parábola: María, que lleva a Jesús en su seno, viaja a la montaña de Judea para visitar a su pariente Isabel. Al oír su saludo, Juan salta de gozo e Isabel, llena del Espíritu Santo, la proclama bendita y dichosa por haber creído.",
+   "ensenanza": "Quien lleva a Jesús lleva alegría; la fe verdadera se pone en camino para servir a los demás."
+  },
+  "homilia": "Escucha pensando en cómo puedes ser hoy, como María, alguien que lleva a Jesús y su alegría a la casa de otros.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Dichosa tú, que has creído, porque se cumplirá cuanto te fue anunciado de parte del Señor.",
+   "cita": "Lucas 1, 45"
+  },
+  "luces": [
+   "María no se queda con el regalo de Dios: sale de prisa a servir.",
+   "Donde llega Jesús, aunque sea escondido, nace la alegría.",
+   "El Espíritu Santo nos da ojos para reconocer a Dios en los demás.",
+   "La grandeza de María está en haber creído en la Palabra de Dios."
+  ],
+  "conexion": {
+   "cita": "2 Samuel 6, 9-15",
+   "idea": "David se pregunta cómo va a venir a él el Arca del Señor y baila de alegría delante de ella, que se queda tres meses en casa de Obed-Edom. Lucas cuenta la Visitación con esos mismos rasgos para mostrar que María es la nueva Arca, porque lleva en su seno a Dios mismo."
+  },
+  "ver": [
+   "¿Quién en mi familia, en mi trabajo o en mi equipo está pasando por un momento difícil y necesita una visita o una llamada?",
+   "En Barquisimeto hay muchos que pasarán estas Navidades solos o con familiares lejos, fuera de Venezuela: ¿conozco a alguno?",
+   "¿Llevo alegría a los lugares donde llego, o más bien quejas y prisa?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús la prontitud de María para salir de sí misma e ir a servir a Isabel?",
+   "¿Qué virtudes están en juego: la caridad, el servicio, la fe, la humildad de Isabel que reconoce a otra?",
+   "¿Mi fe se queda en sentimientos o se convierte en visitas y gestos concretos hacia los demás?"
+  ],
+  "actuar": [
+   "Conversión: antes de Navidad, rezar cada día el avemaría con calma, pidiéndole a María su fe y su disponibilidad.",
+   "Apostolado: visitar esta semana a una persona sola, enferma o con familia emigrada, compartir un rato con ella y ofrecerle rezar juntos.",
+   "Ayudar en casa en los preparativos de Navidad sin esperar que me lo pidan."
+  ],
+  "compartir": "Me impresionó que María, embarazada y después de recibir una noticia tan grande, saliera de prisa a ayudar a Isabel. Yo muchas veces me encierro en mis cosas. Esta semana quiero visitar a una vecina que está sola porque sus hijos se fueron del país."
+ }
+}

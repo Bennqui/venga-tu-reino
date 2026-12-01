@@ -1,0 +1,89 @@
+{
+ "clave": "sabado-de-la-semana-33-del-tiempo-ordinario-ano-ii",
+ "origen": "2026-11-21",
+ "celebracionOrigen": "Presentación de la Santísima Virgen María",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Apocalipsis 11, 4-12",
+   "resumen": "Juan contempla a dos testigos de Dios que profetizan con poder, son perseguidos y asesinados, y quedan expuestos ante un mundo que festeja su muerte. Pero a los tres días y medio Dios les devuelve la vida y los llama a subir al cielo: la última palabra no la tiene la muerte."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 143(144), 1bcd. 2. 9-10",
+   "resumen": "El salmista bendice al Señor, que es su alcázar, su refugio y su escudo, el que lo prepara para la lucha. Por eso le promete un cántico nuevo: Dios da la victoria y salva a su siervo."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 20, 27-40",
+   "resumen": "Unos saduceos, que no creen en la resurrección, le plantean a Jesús el caso de una mujer que enviudó de siete hermanos. Jesús responde que la vida futura no es una copia de esta y que Dios es Dios de vivos, no de muertos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 20, 27-40",
+  "resumen": [
+   "Se acercan a Jesús unos saduceos, un grupo que negaba la resurrección. Para ponerla en ridículo le recuerdan la ley de Moisés: si un hombre muere sin hijos, su hermano debe casarse con la viuda. Y le cuentan el caso de siete hermanos que, uno tras otro, se casaron con la misma mujer y murieron sin descendencia.",
+   "Entonces lanzan la pregunta con trampa: cuando resuciten, ¿de cuál de los siete será esposa? Jesús no se enreda. Explica que en esta vida la gente se casa, pero los que sean dignos de la vida futura ya no se casarán, porque ya no pueden morir: son como ángeles y son hijos de Dios.",
+   "Luego va al fondo y les responde con Moisés, la única autoridad que ellos aceptaban: en el pasaje de la zarza, el Señor se llama Dios de Abrahán, de Isaac y de Jacob. No es Dios de muertos, sino de vivos, porque para Él todos viven. Algunos escribas lo felicitan, y nadie se atreve a preguntarle más."
+  ],
+  "contexto": "Los saduceos eran el grupo de las familias sacerdotales y ricas de Jerusalén, ligado al Templo. Solo reconocían como Escritura con plena autoridad los cinco libros de Moisés, y como allí no encontraban la resurrección, la negaban. La ley que citan es la del levirato (Deuteronomio 25, 5-10), pensada para que el nombre del difunto no se perdiera. Por eso Jesús les contesta precisamente con un texto de Moisés: la zarza ardiente del Éxodo.",
+  "significado": "Los saduceos imaginan el cielo como una simple continuación de esta vida, con sus mismos enredos, y por eso les parece absurdo. Jesús corrige esa idea: la resurrección no es volver a lo de antes, sino entrar en una vida nueva, plena, donde ya no hay muerte. El argumento más fuerte no es una teoría, sino el amor de Dios: si Él se comprometió con Abrahán, Isaac y Jacob, no los va a dejar caer en la nada. Quien es amigo de Dios vive para siempre. La primera lectura dice lo mismo con imágenes: los dos testigos mueren, pero Dios los levanta y los llama junto a sí. En estos últimos días del año litúrgico la Iglesia nos hace mirar hacia el final con esperanza, no con miedo. Y hoy, memoria de la Presentación de María, la contemplamos como la que desde niña perteneció por entero al Dios de los vivos.",
+  "hoy": [
+   "Reza hoy por un difunto de tu familia nombrándolo, con la certeza de que para Dios está vivo.",
+   "Ante una preocupación de hoy, pregúntate: ¿cómo se ve esto mirado desde la vida eterna?",
+   "Ofrécele a la Virgen tu día con un Avemaría al despertar, como ella se ofreció a Dios."
+  ],
+  "pregunta": "¿Creo de verdad en la vida eterna, y se nota en la manera como enfrento las pérdidas, los miedos y las prisas de cada día?",
+  "oracion": "Señor Jesús, tú eres el Dios de los vivos y en tus manos están los que amo y ya partieron. Aumenta mi fe en la resurrección, para que viva con esperanza y sin miedo. Que, como María, te pertenezca por entero desde hoy. Amén."
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 143(144), 1bcd. 2. 9-10",
+   "respuesta": "¡Bendito el Señor, mi alcázar!"
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "Dios no es Dios de muertos, sino de vivos",
+   "resumen": "Hoy no hay parábola: unos saduceos intentan ridiculizar la resurrección con el caso de una mujer que tuvo siete maridos, y Jesús les responde que la vida futura es distinta de esta y que el Dios de Abrahán, Isaac y Jacob es Dios de vivos.",
+   "ensenanza": "La muerte no tiene la última palabra: quien vive unido a Dios vive para siempre, y esa esperanza cambia la forma de vivir hoy."
+  },
+  "homilia": "Mientras escuchas, piensa en tus difuntos y en tu propia vida: ¿vivo como quien espera la resurrección? Mira también a María, que se entregó a Dios desde pequeña y hoy vive con Él en cuerpo y alma.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "No es Dios de muertos, sino de vivos: porque para él todos están vivos.",
+   "cita": "Lucas 20, 38"
+  },
+  "luces": [
+   "La resurrección no es volver a esta vida, sino entrar en una vida nueva y plena.",
+   "Dios es fiel a sus amigos: no los abandona en la muerte.",
+   "Quien cree en la vida eterna vive el presente con más libertad y menos miedo.",
+   "María, entregada a Dios desde niña, es modelo de pertenecerle por entero."
+  ],
+  "conexion": {
+   "cita": "Éxodo 3, 1-6",
+   "idea": "Es el pasaje de la zarza ardiente que cita Jesús: Dios se presenta a Moisés como el Dios de Abrahán, de Isaac y de Jacob. Si sigue siendo su Dios siglos después de su muerte, es porque ellos viven para Él."
+  },
+  "ver": [
+   "¿Cómo se habla de la muerte en mi familia y entre mis amigos: con esperanza, con miedo, o no se habla?",
+   "¿Qué pérdidas o duelos pesan hoy en mi vida o en la de tantas familias venezolanas separadas por la distancia?",
+   "¿En qué cosas vivo como si todo se acabara aquí: el trabajo, el dinero, las preocupaciones?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quienes dudan o se burlan de la fe, como los saduceos: los rechaza o les responde con paciencia?",
+   "¿Qué lugar tiene la virtud de la esperanza en mis decisiones de cada día?",
+   "Si de verdad creo que Dios es Dios de vivos, ¿qué debería cambiar en mi manera de vivir y de tratar a los demás?"
+  ],
+  "actuar": [
+   "Conversión: rezar cada noche de esta semana por mis difuntos y renovar mi fe en la resurrección al decir el final del Credo.",
+   "Apostolado: acompañar con una visita o una llamada a alguien que está de duelo y hablarle con sencillez de la esperanza cristiana.",
+   "Ofrecer el sábado a la Virgen con un misterio del Rosario en familia."
+  ],
+  "compartir": "A mí este Evangelio me recuerda a mis difuntos. Me consuela oír a Jesús decir que para Dios todos están vivos, y me hace preguntarme si vivo pensando solo en lo de aquí o también en la vida que no se acaba."
+ }
+}

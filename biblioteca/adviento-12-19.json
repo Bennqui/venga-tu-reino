@@ -1,0 +1,95 @@
+{
+ "clave": "adviento-12-19",
+ "origen": "2026-12-19",
+ "celebracionOrigen": "Feria privilegiada de Adviento (19 de diciembre)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Jueces 13, 2-7. 24-25a",
+   "resumen": "Un ángel del Señor se aparece a la esposa de Manoa, de la tribu de Dan, que era estéril, y le anuncia que tendrá un hijo consagrado a Dios desde el seno materno, que no deberá beber vino ni comer nada impuro y que comenzará a salvar a Israel de los filisteos. Nace Sansón, el Señor lo bendice y su espíritu empieza a actuar en él."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 70(71), 3-4a. 5-6ab. 16-17",
+   "resumen": "El salmista llama a Dios su roca y su refugio, su esperanza desde la juventud: en Él se apoya desde el seno materno, y por eso quiere contar sus maravillas y alabarlo toda la vida."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 5-25",
+   "resumen": "Mientras el sacerdote Zacarías ofrece el incienso en el Templo, el ángel Gabriel le anuncia que su esposa Isabel, anciana y estéril, le dará un hijo que se llamará Juan y preparará al pueblo para el Señor. Zacarías duda y queda mudo hasta que se cumpla la promesa; Isabel concibe y alaba a Dios, que se fijó en ella."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 5-25",
+  "resumen": [
+   "En tiempos de Herodes, rey de Judea, vivía un sacerdote llamado Zacarías, de la clase de Abías, casado con Isabel, descendiente de Aarón. Los dos eran justos ante Dios y cumplían fielmente sus mandamientos, pero no tenían hijos, porque Isabel era estéril y ambos eran ya de edad avanzada.",
+   "Un día le tocó en suerte a Zacarías entrar en el santuario para ofrecer el incienso, mientras el pueblo rezaba afuera. Entonces se le apareció un ángel junto al altar, y Zacarías se llenó de miedo. El ángel le dijo que no temiera, que su oración había sido escuchada: Isabel le daría un hijo, al que llamaría Juan; sería grande ante el Señor, estaría lleno del Espíritu Santo desde el seno de su madre y, con el espíritu y el poder de Elías, prepararía un pueblo bien dispuesto para el Señor.",
+   "Zacarías preguntó cómo podía estar seguro, si él era viejo y su esposa también. El ángel le respondió que era Gabriel, el que está en la presencia de Dios, y que por no haber creído quedaría mudo hasta que todo se cumpliera. Al salir, Zacarías no podía hablar y solo hacía señas. Después Isabel concibió, se mantuvo retirada cinco meses y decía que así había actuado el Señor con ella, quitándole su humillación ante la gente."
+  ],
+  "contexto": "Los sacerdotes del Templo de Jerusalén estaban repartidos en veinticuatro turnos o clases (1 Crónicas 24), y la de Abías era la octava. Cada turno servía en el Templo por unos días, y entre sus sacerdotes se echaba a suertes quién entraba en el santuario a quemar el incienso, por la mañana y por la tarde, mientras el pueblo oraba afuera; según la tradición judía, era un honor que muchos recibían una sola vez en la vida. En aquella cultura, no tener hijos se vivía como una vergüenza, y por eso Isabel habla de que Dios le quitó su humillación.",
+  "significado": "Desde el 17 de diciembre la liturgia nos lleva paso a paso hacia Belén, y hoy nos muestra el comienzo de todo: el anuncio del nacimiento del precursor. Como la madre de Sansón en la primera lectura, Isabel es una mujer estéril a la que Dios regala un hijo consagrado a Él desde el seno materno, para que se vea que la salvación es obra suya y no fuerza humana. Zacarías y Isabel son justos y han rezado durante años sin ver respuesta, pero Dios no se olvidó de ellos: su oración fue escuchada a su tiempo. La duda de Zacarías nos retrata, porque a veces rezamos sin creer de verdad que Dios pueda actuar. Su silencio no es solo un castigo: es un tiempo para callar, esperar y dejar que la Palabra madure, como en el Adviento. Con el salmo podemos decir que el Señor es nuestra esperanza desde la juventud. Juan vendrá a preparar los corazones, y hoy también quiere preparar el nuestro para recibir a Jesús.",
+  "hoy": [
+   "Retoma con confianza una oración que hayas dejado de hacer porque parecía que Dios no respondía, y preséntasela hoy en la Misa o en el Rosario.",
+   "Regálale al Señor unos minutos de silencio, sin celular ni ruido, como Zacarías, para escuchar lo que quiere decirte antes de Navidad.",
+   "Visita o llama a una persona mayor de tu familia o de tu parroquia que se sienta sola u olvidada, y recuérdale que Dios se fija en ella."
+  ],
+  "pregunta": "¿Hay alguna oración que he dejado de hacer porque en el fondo ya no creo que Dios me vaya a escuchar?",
+  "oracion": "Señor, tú escuchaste la oración de Zacarías e Isabel cuando ya parecía imposible. Aumenta mi fe para que no dude de tu poder ni de tu amor, y dame un corazón silencioso y atento para preparar tu venida. Que, como Juan, ayude a otros a estar listos para recibirte. Amén.",
+  "sencillo": [
+   "Zacarías e Isabel son ya ancianos y no tienen hijos.",
+   "Un ángel le anuncia a Zacarías que tendrán un hijo, Juan, pero él no le cree y se queda mudo.",
+   "Dios cumple su promesa: Isabel espera un hijo."
+  ],
+  "preguntaSencilla": "¿Creo que para Dios nada es imposible?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 70(71), 3-4a. 5-6ab. 16-17",
+   "respuesta": "Que mi boca esté llena de tu alabanza y cante tu gloria."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El anuncio del nacimiento de Juan el Bautista",
+   "resumen": "Hoy no hay parábola: el ángel Gabriel se aparece al sacerdote Zacarías mientras ofrece el incienso en el Templo y le anuncia que su esposa Isabel, estéril y anciana, tendrá un hijo, Juan. Zacarías duda y queda mudo hasta que se cumpla la promesa.",
+   "ensenanza": "Dios escucha nuestras oraciones aunque tarde en responder, y para Él nada es imposible; lo que nos pide es fe y un corazón preparado."
+  },
+  "homilia": "Escucha pensando en qué oración tuya parece no tener respuesta y en cómo puedes esperar con fe, como Isabel, la acción de Dios.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "No temas, Zacarías, porque tu petición ha sido escuchada.",
+   "cita": "Lucas 1, 13"
+  },
+  "luces": [
+   "Dios escucha nuestras oraciones, aunque responda a su tiempo.",
+   "Zacarías e Isabel eran justos y fieles, también en la espera.",
+   "Dudar del poder de Dios nos deja sin palabras; creer nos abre a sus maravillas.",
+   "Juan viene a preparar los corazones para recibir a Jesús."
+  ],
+  "conexion": {
+   "cita": "Lucas 1, 36-37",
+   "idea": "El mismo ángel Gabriel le dice a María que Isabel, la que llamaban estéril, ya está en su sexto mes, porque para Dios nada es imposible. Donde Zacarías dudó, María creyó."
+  },
+  "ver": [
+   "¿Qué situaciones de mi familia o de mi trabajo he dejado de encomendar a Dios porque ya no espero nada?",
+   "¿Conozco en Barquisimeto a personas mayores, enfermas o solas que sienten que la vida las dejó de lado?",
+   "¿Cómo vivo en Venezuela la espera de cosas que no dependen de mí: con queja, con desánimo o con esperanza?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús la oración perseverante de Zacarías e Isabel, y cómo mira la mía?",
+   "¿Qué virtud está en juego: la fe, la esperanza, la paciencia?",
+   "¿Mi manera de rezar muestra que de verdad creo que para Dios nada es imposible?"
+  ],
+  "actuar": [
+   "Conversión: hasta Navidad, retomar cada día una petición que había abandonado y rezarla con confianza, aunque sea con un avemaría.",
+   "Apostolado: visitar o llamar esta semana a una persona mayor o sola, y compartir con ella un rato de conversación y una oración.",
+   "Hacer cada noche cinco minutos de silencio para revisar el día y preparar el corazón para la Navidad."
+  ],
+  "compartir": "Me tocó mucho que Zacarías dudara justo cuando Dios le respondía. Yo tengo cosas que pedí por años y dejé de rezar por ellas. En estos días antes de Navidad quiero volver a pedírselas a Dios con confianza."
+ }
+}

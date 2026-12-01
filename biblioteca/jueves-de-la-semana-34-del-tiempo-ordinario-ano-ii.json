@@ -1,0 +1,89 @@
+{
+ "clave": "jueves-de-la-semana-34-del-tiempo-ordinario-ano-ii",
+ "origen": "2026-11-26",
+ "celebracionOrigen": "Jueves de la XXXIV semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Apocalipsis 18, 1-2. 21-23; 19, 1-3. 9a",
+   "resumen": "Un ángel con gran poder anuncia la caída de Babilonia, la ciudad orgullosa que corrompía la tierra, y otro arroja al mar una gran piedra de molino como señal de que desaparecerá para siempre. En el cielo una multitud canta aleluya a Dios, cuyos juicios son verdaderos y justos, y el ángel proclama dichosos a los invitados al banquete de bodas del Cordero."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 99(100), 2. 3. 4. 5",
+   "resumen": "Una invitación a servir al Señor con alegría y a entrar en su casa dando gracias, porque Él nos hizo, somos su pueblo y ovejas de su rebaño, y su misericordia es eterna."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 21, 20-28",
+   "resumen": "Jesús anuncia que Jerusalén será cercada por ejércitos y destruida, y que habrá grandes señales en el cielo y angustia en la tierra. Pero a sus discípulos les pide no tener miedo: cuando todo eso empiece, deben levantarse y alzar la cabeza, porque se acerca su liberación."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 21, 20-28",
+  "resumen": [
+   "Jesús sigue hablando en el templo sobre el futuro. Anuncia que llegará un día en que Jerusalén se verá rodeada de ejércitos: entonces será señal de que su destrucción está cerca. Pide a los que estén en Judea que huyan a los montes y que los del campo no entren en la ciudad, porque vendrán días muy duros.",
+   "Habla con dolor de esos días: de las madres que estén esperando un hijo o criando, de los que caerán a espada y de los que serán llevados cautivos a otras naciones. Jerusalén será pisoteada por los paganos hasta que se cumpla el tiempo señalado por Dios.",
+   "Luego su mirada se abre al final de la historia: habrá señales en el sol, la luna y las estrellas, angustia de las naciones y miedo en la gente. Entonces verán al Hijo del hombre venir en una nube con gran poder y gloria. Y Jesús termina con una frase llena de esperanza: cuando empiecen a suceder estas cosas, «levántense, alcen la cabeza»: se acerca la liberación."
+  ],
+  "contexto": "Lo que Jesús anuncia sobre Jerusalén se cumplió unos cuarenta años después. En el año 66 estalló la revuelta judía contra Roma, y en el año 70 las legiones de Tito rompieron las murallas de la ciudad y el Templo fue incendiado. Según el historiador Eusebio de Cesarea, muchos cristianos de Jerusalén, recordando la advertencia del Señor, salieron de la ciudad y se refugiaron en Pella, al otro lado del Jordán. Por eso san Lucas presenta juntas la caída de Jerusalén y la venida final de Cristo: la primera es como un anuncio de la segunda.",
+  "significado": "En esta última semana del año litúrgico, la Iglesia nos hace mirar el final de la historia. El Evangelio no busca asustarnos: anuncia que los poderes de este mundo, por muy firmes que parezcan, pasan, y que al final viene Cristo con gloria. La primera lectura lo muestra con la caída de Babilonia, la ciudad del orgullo y del pecado, y con la fiesta del cielo, donde los invitados a las bodas del Cordero son llamados dichosos. El salmo nos pone en la boca la respuesta del creyente: servir al Señor con alegría. Para el discípulo, las crisis no son el fin, sino el momento de levantar la cabeza y esperar. El domingo celebramos a Cristo Rey, y hoy ya se nos dice que su Reino llega aunque todo parezca tambalearse.",
+  "hoy": [
+   "Cuando hoy te llegue una mala noticia o te gane la preocupación, detente un momento, levanta la mirada y dile a Jesús: «Tú eres mi Señor; confío en ti».",
+   "Evita alimentar el miedo y el pesimismo en tus conversaciones: si alguien solo habla de desastres, comparte con sencillez una razón de esperanza.",
+   "Prepárate para el domingo de Cristo Rey haciendo una buena confesión o, si no puedes, un examen de conciencia esta noche."
+  ],
+  "pregunta": "¿Qué preocupación me tiene hoy con la cabeza baja, y qué cambiaría si la mirara con la esperanza de que Cristo viene a liberarme?",
+  "oracion": "Señor Jesús, en medio de las crisis de mi vida y de mi país quiero levantar la cabeza y esperar en ti. Líbrame del miedo y hazme testigo de tu esperanza. Ven, Señor, y reina en mi corazón. Amén."
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 99(100), 2. 3. 4. 5",
+   "respuesta": "Bienaventurados los invitados al banquete de bodas del Cordero."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "Alcen la cabeza: se acerca su liberación",
+   "resumen": "Hoy no hay parábola: es una enseñanza de Jesús sobre la destrucción de Jerusalén y sobre su venida gloriosa al final de los tiempos. Ante las señales que darán miedo a muchos, pide a los suyos que se pongan de pie y levanten la cabeza.",
+   "ensenanza": "El cristiano no vive con miedo al futuro: sabe que la historia termina en las manos de Cristo, que viene a liberarnos."
+  },
+  "homilia": "Mientras escuchas, piensa en algo que hoy te da miedo o te desanima y pídele a Jesús la gracia de mirarlo con esperanza.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Levántense, alcen la cabeza; se acerca su liberación.",
+   "cita": "Lucas 21, 28"
+  },
+  "luces": [
+   "Lo que parece firme en este mundo pasa; solo Dios permanece.",
+   "Jesús avisa a los suyos para que no los tome por sorpresa el sufrimiento.",
+   "Al final de la historia no está el caos, sino Cristo que viene con gloria.",
+   "Ante las crisis, el discípulo no se esconde: levanta la cabeza y espera."
+  ],
+  "conexion": {
+   "cita": "Lucas 19, 41-44",
+   "idea": "Al acercarse a Jerusalén, Jesús llora por la ciudad porque no reconoció el tiempo en que Dios la visitaba. Sus palabras de hoy no nacen de la dureza, sino del amor de quien quiere salvar."
+  },
+  "ver": [
+   "¿Qué noticias o situaciones me quitan la paz en estos días: en el trabajo, en la familia, en Venezuela?",
+   "¿Con qué actitud hablo del futuro: con miedo, con queja o con esperanza?",
+   "¿En qué cosas he puesto mi seguridad que en realidad pasan?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quien sufre y tiene miedo del futuro?",
+   "¿Qué virtud está en juego: la esperanza, la confianza, la vigilancia?",
+   "¿Vivo como alguien que espera a Cristo o como si todo dependiera solo de mí?"
+  ],
+  "actuar": [
+   "Conversión: cada vez que hoy me gane la preocupación, rezar despacio un Padre Nuestro y entregarle a Dios eso que me inquieta.",
+   "Apostolado: llamar o escribir a alguien que esté desanimado y compartirle una palabra de esperanza o una oración.",
+   "Preparar el domingo de Cristo Rey con un buen examen de conciencia."
+  ],
+  "compartir": "A mí me tocó cuando Jesús dice que levantemos la cabeza. Muchas veces vivo con la cabeza baja por las preocupaciones del país y del trabajo. Quiero aprender a mirar esas cosas sabiendo que Cristo tiene la última palabra."
+ }
+}

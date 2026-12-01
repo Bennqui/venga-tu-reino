@@ -1,0 +1,94 @@
+{
+ "clave": "adviento-12-18",
+ "origen": "2026-12-18",
+ "celebracionOrigen": "Feria privilegiada de Adviento (18 de diciembre)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Jeremías 23, 5-8",
+   "resumen": "Dios promete que hará surgir para David un descendiente justo, un rey que gobernará con sabiduría y hará justicia en la tierra. Se llamará «El Señor, nuestra justicia», y el pueblo, de vuelta de su destierro, recordará esta salvación como una nueva liberación."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 71(72), 1-2. 12-13. 18-19",
+   "resumen": "El salmo pide a Dios que dé al rey su justicia para que gobierne con rectitud, defienda al pobre que clama y salve la vida de los débiles; termina bendiciendo al Señor, el único que hace maravillas."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 1, 18-24",
+   "resumen": "María, comprometida con José, espera un hijo por obra del Espíritu Santo. José, que es justo, piensa dejarla en secreto, pero un ángel le revela en sueños el misterio y le pide recibirla y ponerle al niño el nombre de Jesús; al despertar, José hace lo que se le mandó."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 1, 18-24",
+  "resumen": [
+   "San Mateo nos cuenta cómo vino Jesús al mundo. María estaba comprometida en matrimonio con José, pero antes de que vivieran juntos se encontró esperando un hijo por obra del Espíritu Santo. José no sabía todavía lo que Dios estaba haciendo.",
+   "José era un hombre justo. No quería exponer a María a la vergüenza pública, así que pensó separarse de ella en secreto. Mientras le daba vueltas a esa decisión, un ángel del Señor se le apareció en sueños, lo llamó «hijo de David» y le dijo que no temiera recibir a María, porque el niño venía del Espíritu Santo; ella daría a luz un hijo y él le pondría por nombre Jesús, porque salvaría a su pueblo de sus pecados.",
+   "San Mateo explica que así se cumplió lo anunciado por el profeta Isaías: la virgen concebirá y dará a luz un hijo, al que llamarán Emmanuel, que significa «Dios con nosotros». Cuando José despertó, no discutió ni pidió más pruebas: hizo lo que el ángel le había mandado y recibió a María en su casa."
+  ],
+  "contexto": "Entre los judíos del tiempo de Jesús, el matrimonio tenía dos etapas: primero el compromiso o desposorio, que ya tenía valor legal de matrimonio, y después, pasado un tiempo, la novia era llevada a la casa del esposo. Por eso Mateo llama a José «esposo» de María aunque todavía no vivían juntos, y por eso separarse de ella exigía un acta de repudio. Además, en Israel el padre legal era quien ponía el nombre al hijo: al ponerle nombre a Jesús, José lo asume como hijo y lo inserta en la descendencia del rey David. El nombre Jesús significa «Dios salva».",
+  "significado": "Desde el 17 de diciembre la Iglesia entra en la última semana de preparación para la Navidad, y las lecturas nos llevan de la mano hacia Belén. Jeremías anunciaba un descendiente de David que reinaría con justicia; el salmo pide un rey que defienda al pobre. En el Evangelio esa promesa se cumple de una manera sorprendente: el hijo de David llega a través de José, un carpintero sencillo que acepta un plan que no entiende del todo. José es llamado justo no solo porque cumple la ley, sino porque busca el bien de María y obedece a Dios sin hacer ruido. No dice ni una sola palabra en el Evangelio, pero su obediencia hace posible que Jesús nazca en una familia. Hoy aprendemos de él que la fe muchas veces consiste en levantarse y hacer lo que Dios pide, aunque no tengamos todas las respuestas. El Emmanuel, Dios con nosotros, quiere entrar también en nuestra casa.",
+  "hoy": [
+   "Ante una decisión difícil que tengas pendiente, dedica unos minutos de silencio a preguntarle a Dios qué quiere de ti, antes de decidir solo con tu cabeza.",
+   "Cuida hoy la buena fama de alguien: no repitas un chisme ni expongas los errores de otra persona, como José, que no quiso exponer a María.",
+   "Reza hoy un padrenuestro por los papás y esposos de tu familia y de tu equipo, pidiendo que sean justos y fieles como san José."
+  ],
+  "pregunta": "¿Hay algo que Dios me está pidiendo y que todavía no hago porque no lo entiendo del todo?",
+  "oracion": "San José, hombre justo y obediente, enséñame a escuchar a Dios en el silencio y a hacer lo que me pide sin demoras. Señor Jesús, Emmanuel, entra en mi casa y en mi corazón en esta Navidad y sálvame de mis pecados. Amén.",
+  "sencillo": [
+   "María espera un hijo por obra del Espíritu Santo, y José no sabe qué hacer.",
+   "Un ángel le dice en sueños que no tenga miedo de recibir a María.",
+   "José obedece, y el niño se llamará Jesús, que salvará a su pueblo."
+  ],
+  "preguntaSencilla": "¿Confío en Dios cuando no entiendo sus planes?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 71(72), 1-2. 12-13. 18-19",
+   "respuesta": "En sus días florezca la justicia, y la paz abunde eternamente."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El ángel se aparece en sueños a José",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta cómo José, al saber que María espera un hijo, piensa separarse de ella en secreto, hasta que un ángel le revela en sueños que el niño viene del Espíritu Santo. José despierta, obedece y recibe a María en su casa.",
+   "ensenanza": "Dios cuenta con personas sencillas y obedientes como José para realizar su plan de salvación; la fe se demuestra obedeciendo."
+  },
+  "homilia": "Escucha pensando en cómo José obedece sin palabras y en qué te está pidiendo Dios a ti en esta última semana antes de Navidad.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Le pondrás por nombre Jesús, porque él salvará a su pueblo de sus pecados.",
+   "cita": "Mateo 1, 21"
+  },
+  "luces": [
+   "José es justo: busca el bien de María y no quiere exponerla.",
+   "Dios habla a quien se toma en serio sus decisiones y las pone ante Él.",
+   "La fe de José se ve en lo que hace, no en lo que dice.",
+   "Jesús es el Emmanuel: Dios con nosotros, que viene a salvarnos del pecado."
+  ],
+  "conexion": {
+   "cita": "Lucas 1, 26-38",
+   "idea": "Mateo cuenta el anuncio desde José; Lucas, desde María. Los dos reciben al ángel con temor, hacen preguntas o dudas y terminan diciendo sí al plan de Dios con su vida."
+  },
+  "ver": [
+   "¿En mi trabajo tomo decisiones importantes sin consultar nunca a Dios en la oración?",
+   "¿En mi familia cuido la buena fama de los demás, o expongo sus fallas cuando estoy molesto?",
+   "¿Qué hombres justos y callados, como José, conozco en Barquisimeto y en Venezuela que sostienen a sus familias con fe?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quien obedece a Dios aunque no entienda todo el plan?",
+   "¿Qué virtud está en juego: la justicia, la obediencia, la discreción, la confianza?",
+   "¿Me pasa que quiero tener todas las respuestas antes de dar un paso que Dios me pide?"
+  ],
+  "actuar": [
+   "Conversión: antes de dormir, durante esta semana, hacer un breve examen y preguntarle a Dios qué me pide para el día siguiente.",
+   "Apostolado: invitar a un amigo o familiar a una Misa de aguinaldo o a la Misa de Nochebuena, y ofrecerle acompañarlo."
+  ],
+  "compartir": "Me impresionó que José no dice ni una palabra, pero hace todo lo que Dios le pide. Yo muchas veces quiero entender todo antes de obedecer. Esta semana quiero confiar más y dar el paso que sé que Dios me está pidiendo."
+ }
+}

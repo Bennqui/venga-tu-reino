@@ -1,0 +1,94 @@
+{
+ "clave": "lunes-de-la-semana-3-de-adviento",
+ "origen": "2026-12-14",
+ "celebracionOrigen": "San Juan de la Cruz, presbítero y doctor de la Iglesia",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Números 24, 2-7. 15-17a",
+   "resumen": "Balaán, un adivino extranjero al que el rey de Moab había llamado para maldecir a Israel, recibe el espíritu de Dios y, en lugar de maldecir, bendice al pueblo acampado por tribus. En su último oráculo anuncia, para un futuro lejano, una estrella que saldrá de Jacob y un cetro que surgirá de Israel."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 24(25), 4-5a. 6 y 7cd. 8-9",
+   "resumen": "El salmista le pide al Señor que le enseñe sus caminos y lo guíe en su verdad, que se acuerde de su misericordia y no de sus pecados, porque el Señor es bueno y recto y enseña su camino a los humildes."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 21, 23-27",
+   "resumen": "En el templo, los sumos sacerdotes y los ancianos le preguntan a Jesús con qué autoridad actúa. Él les responde con otra pregunta sobre el bautismo de Juan, y como ellos no se atreven a contestar por cálculo y por miedo a la gente, Jesús tampoco les dice de dónde viene su autoridad."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 21, 23-27",
+  "resumen": [
+   "Jesús ya está en Jerusalén. Acaba de entrar en la ciudad aclamado por la multitud y ha echado a los vendedores del templo. Ahora vuelve al templo y se pone a enseñar. Entonces se le acercan los sumos sacerdotes y los ancianos del pueblo, las autoridades religiosas, y le preguntan con qué autoridad hace todo eso y quién se la ha dado.",
+   "Jesús no esquiva la pregunta, pero les propone un trato: si ellos le responden a una pregunta suya, Él les dirá con qué autoridad actúa. Y les pregunta si el bautismo de Juan venía del cielo o de los hombres. Ellos se ponen a discutir entre sí: si dicen que del cielo, Jesús les reclamará por qué no le creyeron; si dicen que de los hombres, temen a la gente, porque todos tienen a Juan por profeta.",
+   "Al final responden que no saben. No es ignorancia, sino cálculo: no buscan la verdad, sino quedar bien y proteger su posición. Entonces Jesús les contesta que tampoco Él les dirá con qué autoridad hace esas cosas. Quien no quiere reconocer la obra de Dios en Juan tampoco está dispuesto a reconocerla en Jesús."
+  ],
+  "contexto": "San Mateo sitúa esta escena en los últimos días de Jesús en Jerusalén, justo después de su entrada triunfal y de la purificación del templo (Mateo 21, 1-17). Los sumos sacerdotes y los ancianos formaban parte del Sanedrín, el consejo que tenía autoridad sobre el templo, y por eso exigen saber quién autorizó a Jesús a actuar allí. Juan el Bautista, ya muerto por orden de Herodes, seguía siendo muy venerado por el pueblo como profeta; él había preparado el camino del Mesías y había señalado a Jesús.",
+  "significado": "La primera lectura muestra algo sorprendente: Dios habla incluso por boca de un extranjero, Balaán, que no puede maldecir a quien Dios bendice y anuncia una estrella que saldrá de Jacob. La tradición cristiana ha visto en esa estrella un anuncio del Mesías. En el Evangelio, en cambio, los que conocían las Escrituras no quieren reconocer la autoridad de Jesús, porque eso les exigiría cambiar. La pregunta de Jesús sobre Juan no es una trampa: es una invitación a ser sinceros, porque quien acoge el llamado de Juan a la conversión está preparado para recibir a Jesús. El Adviento nos hace la misma pregunta: ¿estoy dispuesto a dejar que Jesús tenga autoridad en mi vida, aunque me cueste? San Juan de la Cruz, cuya memoria celebramos, lo entendió bien: para encontrar a Dios hay que buscarlo con todo el corazón, sin cálculos ni condiciones. El salmo pone en nuestros labios la oración justa: Señor, enséñame tus caminos.",
+  "hoy": [
+   "Antes de tomar una decisión importante hoy, pregúntate con sinceridad qué te pide Jesús, y no solo qué te conviene o qué dirán los demás.",
+   "Reconoce una situación en la que respondiste «no sé» para no comprometerte, y da un paso concreto para decir la verdad con caridad.",
+   "Reza despacio el Salmo 24(25) y pide al Señor, como san Juan de la Cruz, que te guíe por sus caminos aunque sean oscuros."
+  ],
+  "pregunta": "¿En qué parte de mi vida todavía no le doy a Jesús verdadera autoridad, porque me da miedo lo que me pueda pedir?",
+  "oracion": "Señor Jesús, no quiero acercarme a ti con cálculos ni con preguntas para defenderme, sino con un corazón sincero. Enséñame tus caminos y dame la valentía de seguirlos, aunque me cueste. Que, como san Juan de la Cruz, te busque con todo el amor de mi alma. Amén.",
+  "sencillo": [
+   "Los jefes del Templo le preguntan a Jesús con qué autoridad actúa.",
+   "Jesús les responde con otra pregunta sobre Juan el Bautista.",
+   "Ellos no contestan por miedo a la gente, y Jesús tampoco les responde."
+  ],
+  "preguntaSencilla": "¿Busco la verdad aunque me comprometa?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 24(25), 4-5a. 6 y 7cd. 8-9",
+   "respuesta": "Señor, instrúyeme en tus sendas."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La pregunta sobre la autoridad de Jesús",
+   "resumen": "Hoy no hay parábola: en el templo, las autoridades le preguntan a Jesús con qué autoridad actúa; Él les pregunta si el bautismo de Juan venía de Dios o de los hombres, y como ellos no se atreven a responder por miedo a la gente, Jesús tampoco les responde.",
+   "ensenanza": "Para reconocer la autoridad de Jesús hace falta un corazón sincero, que busque la verdad y no su propia conveniencia."
+  },
+  "homilia": "Escucha pensando en si dejas que Jesús tenga la última palabra en tus decisiones, o si a veces, como aquellas autoridades, prefieres no comprometerte.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Tampoco yo les digo con qué autoridad hago esto.",
+   "cita": "Mateo 21, 27"
+  },
+  "luces": [
+   "Las autoridades no buscaban la verdad, sino proteger su posición.",
+   "Responder «no sé» por miedo también es una forma de rechazar a Dios.",
+   "Quien acoge la conversión que predicó Juan está listo para recibir a Jesús.",
+   "Dios puede hablar incluso por quien menos esperamos, como Balaán."
+  ],
+  "conexion": {
+   "cita": "Mateo 28, 18",
+   "idea": "Al final del Evangelio, Jesús resucitado responde la pregunta de hoy: se le ha dado todo poder en el cielo y en la tierra. Su autoridad viene del Padre y se revela plenamente en la cruz y la resurrección."
+  },
+  "ver": [
+   "¿En mi trabajo callo o digo «no sé» para no comprometerme cuando debería decir la verdad?",
+   "¿En mi familia hay decisiones en las que todavía no le pregunto a Dios qué quiere?",
+   "¿Qué autoridades escuchamos más en Barquisimeto y en Venezuela: la de Dios, la del qué dirán, la de las redes?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quien hace preguntas no para aprender, sino para defenderse?",
+   "¿Qué virtud está en juego: la sinceridad, la humildad, la valentía?",
+   "¿Le doy a Jesús autoridad real sobre mi tiempo, mi dinero y mis relaciones, o solo sobre los domingos?"
+  ],
+  "actuar": [
+   "Conversión: esta semana, ante una decisión concreta, detenerme un minuto a rezar y preguntarle a Jesús qué quiere, antes de pensar en lo que me conviene.",
+   "Apostolado: compartir con alguien de mi equipo o de mi familia una frase o un dato de san Juan de la Cruz y animarlo a rezar en silencio unos minutos este Adviento."
+  ],
+  "compartir": "Me tocó ver que aquellas autoridades contestaron «no sabemos» por miedo a quedar mal. Yo también hago eso cuando evito hablar de mi fe en el trabajo. En este Adviento quiero dejar que Jesús tenga la última palabra en mis decisiones."
+ }
+}

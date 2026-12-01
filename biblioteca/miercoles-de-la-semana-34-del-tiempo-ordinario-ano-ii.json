@@ -1,0 +1,89 @@
+{
+ "clave": "miercoles-de-la-semana-34-del-tiempo-ordinario-ano-ii",
+ "origen": "2026-11-25",
+ "celebracionOrigen": "Miércoles de la XXXIV semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Apocalipsis 15, 1-4",
+   "resumen": "Juan ve en el cielo siete ángeles con las siete últimas plagas y, junto a un mar como de cristal mezclado con fuego, a los que vencieron a la bestia. Con cítaras en las manos cantan el cántico de Moisés y del Cordero, alabando las obras grandes y justas de Dios, ante quien vendrán a postrarse todas las naciones."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 97(98), 1. 2-3ab. 7-8. 9",
+   "resumen": "Un canto nuevo al Señor, que ha hecho maravillas y ha dado a conocer su salvación. El mar, los ríos y los montes se unen a la fiesta, porque el Señor llega a gobernar la tierra con justicia."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 21, 12-19",
+   "resumen": "Jesús anuncia a sus discípulos que serán perseguidos, encarcelados y llevados ante reyes y gobernadores por causa de su nombre, y que eso será ocasión de dar testimonio. Les promete palabras y sabiduría que nadie podrá contradecir, y les asegura que con su perseverancia salvarán sus almas."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 21, 12-19",
+  "resumen": [
+   "Jesús sigue hablando a sus discípulos sobre los últimos tiempos. Les avisa que, antes de todo eso, les echarán mano y los perseguirán: los entregarán a las sinagogas y a las cárceles, y los llevarán ante reyes y gobernadores por causa de su nombre. Pero eso no será una derrota: será la ocasión de dar testimonio de Él.",
+   "Les pide que no se angustien preparando de antemano cómo defenderse, porque Él mismo les dará palabras y una sabiduría a las que ningún adversario podrá resistir ni contradecir. La fuerza no vendrá de su habilidad, sino de Jesús.",
+   "Les anuncia también algo duro: hasta padres, hermanos, parientes y amigos los entregarán, y a algunos los matarán; todos los odiarán por causa de su nombre. Y sin embargo, añade: «ni un cabello de su cabeza perecerá». Termina con una promesa: con su perseverancia salvarán sus almas."
+  ],
+  "contexto": "Estas palabras forman parte del discurso de Jesús sobre los últimos tiempos, pronunciado en el templo de Jerusalén pocos días antes de su Pasión. San Lucas escribió su Evangelio cuando las primeras comunidades ya habían vivido lo que aquí se anuncia: en el libro de los Hechos, del mismo autor, Pedro y Juan son llevados ante el Sanedrín, Esteban muere apedreado y Pablo comparece ante gobernadores y ante el rey Agripa. Por eso los primeros cristianos leían este pasaje como una promesa cumplida: Jesús no los había dejado solos.",
+  "significado": "Jesús no promete a los suyos una vida sin problemas: promete que nunca estarán solos en ellos. La persecución, que parece el fracaso de la misión, se convierte en ocasión de testimonio. Lo que salva no es la astucia ni la fuerza, sino la perseverancia, es decir, seguir fieles día tras día cuando cuesta. La primera lectura muestra el final de esa historia: los que vencieron cantan en el cielo el cántico del Cordero. El salmo pone la misma alegría en nuestra boca: Dios ha hecho maravillas y llega a juzgar con justicia. En esta última semana del año litúrgico, la Iglesia nos recuerda que la fidelidad vale la pena, porque Dios cuida hasta de un cabello de nuestra cabeza.",
+  "hoy": [
+   "Cuando hoy te cueste ser fiel en algo pequeño (la verdad, la paciencia, la oración), pídele a Jesús la gracia de perseverar solo por hoy.",
+   "Si alguien se burla de tu fe o te critica por ella, responde con serenidad y amabilidad, sin ofenderte: también eso es dar testimonio.",
+   "Reza un momento por los cristianos que hoy son perseguidos en el mundo, y ofrece por ellos alguna incomodidad del día."
+  ],
+  "pregunta": "¿En qué parte de mi vida me está pidiendo Jesús hoy perseverar, aunque me cueste?",
+  "oracion": "Señor Jesús, tú prometiste estar con los tuyos en la prueba. Dame tu sabiduría cuando no sepa qué decir y la constancia para seguirte cada día. Pongo en tus manos mi vida entera. Amén."
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 97(98), 1. 2-3ab. 7-8. 9",
+   "respuesta": "Grandes y maravillosas son tus obras, Señor, Dios omnipotente."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "Con su perseverancia salvarán sus almas",
+   "resumen": "Hoy no hay parábola: es una enseñanza de Jesús sobre la persecución. Anuncia a sus discípulos que serán llevados ante tribunales y odiados por su nombre, pero les promete su ayuda y les asegura que ni un cabello de su cabeza se perderá.",
+   "ensenanza": "Ser discípulo puede costar, pero Jesús nunca deja solos a los suyos; lo que salva es perseverar fieles hasta el final."
+  },
+  "homilia": "Mientras escuchas, piensa en una situación donde te cuesta ser fiel a Jesús y pídele constancia para no rendirte.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Con su perseverancia salvarán sus almas.",
+   "cita": "Lucas 21, 19"
+  },
+  "luces": [
+   "Seguir a Jesús puede traer incomprensión y rechazo, incluso de los más cercanos.",
+   "La prueba se convierte en ocasión de dar testimonio.",
+   "No hay que confiar en la propia habilidad: Jesús da las palabras y la sabiduría.",
+   "Lo que salva es perseverar, día tras día."
+  ],
+  "conexion": {
+   "cita": "Hechos 4, 8-13",
+   "idea": "Pedro y Juan, llevados ante el Sanedrín, hablan con tanta valentía que los jefes se quedan asombrados al ver que eran hombres sencillos. Es la promesa de hoy cumplida: el Espíritu Santo les dio las palabras."
+  },
+  "ver": [
+   "¿Dónde me cuesta más mostrarme como católico: en el trabajo, con los amigos, en la familia?",
+   "¿Me he sentido alguna vez criticado o apartado por mi fe? ¿Cómo reaccioné?",
+   "En Venezuela muchos viven pruebas largas: ¿qué me ayuda a no rendirme y a seguir confiando?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quien sufre por ser fiel a Él?",
+   "¿Qué virtud está en juego: la fortaleza, la paciencia, la perseverancia?",
+   "¿Confío en mis propias fuerzas o en la ayuda que Jesús promete?"
+  ],
+  "actuar": [
+   "Conversión: elegir una práctica de oración sencilla y mantenerla todos los días de esta semana, aunque no tenga ganas.",
+   "Apostolado: acompañar a alguien que esté pasando una prueba, con una llamada o una visita, y ofrecerle rezar juntos.",
+   "Rezar un misterio del Rosario por los cristianos perseguidos."
+  ],
+  "compartir": "Me tocó mucho que Jesús diga que con la perseverancia salvaremos el alma. A mí me cuesta ser constante: empiezo con entusiasmo y luego me canso. Quiero pedirle la gracia de seguir fiel en lo pequeño de cada día."
+ }
+}

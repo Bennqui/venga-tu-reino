@@ -1,0 +1,99 @@
+{
+ "clave": "domingo-iv-de-adviento-ciclo-b",
+ "origen": "2026-12-20",
+ "celebracionOrigen": "IV Domingo de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "2 Samuel 7, 1-5. 8b-12. 14a. 16",
+   "resumen": "El rey David, ya tranquilo en su palacio, quiere construirle una casa al Señor. Pero Dios, por medio del profeta Natán, le responde que será Él quien le construya una casa a David: le promete un descendiente cuyo reino durará para siempre y del que será padre."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 88(89), 2-3. 4-5. 27. 29",
+   "resumen": "El salmista canta la misericordia y la fidelidad de Dios, que hizo una alianza con David, su elegido, y le juró que su descendencia y su trono durarían por siempre."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Romanos 16, 25-27",
+   "resumen": "Con esta alabanza final de su carta, san Pablo da gloria a Dios, que ha revelado en Jesucristo el misterio escondido durante siglos y lo ha dado a conocer a todos los pueblos para que crean y obedezcan."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 26-38",
+   "resumen": "El ángel Gabriel es enviado a Nazaret, a una virgen llamada María, comprometida con José, de la casa de David. Le anuncia que concebirá por obra del Espíritu Santo al Hijo del Altísimo, a quien Dios dará el trono de David, y María responde que es la esclava del Señor."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 26-38",
+  "resumen": [
+   "Seis meses después del anuncio a Zacarías, Dios envió al ángel Gabriel a Nazaret, un pueblo de Galilea, a una joven virgen llamada María, que estaba comprometida con José, un hombre de la familia de David. El ángel la saludó llamándola llena de gracia y le dijo que el Señor estaba con ella. María se turbó y se preguntaba qué significaba aquel saludo.",
+   "Gabriel le dijo que no tuviera miedo, porque había hallado gracia ante Dios: concebiría y daría a luz un hijo, al que pondría por nombre Jesús. Sería grande, se llamaría Hijo del Altísimo, Dios le daría el trono de David, su padre, y su reino no tendría fin. María preguntó cómo sería eso, si ella no conocía varón.",
+   "El ángel le explicó que el Espíritu Santo vendría sobre ella y el poder del Altísimo la cubriría con su sombra; por eso el niño sería santo y se llamaría Hijo de Dios. Como señal, le contó que su pariente Isabel, a pesar de su vejez, esperaba un hijo, porque para Dios nada es imposible. Entonces María respondió que ella era la esclava del Señor y aceptó que se cumpliera en ella su palabra, y el ángel se retiró."
+  ],
+  "contexto": "Nazaret era una pequeña aldea de Galilea, lejos de Jerusalén y del Templo, donde unos días antes, según el mismo san Lucas, el ángel había hablado a Zacarías. En aquel tiempo el compromiso matrimonial ya unía a los novios como esposos, aunque todavía no vivieran juntos; por eso María está comprometida con José. Las palabras de Gabriel sobre el trono de David y un reino sin fin recuerdan la promesa que Dios hizo a David por medio del profeta Natán, que se escucha hoy en la primera lectura. En el Ciclo B se lee sobre todo a san Marcos, pero este domingo la Iglesia toma de san Lucas el relato de la Anunciación.",
+  "significado": "En el último domingo de Adviento, la Iglesia pone delante de nosotros a María, la mujer que esperó al Señor mejor que nadie. La primera lectura cuenta que David quería construirle una casa a Dios, pero fue Dios quien le prometió una casa, una descendencia y un reino eterno. Esa promesa se cumple en Nazaret: el hijo de María recibirá el trono de David y su reino no tendrá fin. San Pablo, en la segunda lectura, lo llama el misterio escondido durante siglos y ahora revelado para todos los pueblos. María no entiende todo, pregunta con sencillez, pero se fía de Dios y dice que sí. Su respuesta abre la puerta a la Navidad que celebraremos en pocos días. También a nosotros Dios nos pide un sí humilde para que Jesús nazca en nuestra vida.",
+  "hoy": [
+   "Enciende hoy la cuarta vela de la corona de Adviento y reza en familia el Ángelus, que recuerda precisamente este Evangelio.",
+   "Antes de la Navidad, haz un espacio de silencio y pregúntale a Dios qué te pide este año, y respóndele con una frase sencilla, como María.",
+   "Ofrece tu ayuda concreta a alguien que esté esperando un hijo o pasando por un momento difícil en Barquisimeto, como María fue luego a ayudar a Isabel."
+  ],
+  "pregunta": "¿Qué me está pidiendo Dios en este momento de mi vida, y qué me impide responderle con la confianza de María?",
+  "oracion": "Virgen María, tú dijiste sí a Dios sin entenderlo todo y por eso Jesús vino al mundo. Enséñame a fiarme de Él como tú, a creer que para Dios nada es imposible y a abrirle mi corazón en esta Navidad. Que Jesús nazca de verdad en mi casa y en mi vida. Amén.",
+  "sencillo": [
+   "El ángel Gabriel anuncia a María que será la madre de Jesús.",
+   "Le explica que será por obra del Espíritu Santo, porque para Dios nada es imposible.",
+   "María responde: «Aquí está la esclava del Señor»."
+  ],
+  "preguntaSencilla": "¿En qué puedo decirle sí a Dios esta semana?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": false,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 88(89), 2-3. 4-5. 27. 29",
+   "respuesta": "Cantaré eternamente tus misericordias, Señor."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "La Anunciación del Señor",
+   "resumen": "Hoy no hay parábola: el ángel Gabriel visita a María en Nazaret y le anuncia que será la madre del Hijo de Dios, y ella responde con fe que es la esclava del Señor.",
+   "ensenanza": "Dios cumple sus promesas de maneras sorprendentes y cuenta con la libertad de personas sencillas; el sí humilde de María nos enseña a confiar en Él aunque no lo entendamos todo."
+  },
+  "homilia": "Escucha pensando en qué te está pidiendo Dios en esta última semana antes de Navidad y cómo puedes responderle con el sí confiado de María.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Para Dios nada es imposible.",
+   "cita": "Lucas 1, 37"
+  },
+  "luces": [
+   "Dios cumple sus promesas: el reino prometido a David llega en el hijo de María.",
+   "María pregunta con sencillez, pero se fía de Dios y dice que sí.",
+   "Dios elige lo pequeño y escondido, como una joven de Nazaret, para hacer sus maravillas.",
+   "Para Dios nada es imposible, tampoco en mi vida."
+  ],
+  "conexion": {
+   "cita": "Mateo 1, 18-24",
+   "idea": "San Mateo cuenta el mismo misterio desde los ojos de José: también a él un ángel le explica que el niño viene del Espíritu Santo, y José, como María, obedece y recibe a Jesús en su casa."
+  },
+  "ver": [
+   "¿Hay algo en mi vida, en el trabajo o en la familia, que considero imposible de cambiar y que ya ni le presento a Dios?",
+   "Cuando Dios me pide algo a través de mi conciencia, de mi equipo o de mi familia, ¿respondo con prontitud o pongo excusas?",
+   "En medio de las carreras de diciembre en Barquisimeto, ¿estoy dejando espacio para que Jesús llegue o solo preparo regalos y comidas?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús mis miedos y mis dudas: como un obstáculo o como una ocasión para confiar más en Él?",
+   "¿Qué virtud está en juego: la fe de María, su humildad, su disponibilidad para servir?",
+   "¿Me parezco más a María, que pregunta pero se fía, o a quien pide pruebas antes de dar un paso?"
+  ],
+  "actuar": [
+   "Conversión: rezar cada día de esta semana el Ángelus, al mediodía, y decirle a Dios un sí concreto en algo que me cuesta.",
+   "Apostolado: invitar a un amigo o familiar a la Misa de Navidad y contarle con sencillez por qué para mí es importante."
+  ],
+  "compartir": "Me impresionó que María no entendía todo y aun así dijo que sí. A mí me cuesta fiarme de Dios cuando no veo claro. Esta semana quiero rezar el Ángelus cada día y decirle sí en algo concreto de mi trabajo."
+ }
+}

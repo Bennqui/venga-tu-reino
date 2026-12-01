@@ -1,0 +1,99 @@
+{
+ "clave": "sagrada-familia-de-jesus-maria-y-jose-ciclo-b",
+ "origen": "2026-12-27",
+ "celebracionOrigen": "La Sagrada Familia de Jesús, María y José",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Eclesiástico (Sirácide) 3, 2-6. 12-14",
+   "resumen": "El sabio enseña que Dios quiere que los hijos honren a su padre y a su madre, y promete que quien lo hace expía sus pecados, será escuchado en su oración y vivirá largos años. Pide también cuidar con paciencia y cariño a los padres cuando llegan a la vejez, aunque pierdan la lucidez."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 127(128), 1-2. 3. 4-5",
+   "resumen": "El salmo canta la dicha del hogar de quien teme al Señor: come del fruto de su trabajo, su esposa es como una vid fecunda y sus hijos, como renuevos de olivo alrededor de su mesa."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Colosenses 3, 12-21",
+   "resumen": "San Pablo pide a los cristianos revestirse de compasión, bondad, humildad, mansedumbre y paciencia, perdonarse como el Señor los ha perdonado y poner por encima de todo el amor. Luego aplica esto a la vida de familia: esposos, padres e hijos se traten con amor y respeto en el Señor."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 2, 22-40",
+   "resumen": "María y José llevan al Niño Jesús al Templo de Jerusalén para presentarlo al Señor. Allí el anciano Simeón lo toma en brazos y lo reconoce como el Salvador y la luz de las naciones, y la profetisa Ana habla del Niño a todos los que esperaban la redención. Después vuelven a Nazaret, donde Jesús crece lleno de sabiduría."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 2, 22-40",
+  "resumen": [
+   "Cuarenta días después del nacimiento, María y José suben con el Niño al Templo de Jerusalén para cumplir lo que mandaba la Ley de Moisés: presentar al primogénito al Señor y ofrecer el sacrificio de la purificación, un par de tórtolas o dos pichones, que era la ofrenda de las familias sencillas.",
+   "En el Templo los espera Simeón, un hombre justo y piadoso a quien el Espíritu Santo había prometido que no moriría sin ver al Mesías. Toma al Niño en sus brazos y bendice a Dios: ya puede morir en paz, porque sus ojos han visto la salvación, luz para las naciones y gloria de Israel. Luego anuncia a María que su Hijo será signo de contradicción y que a ella una espada le atravesará el alma.",
+   "Llega también Ana, una profetisa muy anciana, viuda, que no se apartaba del Templo y servía a Dios día y noche con ayunos y oraciones. Ella da gracias a Dios y habla del Niño a todos los que esperaban la liberación de Jerusalén. Cumplido todo, la familia vuelve a Nazaret, y allí el Niño crece y se fortalece, lleno de sabiduría, y la gracia de Dios está con Él."
+  ],
+  "contexto": "La Ley de Moisés pedía consagrar a Dios a todo primogénito, en recuerdo de la liberación de Egipto (Éxodo 13), y que la madre, a los cuarenta días del parto, ofreciera un cordero y una paloma, o dos tórtolas o dos pichones si era pobre (Levítico 12). Que María y José ofrezcan las aves muestra la pobreza de la Sagrada Familia. En el Ciclo B, que es el año litúrgico que comenzó en este Adviento, la Iglesia lee este pasaje en la fiesta de la Sagrada Familia.",
+  "significado": "En el domingo dentro de la octava de Navidad, la Iglesia nos invita a mirar el hogar donde creció el Hijo de Dios. Jesús no apareció de repente siendo adulto: quiso tener una familia, obedecer a unos padres y crecer poco a poco en Nazaret. María y José nos enseñan a vivir la fe dentro de la familia: cumplen fielmente la Ley, rezan y ponen a su Hijo en manos de Dios. La primera lectura y el salmo recuerdan que honrar a los padres y temer al Señor trae bendición al hogar. San Pablo nos da la receta de la vida familiar: paciencia, perdón y, sobre todo, amor. Y Simeón y Ana nos muestran a los abuelos y ancianos como testigos de la esperanza, capaces de reconocer a Dios que llega.",
+  "hoy": [
+   "Reza hoy en familia, aunque sea un Padrenuestro y un Avemaría antes de comer, y pongan su hogar en manos de Jesús, María y José.",
+   "Llama o visita a tus padres, abuelos o algún anciano de tu familia o de tu barrio en Barquisimeto, y dedícale tiempo sin prisa, como Simeón y Ana fueron escuchados en el Templo.",
+   "Si tienes algo pendiente con alguien de tu casa, da hoy el primer paso para perdonar o pedir perdón, como pide san Pablo."
+  ],
+  "pregunta": "¿Qué lugar ocupa Dios en mi casa, y qué puedo hacer esta semana para que mi familia se parezca un poco más a la de Nazaret?",
+  "oracion": "Jesús, María y José, les confío mi familia con sus alegrías y sus heridas. Enséñennos a amarnos con paciencia, a perdonarnos y a poner a Dios en el centro de nuestro hogar. Que, como Simeón, sepa reconocer a Jesús cuando llega a mi vida. Amén.",
+  "sencillo": [
+   "María y José llevan al Niño Jesús al Templo para presentarlo a Dios.",
+   "El anciano Simeón y la profetisa Ana lo reconocen como el Salvador.",
+   "La Sagrada Familia vuelve a Nazaret, donde Jesús crece en sabiduría y gracia."
+  ],
+  "preguntaSencilla": "¿Cómo puedo cuidar mejor a mi familia?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 127(128), 1-2. 3. 4-5",
+   "respuesta": "Dichosos los que temen al Señor y siguen sus caminos."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La presentación del Niño Jesús en el Templo",
+   "resumen": "Hoy no hay parábola: María y José presentan a Jesús en el Templo, el anciano Simeón lo reconoce como el Salvador y luz de las naciones, la profetisa Ana habla de Él a todos, y la familia vuelve a Nazaret, donde el Niño crece.",
+   "ensenanza": "La familia es el primer lugar donde se vive la fe: María y José ofrecen a su Hijo a Dios, y en ese hogar sencillo Jesús crece en sabiduría y en gracia."
+  },
+  "homilia": "Escucha pensando en tu propia familia: qué te pide Dios para que en tu casa haya más amor, más perdón y más oración.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Mis ojos han visto a tu Salvador, luz para alumbrar a las naciones.",
+   "cita": "Lucas 2, 30-32"
+  },
+  "luces": [
+   "El Hijo de Dios quiso crecer en una familia sencilla y trabajadora.",
+   "María y José ponen a Jesús en manos de Dios: los hijos son un regalo que se confía al Señor.",
+   "Simeón y Ana, dos ancianos, son los primeros en reconocer a Jesús en el Templo.",
+   "El amor en la familia se construye con paciencia, perdón y oración, como pide san Pablo."
+  ],
+  "conexion": {
+   "cita": "Isaías 49, 6",
+   "idea": "Dios dice a su siervo que lo hará luz de las naciones para que su salvación llegue hasta los confines de la tierra. Simeón reconoce en el Niño a esa luz anunciada por el profeta."
+  },
+  "ver": [
+   "¿Cómo está hoy el ambiente de mi casa: hay diálogo, oración, o cada uno anda por su lado con el celular y las preocupaciones?",
+   "¿Qué familias conozco en Barquisimeto que están separadas por la migración o golpeadas por la crisis, y cómo viven estas fiestas?",
+   "¿Dedico tiempo a mis padres, abuelos o a los ancianos de mi familia, o los dejo para después?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús mi familia, con sus defectos y sus heridas: como algo que Él quiere sanar y bendecir?",
+   "¿Qué virtud está en juego: la paciencia, el perdón, la obediencia, la gratitud con los padres?",
+   "¿Me parezco a Simeón y Ana, que esperaban y reconocieron al Señor, o paso por la vida sin darme cuenta de que Dios llega?"
+  ],
+  "actuar": [
+   "Conversión: esta semana pedir perdón o perdonar a alguien de mi familia con quien tengo una tensión pendiente.",
+   "Apostolado: proponer en casa un momento de oración familiar antes del Año Nuevo, o visitar a un anciano solo de mi comunidad."
+  ],
+  "compartir": "Me impresionó que Simeón y Ana, dos ancianos, fueran los que reconocieron a Jesús. A veces no escucho con paciencia a mis mayores. Esta semana quiero visitar a mi abuela y proponer en mi casa rezar juntos antes de que termine el año."
+ }
+}

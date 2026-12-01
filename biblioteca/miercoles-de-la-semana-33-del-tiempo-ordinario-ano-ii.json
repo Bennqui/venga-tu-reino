@@ -1,0 +1,89 @@
+{
+ "clave": "miercoles-de-la-semana-33-del-tiempo-ordinario-ano-ii",
+ "origen": "2026-11-18",
+ "celebracionOrigen": "Miércoles de la XXXIII semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Apocalipsis 4, 1-11",
+   "resumen": "Juan ve una puerta abierta en el cielo y contempla a Dios en su trono, rodeado de veinticuatro ancianos y de cuatro seres vivientes que no dejan de proclamar su santidad. Los ancianos ponen sus coronas a sus pies: todo existe porque Él lo quiso."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 150, 1b-2. 3-4. 5-6a",
+   "resumen": "El último salmo de la Biblia es una gran invitación a la alabanza: con trompetas, arpas, tambores, danzas y platillos, todo ser que respira alabe al Señor por sus obras magníficas."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 19, 11-28",
+   "resumen": "Cerca ya de Jerusalén, Jesús cuenta la parábola de las minas: un noble que viaja para ser nombrado rey confía una moneda a cada uno de sus siervos para que negocien hasta su regreso. A la vuelta premia a los que la hicieron rendir y reprende al que la guardó por miedo."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 19, 11-28",
+  "resumen": [
+   "Jesús estaba cerca de Jerusalén y muchos pensaban que el Reino de Dios iba a manifestarse de un momento a otro. Para corregir esa idea les contó una parábola: un hombre noble se marchó a un país lejano para recibir el título de rey y volver después. Antes de irse llamó a diez siervos, entregó a cada uno una mina y les encargó que negociaran con ella hasta su regreso. Sus conciudadanos, que lo aborrecían, enviaron tras él una embajada para decir que no lo querían como rey.",
+   "Cuando volvió, ya como rey, mandó llamar a los siervos para saber cuánto había ganado cada uno. El primero había convertido su mina en diez, y recibió el gobierno de diez ciudades. El segundo había ganado cinco, y recibió cinco ciudades. Otro, en cambio, devolvió la moneda tal cual: la había tenido guardada en un pañuelo porque le tenía miedo a su señor, al que consideraba un hombre exigente.",
+   "El rey lo juzgó por sus propias palabras: si lo creía tan exigente, al menos podía haber puesto el dinero en el banco. Mandó quitarle la mina y dársela al que tenía diez, porque al que tiene se le dará, y al que no tiene se le quitará hasta lo que tiene. Dicho esto, Jesús siguió adelante, subiendo hacia Jerusalén."
+  ],
+  "contexto": "La mina era una moneda de cuenta griega que equivalía a cien dracmas, más o menos el salario de tres meses de un jornalero: mucho menos que un talento. El detalle del noble que viaja para recibir la realeza recordaba a los oyentes algo conocido: según el historiador Flavio Josefo, Arquelao, hijo de Herodes el Grande, viajó a Roma para que el emperador lo confirmara como rey, y una delegación de judíos fue tras él para oponerse. Jesús cuenta la parábola en Jericó, a un paso de Jerusalén, donde va a ser rechazado y a entregar la vida.",
+  "significado": "La parábola responde a una impaciencia: muchos esperaban un Reino inmediato y espectacular. Jesús enseña que entre su partida y su regreso hay un tiempo, y que ese tiempo no es para sentarse a esperar sino para trabajar. A diferencia de la parábola de los talentos que escuchamos el domingo, aquí todos reciben lo mismo: una mina. Podemos ver en ella lo que todos los bautizados tenemos por igual: la fe, el Evangelio, el tiempo de cada día. El siervo que fracasa no robó ni malgastó; simplemente no hizo nada, paralizado por una imagen falsa de su señor. El miedo a Dios encoge; la confianza en Él hace arriesgar. Estamos en las últimas semanas del año litúrgico, que nos hacen mirar hacia la venida del Señor: la primera lectura nos muestra su trono, y el Evangelio nos pregunta qué estamos haciendo mientras Él vuelve.",
+  "hoy": [
+   "Piensa en un don concreto que tienes guardado «en el pañuelo» (saber escuchar, enseñar, organizar, cantar) y úsalo hoy para alguien.",
+   "Haz hoy eso bueno que llevas tiempo posponiendo por miedo a equivocarte o al qué dirán.",
+   "Habla de tu fe con una persona esta semana: la fe crece cuando se comparte y se apaga cuando se esconde."
+  ],
+  "pregunta": "¿Qué imagen tengo de Dios: la de un amo duro que me da miedo, o la de un Señor que confía en mí y me encarga algo valioso?",
+  "oracion": "Señor Jesús, gracias por confiar en mí y poner tu mina en mis manos. Quítame el miedo que me paraliza y dame valentía para hacer rendir lo que me diste. Que cuando vuelvas me encuentres trabajando por tu Reino. Amén."
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 150, 1b-2. 3-4. 5-6a",
+   "respuesta": "Santo, Santo, Santo es el Señor Dios, el todopoderoso."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Parábola",
+   "titulo": "Las diez minas",
+   "resumen": "Un noble que parte para ser coronado rey entrega una mina a cada uno de sus siervos y les pide negociar con ella. Al volver premia con ciudades a los que la multiplicaron y le quita la moneda al que la guardó en un pañuelo por miedo.",
+   "ensenanza": "Dios nos confía sus dones para que den fruto mientras esperamos su regreso. Lo que no se pone a trabajar por los demás, se pierde."
+  },
+  "homilia": "Mientras escuchas, pregúntate qué es esa «mina» que Dios te confió y si la tienes trabajando o guardada. Fíjate en que el siervo no es reprendido por hacer algo malo, sino por no hacer nada.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Negocien mientras vuelvo.",
+   "cita": "Lucas 19, 13"
+  },
+  "luces": [
+   "El Reino no llega de golpe: hay un tiempo de espera activa, y es el nuestro.",
+   "Todos recibimos la misma mina: la fe y el Evangelio son para hacerlos rendir.",
+   "El miedo a Dios paraliza; la confianza en Él hace arriesgar.",
+   "Ser fiel en lo pequeño prepara para lo grande."
+  ],
+  "conexion": {
+   "cita": "1 Pedro 4, 10",
+   "idea": "San Pedro pide que cada uno ponga al servicio de los demás el don que recibió, como buen administrador de la gracia de Dios. Es la misma enseñanza de la parábola: lo recibido es para servir, no para guardarlo."
+  },
+  "ver": [
+   "¿Qué dones o capacidades tengo sin usar, en mi trabajo, en mi familia o en mi parroquia?",
+   "¿En qué situaciones dejo de hacer el bien por miedo a equivocarme o a que me critiquen?",
+   "En Barquisimeto y en Venezuela, ¿veo gente con mucho que dar que se ha quedado esperando «a que las cosas cambien»? ¿Soy yo uno de ellos?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús al que arriesga y se equivoca, y cómo al que no hace nada para no fallar?",
+   "¿Qué virtud está en juego aquí: la fidelidad, la diligencia, la confianza en Dios?",
+   "Si el Señor volviera hoy y me pidiera cuentas de mi «mina», ¿qué podría presentarle?"
+  ],
+  "actuar": [
+   "Conversión: revisar cada noche de esta semana qué hice ese día con mi tiempo y mis dones, y dar gracias o pedir perdón.",
+   "Apostolado: ofrecer en mi parroquia o en mi equipo un servicio concreto con algo que sé hacer bien.",
+   "Dar hoy un paso pequeño en esa tarea buena que llevo tiempo posponiendo."
+  ],
+  "compartir": "A mí me toca el siervo del pañuelo: no hizo nada malo, pero tampoco hizo nada. Me doy cuenta de que a veces dejo de servir por miedo a no hacerlo bien. Esta semana quiero ofrecer algo concreto de lo que sé hacer."
+ }
+}

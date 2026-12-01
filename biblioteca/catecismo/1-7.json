@@ -1,0 +1,17 @@
+{
+ "desde": 1,
+ "hasta": 7,
+ "tema": "Para qué existimos y qué es la catequesis",
+ "url": "https://www.vatican.va/archive/catechism_sp/prologue_sp.html",
+ "explicacion": [
+  "El Catecismo empieza por la pregunta más importante: ¿para qué existimos? Responde que Dios, que es perfecto y feliz en sí mismo, no necesitaba nada, y aun así creó al hombre libremente, por pura bondad, para hacerlo partícipe de su propia vida feliz. Por eso Dios nunca se aleja: en todo tiempo y lugar se acerca al hombre, lo llama a conocerlo y amarlo, y cuando el pecado nos dispersó, envió a su Hijo para reunirnos en su familia, la Iglesia. En Cristo, y por el Espíritu Santo, estamos llamados a ser hijos adoptivos de Dios y herederos de su vida.",
+  "De ahí nace la misión: Jesús envió a los apóstoles a anunciar el Evangelio y a bautizar, y quien recibe esa Buena Noticia siente la urgencia de compartirla. Los sucesores de los apóstoles la han custodiado, y todos los fieles la pasamos de generación en generación de tres maneras: anunciándola, viviéndola en comunidad y celebrándola en la liturgia y la oración.",
+  "A ese esfuerzo de la Iglesia se le llama catequesis: ayudar a creer que Jesús es el Hijo de Dios, educar en la fe a niños, jóvenes y adultos con una enseñanza ordenada, y así edificar el Cuerpo de Cristo. No es una actividad aparte: está unida a toda la vida de la Iglesia, junto al primer anuncio, los sacramentos, la vida en comunidad y el testimonio."
+ ],
+ "clave": "Dios te creó por pura bondad para que compartas su vida feliz, y nunca deja de buscarte.",
+ "pregunta": "¿Sé responder con mis palabras para qué existo, según la fe? ¿Quién me transmitió a mí la fe?",
+ "cita": {
+  "texto": "en un designio de pura bondad ha creado libremente al hombre",
+  "num": 1
+ }
+}

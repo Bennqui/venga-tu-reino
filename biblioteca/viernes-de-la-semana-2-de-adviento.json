@@ -1,0 +1,94 @@
+{
+ "clave": "viernes-de-la-semana-2-de-adviento",
+ "origen": "2026-12-11",
+ "celebracionOrigen": "Viernes de la II semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 48, 17-19",
+   "resumen": "El Señor se presenta como el Dios que enseña a su pueblo lo que le hace bien y lo guía por el camino que debe seguir. Con tristeza le dice que, si hubiera atendido sus mandatos, su paz sería como un río y su descendencia tan numerosa como la arena."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 1, 1-2. 3. 4 y 6",
+   "resumen": "Dichoso el que no sigue el consejo de los malvados y medita día y noche la ley del Señor: es como un árbol plantado junto al agua, que da fruto a su tiempo; los malvados, en cambio, son como paja que se lleva el viento."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 11, 16-19",
+   "resumen": "Jesús compara a su generación con niños caprichosos que no quieren jugar a nada: a Juan el Bautista, que ayunaba, lo acusaron de tener un demonio, y a Jesús, que come y bebe con todos, lo llamaron glotón y amigo de pecadores. Pero la sabiduría de Dios se demuestra por sus obras."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 11, 16-19",
+  "resumen": [
+   "Jesús acaba de hablar con admiración de Juan el Bautista, que está en la cárcel. Entonces se pregunta con quién puede comparar a la gente de su tiempo, y responde con una imagen tomada de la vida diaria: los niños que se sientan en la plaza a jugar.",
+   "Esos niños les reclaman a sus compañeros: tocamos la flauta y ustedes no bailaron; cantamos canciones tristes y ustedes no lloraron. Nada les parece bien: ni el juego de boda ni el juego de entierro. Así es esa generación: siempre encuentra una excusa para no responder a Dios.",
+   "Vino Juan, que ayunaba y vivía con austeridad, y dijeron que tenía un demonio. Vino el Hijo del hombre, que come y bebe y se sienta a la mesa con publicanos y pecadores, y lo llamaron glotón y borracho. Jesús concluye que la sabiduría de Dios queda acreditada por sus obras."
+  ],
+  "contexto": "En tiempos de Jesús, los niños jugaban en las plazas de los pueblos imitando lo que veían hacer a los mayores: las bodas, con música de flauta y baile, y los funerales, con cantos de lamento. Las plazas eran también el lugar del mercado y de las conversaciones. Este pasaje forma parte del capítulo 11 de san Mateo, donde Juan el Bautista, desde la cárcel, manda preguntar a Jesús si Él es el que había de venir, y Jesús responde señalando sus obras.",
+  "significado": "La primera lectura muestra a un Dios que quiere guiarnos por el buen camino y que sufre cuando no lo escuchamos; el salmo llama dichoso a quien medita su ley y da fruto como un árbol junto al agua. En el Evangelio, Jesús denuncia una actitud muy humana: poner pegas a todo para no tener que cambiar. A Juan lo rechazaron por demasiado austero y a Jesús por demasiado cercano; en el fondo, no querían convertirse. El Adviento nos invita a dejar de buscar excusas y a acoger al Señor que viene, venga como venga. La sabiduría de Dios no se demuestra con discusiones, sino con frutos: vidas cambiadas, pobres atendidos, pecadores perdonados. Hoy Jesús nos pregunta si estamos dispuestos a dejarnos guiar por Él o si seguimos esperando que Dios se ajuste a nuestros gustos.",
+  "hoy": [
+   "Identifica una excusa que sueles poner para no rezar, no ir a Misa o no servir, y hoy actúa sin esperar las condiciones ideales.",
+   "Antes de criticar a un sacerdote, a un compañero de equipo o a alguien de la parroquia, busca algo bueno que Dios está haciendo a través de esa persona.",
+   "Lee despacio el Salmo 1 y pide al Señor ser como un árbol plantado junto al agua que da fruto a su tiempo."
+  ],
+  "pregunta": "¿Qué excusas le estoy poniendo a Dios para no responder de verdad a lo que me pide en este Adviento?",
+  "oracion": "Señor Jesús, muchas veces me parezco a esos niños de la plaza, que nunca están contentos y siempre encuentran un pretexto. Dame un corazón dócil para dejarme guiar por ti y dar fruto a su tiempo. Que mi vida muestre tu sabiduría con obras y no solo con palabras. Amén.",
+  "sencillo": [
+   "Jesús compara a la gente con niños caprichosos a los que nada les parece bien.",
+   "A Juan lo criticaron por austero y a Jesús por comer con pecadores.",
+   "Siempre hay excusas para no escuchar a Dios."
+  ],
+  "preguntaSencilla": "¿Qué excusas pongo para no acercarme a Dios?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 1, 1-2. 3. 4 y 6",
+   "respuesta": "El que te sigue, Señor, tendrá la luz de la vida."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Parábola",
+   "titulo": "Los niños que juegan en la plaza",
+   "resumen": "Jesús compara a su generación con unos niños sentados en la plaza que se quejan de sus compañeros: les tocaron la flauta y no bailaron, les cantaron lamentos y no lloraron. Así rechazaron a Juan el Bautista por austero y a Jesús por comer con los pecadores.",
+   "ensenanza": "Cuando no queremos convertirnos, siempre encontramos una excusa; la sabiduría de Dios se reconoce por sus frutos, no por nuestros gustos."
+  },
+  "homilia": "Escucha pensando en qué excusas pones para no responder a Dios y en qué obra concreta podría mostrar hoy que lo sigues.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "La sabiduría de Dios se acredita por sus obras.",
+   "cita": "Mateo 11, 19"
+  },
+  "luces": [
+   "Nada les parecía bien: ni Juan por austero ni Jesús por cercano.",
+   "Las excusas suelen esconder que no queremos cambiar.",
+   "Dios nos enseña lo que nos conviene y nos guía por el buen camino.",
+   "La verdadera sabiduría se reconoce por sus frutos."
+  ],
+  "conexion": {
+   "cita": "Mateo 7, 16-20",
+   "idea": "Jesús enseña que por sus frutos se conoce el árbol. Es la misma idea del Evangelio de hoy y del Salmo 1: la fe auténtica se demuestra en obras buenas."
+  },
+  "ver": [
+   "¿En mi trabajo critico mucho lo que hacen otros, pero hago poco por mejorar las cosas?",
+   "¿En mi familia pongo pegas a todo, o sé reconocer el bien que hacen los demás?",
+   "¿Qué excusas escucho en Barquisimeto y en Venezuela para no acercarse a Dios o a la Iglesia, y cuáles son también mías?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quien siempre encuentra un pretexto para no responderle?",
+   "¿Qué virtud está en juego: la docilidad, la humildad, la coherencia?",
+   "¿Busco que Dios se adapte a mis gustos, o estoy dispuesto a dejarme guiar por Él aunque me cueste?"
+  ],
+  "actuar": [
+   "Conversión: esta semana, cada vez que me descubra criticando o poniendo excusas, cambiarlo por una oración breve o por un gesto concreto de ayuda.",
+   "Apostolado: escribirle a alguien de mi equipo o de mi familia para reconocerle algo bueno que Dios está haciendo a través de él."
+  ],
+  "compartir": "Me tocó la imagen de los niños de la plaza que nunca están contentos. Me di cuenta de que yo también pongo excusas, por ejemplo para no rezar cuando estoy cansado. En este Adviento quiero dejar de esperar el momento perfecto y responderle a Dios hoy."
+ }
+}

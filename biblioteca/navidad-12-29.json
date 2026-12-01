@@ -1,0 +1,94 @@
+{
+ "clave": "navidad-12-29",
+ "origen": "2026-12-29",
+ "celebracionOrigen": "Martes de la Octava de Navidad (día V)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 2, 3-11",
+   "resumen": "San Juan enseña que conocemos a Dios si cumplimos sus mandamientos, y que quien dice que permanece en Él debe vivir como vivió Jesús. El mandamiento del amor es antiguo y a la vez nuevo, porque la luz verdadera ya brilla: el que ama a su hermano permanece en la luz, y el que lo odia camina en tinieblas."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 95(96), 1-2a. 2b-3. 5b-6",
+   "resumen": "El salmo invita a toda la tierra a cantar al Señor un cántico nuevo y a contar su gloria a las naciones. Él hizo el cielo, y delante de Él hay majestad y esplendor."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 2, 22-35",
+   "resumen": "María y José presentan a Jesús en el Templo, como manda la ley. El anciano Simeón, movido por el Espíritu Santo, toma al Niño en brazos, bendice a Dios porque ya puede morir en paz y lo llama luz de las naciones y gloria de Israel; a María le anuncia que una espada le atravesará el alma."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 2, 22-35",
+  "resumen": [
+   "Cuando se cumplen los días de la purificación según la ley de Moisés, María y José suben con el Niño a Jerusalén para presentarlo al Señor, porque la ley mandaba consagrar a Dios a todo primogénito. Además ofrecen el sacrificio de los pobres: un par de tórtolas o dos pichones.",
+   "En Jerusalén vive Simeón, un hombre justo y piadoso que espera el consuelo de Israel. El Espíritu Santo le había revelado que no moriría sin ver al Mesías del Señor. Movido por el Espíritu va al Templo, toma al Niño en brazos y bendice a Dios: ahora, Señor, puedes dejar a tu siervo irse en paz, porque mis ojos han visto a tu Salvador, luz para alumbrar a las naciones y gloria de tu pueblo Israel.",
+   "José y María se quedan admirados de lo que se dice del Niño. Simeón los bendice y le dice a María que este Niño será causa de caída y de resurgimiento para muchos en Israel, y signo de contradicción, para que se descubran los pensamientos de muchos corazones; y a ella misma una espada le atravesará el alma."
+  ],
+  "contexto": "La ley de Moisés pedía que la madre, cuarenta días después del parto, ofreciera un sacrificio de purificación (Levítico 12), y que todo primogénito fuera consagrado al Señor en recuerdo de la salida de Egipto (Éxodo 13). Quien no podía pagar un cordero ofrecía dos tórtolas o dos pichones: el detalle muestra que la Sagrada Familia era pobre. El cántico de Simeón, llamado Nunc dimittis por sus primeras palabras en latín, se reza cada noche en la oración de Completas de la Liturgia de las Horas.",
+  "significado": "En esta Octava de Navidad seguimos contemplando al Niño, y hoy lo vemos en brazos de un anciano que había esperado toda la vida. Simeón reconoce en un bebé pobre la luz que alumbra a todos los pueblos, la misma luz de la que habla san Juan en la primera lectura: la luz verdadera ya brilla. Pero esa luz no deja a nadie indiferente: Jesús será signo de contradicción, y ante Él cada corazón tendrá que decidirse. San Juan nos dice cómo se nota que caminamos en esa luz: amando al hermano, porque quien odia sigue en tinieblas. María escucha que una espada le atravesará el alma, y así la alegría de Navidad ya mira hacia la cruz. Hoy podemos pedir la paciencia de Simeón, que supo esperar, y su alegría al reconocer a Jesús.",
+  "hoy": [
+   "Reza esta noche, antes de dormir, el cántico de Simeón, dándole gracias a Dios por las veces que has visto su mano en tu vida.",
+   "Acércate a una persona mayor de tu familia o de tu parroquia, escúchala con calma y pregúntale cómo ha vivido su fe.",
+   "Revisa si guardas rencor contra alguien y da un paso concreto de reconciliación, para caminar en la luz como pide san Juan."
+  ],
+  "pregunta": "¿Espero a Dios con la paciencia y la confianza de Simeón, o me desanimo cuando no veo enseguida lo que le pido?",
+  "oracion": "Señor Jesús, luz de las naciones, como Simeón quiero recibirte en mis brazos y reconocerte en lo pequeño. Dame paciencia para esperar tus tiempos y un corazón que ame a mis hermanos, para caminar siempre en tu luz. María, Madre dolorosa, enséñame a guardar todo en el corazón. Amén.",
+  "sencillo": [
+   "María y José presentan al Niño Jesús en el Templo.",
+   "Simeón lo toma en brazos y da gracias a Dios: ya ha visto al Salvador.",
+   "Dice que Jesús es luz para todos los pueblos."
+  ],
+  "preguntaSencilla": "¿Dejo que Jesús ilumine mi vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 95(96), 1-2a. 2b-3. 5b-6",
+   "respuesta": "Alégrese el cielo, goce la tierra."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "Simeón recibe al Niño en el Templo",
+   "resumen": "Hoy no hay parábola: en la presentación de Jesús en el Templo, el anciano Simeón lo toma en brazos, lo reconoce como el Salvador y anuncia a María que una espada le atravesará el alma.",
+   "ensenanza": "Dios cumple sus promesas a quien sabe esperar, y Jesús es una luz ante la cual cada corazón tiene que decidirse."
+  },
+  "homilia": "Escucha pensando en qué esperas tú de Dios y en cómo puedes caminar en su luz amando a tus hermanos.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Mis ojos han visto a tu Salvador, luz para alumbrar a las naciones.",
+   "cita": "Lucas 2, 30-32"
+  },
+  "luces": [
+   "Simeón esperó toda la vida y Dios cumplió su promesa.",
+   "El Espíritu Santo guía a Simeón al Templo en el momento justo.",
+   "Jesús es luz para todos, pero también signo de contradicción.",
+   "Caminar en la luz es amar al hermano."
+  ],
+  "conexion": {
+   "cita": "Isaías 49, 6",
+   "idea": "Dios dice a su siervo que lo hace luz de las naciones para que su salvación llegue hasta los confines de la tierra. Simeón reconoce que esa profecía se cumple en el Niño que tiene en brazos."
+  },
+  "ver": [
+   "¿Hay algo que llevo mucho tiempo pidiendo a Dios y que me está costando esperar?",
+   "¿Escucho y valoro a las personas mayores de mi familia y de mi comunidad en Barquisimeto?",
+   "¿Hay alguna persona con la que vivo en tinieblas por un rencor que no he resuelto?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús mi espera: como tiempo perdido o como tiempo para que mi fe madure?",
+   "¿Qué virtud necesito más hoy: la paciencia, la esperanza o la caridad con el hermano?",
+   "Si Jesús es signo de contradicción, ¿me he puesto de verdad de su lado o quiero quedar bien con todos?"
+  ],
+  "actuar": [
+   "Conversión: rezar cada noche de esta semana el cántico de Simeón dando gracias por el día.",
+   "Apostolado: visitar o llamar a una persona mayor y dedicarle tiempo sin prisa."
+  ],
+  "compartir": "Me impresiona Simeón, que esperó tantos años sin desanimarse. Yo a veces me impaciento cuando no veo respuesta a lo que pido. Quiero aprender a esperar con confianza y a reconocer a Jesús en las cosas pequeñas de cada día."
+ }
+}

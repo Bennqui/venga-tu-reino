@@ -1,0 +1,94 @@
+{
+ "clave": "viernes-de-la-semana-1-de-adviento",
+ "origen": "2026-12-04",
+ "celebracionOrigen": "Viernes de la I semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 29, 17-24",
+   "resumen": "El profeta anuncia que muy pronto el Líbano se convertirá en vergel: aquel día los sordos oirán las palabras del libro y los ojos de los ciegos verán sin tinieblas. Los humildes y los pobres se alegrarán en el Señor, desaparecerán el tirano y el que hace el mal, y los que andaban extraviados aprenderán a entender."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 26(27), 1. 4. 13-14",
+   "resumen": "Un canto de confianza: el Señor es luz y salvación, por eso no hay nada que temer. El salmista pide habitar en la casa del Señor, está seguro de ver su bondad y se anima a esperar en Él con valor."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 9, 27-31",
+   "resumen": "Dos ciegos siguen a Jesús gritando: «Hijo de David, compadécete de nosotros». Jesús les pregunta si creen que puede hacerlo; ellos responden que sí, y Él les toca los ojos diciendo que se haga según su fe. Recobran la vista y, aunque Jesús les pide que no lo cuenten, lo divulgan por toda la región."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 9, 27-31",
+  "resumen": [
+   "Jesús va de camino y dos ciegos lo siguen gritando: «Hijo de David, compadécete de nosotros». No pueden verlo, pero lo reconocen por lo que han oído de Él y no dejan de llamarlo.",
+   "Cuando Jesús entra en la casa, los ciegos se le acercan. Él les hace una pregunta sencilla y profunda: si creen que Él puede hacer eso. Ellos responden: «Sí, Señor». Entonces Jesús les toca los ojos y les dice que se haga en ellos conforme a su fe, y se les abren los ojos.",
+   "Jesús les ordena con firmeza que nadie lo sepa. Pero ellos, apenas salen, van hablando de Él por toda aquella comarca: no pueden callar lo que el Señor ha hecho en sus vidas."
+  ],
+  "contexto": "Llamar a Jesús «Hijo de David» era reconocerlo como el Mesías prometido, el descendiente del rey David que Israel esperaba. Los profetas habían anunciado que en los tiempos del Mesías los ciegos verían, como dice hoy Isaías 29, 18 y también Isaías 35, 5. Por eso, cuando Juan el Bautista manda preguntar a Jesús si Él es el que había de venir, Jesús responde que los ciegos ven (Mateo 11, 5). La orden de no contar el milagro aparece varias veces en los Evangelios: Jesús no quería que lo confundieran con un Mesías político o un simple hacedor de prodigios.",
+  "significado": "La primera lectura promete un día en que los ojos de los ciegos verán sin tinieblas; en el Evangelio esa promesa se cumple delante de nosotros en Jesús, el Hijo de David. Pero Jesús no cura sin más: primero pregunta a los ciegos si creen. La fe es la puerta por la que entra su poder en nuestra vida. El salmo pone en nuestros labios la misma confianza: el Señor es mi luz y mi salvación. El Adviento es tiempo de reconocer nuestras cegueras y de gritar como estos hombres: Señor, ten compasión de mí. Y cuando Él nos abre los ojos, como a ellos, no podemos callar lo que ha hecho.",
+  "hoy": [
+   "Repite varias veces durante el día la oración de los ciegos: Hijo de David, ten compasión de mí.",
+   "Piensa en una situación de tu vida en la que no ves claro y preséntasela a Jesús diciéndole: Sí, Señor, creo que tú puedes.",
+   "Cuenta a alguien, con sencillez, una cosa buena que Dios ha hecho en tu vida este año."
+  ],
+  "pregunta": "Si Jesús me preguntara hoy, mirándome a los ojos, si creo que Él puede sanar lo que más me pesa, ¿qué le respondería de verdad?",
+  "oracion": "Señor Jesús, Hijo de David, ten compasión de mí. Tú conoces mis cegueras y lo que no me deja ver tu amor; creo que tú puedes sanarme. Ábreme los ojos en este Adviento para reconocerte cuando vengas, y dame valor para contar a otros lo que haces en mi vida. Amén.",
+  "sencillo": [
+   "Dos ciegos siguen a Jesús gritando: «Ten compasión de nosotros».",
+   "Jesús les pregunta si creen que Él puede curarlos, y ellos dicen: «Sí, Señor».",
+   "Les toca los ojos y pueden ver, porque creyeron."
+  ],
+  "preguntaSencilla": "¿Creo de verdad que Jesús puede cambiar mi vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 26(27), 1. 4. 13-14",
+   "respuesta": "El Señor es mi luz y mi salvación."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús cura a dos ciegos",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta cómo dos ciegos siguen a Jesús pidiéndole compasión. Él les pregunta si creen que puede curarlos, ellos dicen que sí, y Jesús les toca los ojos y recobran la vista según su fe.",
+   "ensenanza": "Jesús quiere sanar nuestras cegueras, pero espera nuestra fe: un sí confiado que le abre la puerta para actuar."
+  },
+  "homilia": "Escucha pensando en qué ceguera tuya necesitas presentar hoy a Jesús y si de verdad crees que Él puede sanarla.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Que se haga en ustedes conforme a su fe.",
+   "cita": "Mateo 9, 29"
+  },
+  "luces": [
+   "Los ciegos no ven a Jesús, pero lo buscan y no dejan de llamarlo.",
+   "Jesús pregunta antes de sanar: quiere nuestra fe, no solo nuestra necesidad.",
+   "El Señor es mi luz: Él abre los ojos del corazón.",
+   "Quien ha sido tocado por Jesús no puede callar lo que ha vivido."
+  ],
+  "conexion": {
+   "cita": "Marcos 10, 46-52",
+   "idea": "El ciego Bartimeo también grita «Hijo de David, ten compasión de mí» aunque lo mandan callar. Jesús le devuelve la vista y le dice que su fe lo ha salvado, y Bartimeo lo sigue por el camino."
+  },
+  "ver": [
+   "¿Qué situación de mi trabajo o de mis estudios me tiene a oscuras y todavía no se la he entregado a Jesús?",
+   "¿En mi familia hay alguien que necesita que yo grite a Jesús por él, como hicieron estos dos ciegos juntos?",
+   "¿Qué cegueras veo hoy en Barquisimeto y en Venezuela, y qué luz puedo llevar yo?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quien le pide ayuda con insistencia y humildad?",
+   "¿Qué virtud está en juego: la fe confiada, la perseverancia en la oración, la humildad de reconocerse necesitado?",
+   "¿Mi oración es como la de los ciegos, o me cuesta creer que Jesús puede cambiar algo en mi vida?"
+  ],
+  "actuar": [
+   "Conversión: identificar una ceguera concreta (un rencor, un vicio, una falta de esperanza) y confesarla esta semana en el sacramento de la Reconciliación.",
+   "Apostolado: compartir con un amigo o familiar alejado una experiencia sencilla de cómo Dios me ha ayudado, sin miedo ni vergüenza."
+  ],
+  "compartir": "Me impresionó que Jesús les preguntara a los ciegos si creían que Él podía curarlos. Yo le pido muchas cosas, pero a veces sin creer de verdad que me va a escuchar. Esta semana quiero decirle como ellos: Sí, Señor, creo que tú puedes."
+ }
+}

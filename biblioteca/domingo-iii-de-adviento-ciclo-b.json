@@ -1,0 +1,99 @@
+{
+ "clave": "domingo-iii-de-adviento-ciclo-b",
+ "origen": "2026-12-13",
+ "celebracionOrigen": "III Domingo de Adviento «Gaudete»",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 61, 1-2a. 10-11",
+   "resumen": "El profeta se sabe ungido por el Espíritu del Señor y enviado a dar la buena noticia a los pobres, a curar los corazones heridos y a anunciar la libertad a los cautivos. Por eso desborda de alegría: Dios lo ha vestido de salvación como a un novio o a una novia el día de su boda."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Lucas 1, 46-48. 49-50. 53-54",
+   "resumen": "Hoy el salmo es el Magníficat, el canto de la Virgen María: su alma proclama la grandeza del Señor, que se fijó en la humildad de su esclava, colma de bienes a los hambrientos y se acuerda de su misericordia."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "1 Tesalonicenses 5, 16-24",
+   "resumen": "San Pablo pide a los cristianos vivir siempre alegres, orar sin cesar y dar gracias en toda circunstancia, sin apagar el Espíritu. Y les asegura que Dios, que es fiel, los santificará por completo hasta la venida de Jesucristo."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 6-8. 19-28",
+   "resumen": "Juan el Bautista es presentado como el testigo de la luz. Cuando sacerdotes y levitas de Jerusalén le preguntan quién es, responde que no es el Mesías, ni Elías, ni el profeta: es solo la voz que grita en el desierto, y anuncia que en medio de ellos está uno a quien no conocen."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 6-8. 19-28",
+  "resumen": [
+   "El Evangelio comienza con unas palabras del prólogo de san Juan: hubo un hombre enviado por Dios, llamado Juan. Vino como testigo, para dar testimonio de la luz, de modo que todos creyeran por medio de él. Pero el evangelista deja muy claro que Juan no era la luz, sino el que venía a señalarla.",
+   "Las autoridades de Jerusalén envían a sacerdotes y levitas a preguntarle: ¿tú quién eres? Juan no se hace pasar por lo que no es. Confiesa abiertamente que no es el Mesías. Tampoco es Elías ni el profeta esperado. Cuando insisten, se define con las palabras de Isaías: él es la voz que grita en el desierto para que enderecen el camino del Señor.",
+   "Los enviados, que eran fariseos, le preguntan entonces por qué bautiza. Juan responde que él bautiza con agua, pero que en medio de ellos ya está alguien a quien no conocen, que viene detrás de él, y del que no se siente digno ni de desatarle la correa de las sandalias. Todo esto sucedió en Betania, al otro lado del Jordán, donde Juan bautizaba."
+  ],
+  "contexto": "El año del Ciclo B se lee sobre todo a san Marcos, pero en este domingo la Iglesia toma el Evangelio de san Juan. Sus primeros versículos (6-8) pertenecen al prólogo, el gran himno que presenta a Jesús como la Palabra y la luz verdadera. Los levitas eran los encargados del servicio del Templo, y la pregunta por Elías tiene su raíz en el profeta Malaquías, que anunciaba su regreso antes del día del Señor. El nombre «Gaudete» viene de la antífona de entrada de la Misa, tomada de Filipenses 4, 4: «Alégrense siempre en el Señor».",
+  "significado": "El tercer domingo de Adviento es el domingo de la alegría: la Navidad ya está cerca y la Iglesia lo expresa, donde se acostumbra, con el color rosa. Isaías describe la misión del Mesías, que trae buenas noticias a los pobres y libertad a los cautivos, y su alegría es la de quien ha sido revestido de salvación. María canta esa misma alegría en el Magníficat, porque Dios se fijó en su pequeñez. San Pablo nos dice cómo vivirla: siempre alegres, orando sin cesar y dando gracias. Juan el Bautista nos muestra el secreto de esa alegría: no ponerse en el centro, sino ser testigo humilde de la luz, que es Cristo. Su frase más fuerte es una advertencia también para nosotros: Jesús ya está en medio de nosotros, aunque a veces no lo reconozcamos.",
+  "hoy": [
+   "Enciende hoy la tercera vela de la corona de Adviento, la de la alegría, y reza en familia el Magníficat como acción de gracias.",
+   "Haz una lista de tres cosas concretas por las que puedes dar gracias a Dios esta semana, aun en medio de las dificultades, como pide san Pablo.",
+   "Busca a Jesús en medio de tu día: en alguien de tu familia, en un compañero de trabajo o en una persona necesitada de Barquisimeto, y trátalo como lo tratarías a Él."
+  ],
+  "pregunta": "Si alguien me preguntara hoy, como a Juan, ¿tú quién eres?, ¿mi vida respondería que soy un testigo que señala a Cristo?",
+  "oracion": "Señor Jesús, Tú estás en medio de nosotros aunque muchas veces no te reconozco. Dame la humildad de Juan el Bautista para no ponerme en el centro y la alegría de María para proclamar tu grandeza. Que mi vida sea una voz que prepare tu camino en esta Navidad. Amén.",
+  "sencillo": [
+   "Juan el Bautista dice con humildad que él no es el Mesías.",
+   "Él es solo una voz que prepara el camino del Señor.",
+   "Anuncia que Jesús ya está en medio de ellos, aunque no lo conocen."
+  ],
+  "preguntaSencilla": "¿Reconozco a Jesús que está cerca de mí?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": false,
+  "credo": true,
+  "salmo": {
+   "cita": "Lucas 1, 46-48. 49-50. 53-54",
+   "respuesta": "Mi espíritu se alegra en Dios, mi salvador."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El testimonio de Juan el Bautista",
+   "resumen": "Hoy no hay parábola: Juan el Bautista responde a los enviados de Jerusalén que él no es el Mesías, sino la voz que grita en el desierto, y anuncia que en medio de ellos está uno a quien no conocen.",
+   "ensenanza": "La verdadera alegría nace de reconocer a Jesús presente entre nosotros y de ser, con humildad, testigos que lo señalan a Él y no a nosotros mismos."
+  },
+  "homilia": "Escucha pensando en dónde está Jesús en medio de tu vida sin que lo hayas reconocido todavía, y qué te quita la alegría en este Adviento.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Yo soy la voz que grita en el desierto: Enderecen el camino del Señor.",
+   "cita": "Juan 1, 23"
+  },
+  "luces": [
+   "La alegría cristiana no es un adorno: nace de saber que Jesús ya está cerca.",
+   "Juan no era la luz, sino testigo de la luz: mi misión es señalar a Cristo.",
+   "Jesús está en medio de nosotros, aunque muchas veces no lo reconozcamos.",
+   "Estar siempre alegres, orar sin cesar y dar gracias es el camino que propone san Pablo."
+  ],
+  "conexion": {
+   "cita": "Lucas 4, 16-21",
+   "idea": "En la sinagoga de Nazaret, Jesús lee el mismo pasaje de Isaías que escuchamos hoy y dice que esa Escritura se cumple en Él. Él es el ungido que trae la buena noticia a los pobres, el que Juan anunciaba."
+  },
+  "ver": [
+   "¿Qué me está quitando la alegría en estos días: las preocupaciones económicas, el cansancio, algún conflicto en la familia?",
+   "Cuando la gente de mi trabajo o de mi grupo de amigos me mira, ¿ve en mí a alguien que señala a Cristo o a alguien que busca su propio lucimiento?",
+   "¿En qué personas de Barquisimeto, quizás pobres o heridas, está Jesús en medio de nosotros sin que lo reconozcamos?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús mi tristeza o mis quejas: como algo que Él quiere sanar con su presencia?",
+   "¿Qué virtud está en juego: la humildad de Juan, la alegría de María, la gratitud que pide san Pablo?",
+   "¿Me cuesta decir, como Juan, yo no soy, y dejar a Cristo el primer lugar?"
+  ],
+  "actuar": [
+   "Conversión: cada noche de esta semana, antes de dormir, dar gracias a Dios por tres cosas del día, aunque haya sido difícil.",
+   "Apostolado: llevar alegría a alguien que la necesite, con una visita, una llamada o una ayuda concreta, y hablarle con naturalidad de la Navidad que se acerca."
+  ],
+  "compartir": "Me llamó la atención que Juan el Bautista, con toda la gente buscándolo, dijera sin problema que él no era el Mesías. A mí me cuesta pasar desapercibido. Esta semana quiero dar gracias cada noche y tratar de ser un testigo alegre de Jesús en mi trabajo."
+ }
+}

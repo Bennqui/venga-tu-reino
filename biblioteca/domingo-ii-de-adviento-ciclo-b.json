@@ -1,0 +1,99 @@
+{
+ "clave": "domingo-ii-de-adviento-ciclo-b",
+ "origen": "2026-12-06",
+ "celebracionOrigen": "II Domingo de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 40, 1-5. 9-11",
+   "resumen": "Dios manda consolar a su pueblo, que vuelve del destierro: hay que abrir en el desierto un camino para el Señor, rellenar los valles y aplanar los montes. Y llega como un pastor que reúne a su rebaño y lleva en brazos a los corderitos."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 84(85), 9ab y 10. 11-12. 13-14",
+   "resumen": "El salmista anuncia que la salvación de Dios está cerca: la misericordia y la fidelidad se encuentran, la justicia y la paz se besan, y la tierra da su fruto."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "2 Pedro 3, 8-14",
+   "resumen": "San Pedro explica que para el Señor un día es como mil años: si parece tardar, es porque tiene paciencia y no quiere que nadie se pierda. Mientras esperamos un cielo nuevo y una tierra nueva, procuremos que nos encuentre en paz, sin mancha."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 1-8",
+   "resumen": "San Marcos abre su Evangelio presentando a Juan el Bautista, que en el desierto cumple la profecía de Isaías: prepara el camino del Señor, predica la conversión y bautiza en el Jordán. Anuncia que detrás de él viene uno más poderoso, que los bautizará con el Espíritu Santo."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 1-8",
+  "resumen": [
+   "San Marcos empieza su Evangelio con una frase que es como el título de todo el libro: comienzo del Evangelio, es decir, de la Buena Noticia, de Jesucristo, Hijo de Dios. Y enseguida recuerda lo que estaba escrito en el profeta Isaías: Dios envía un mensajero delante, una voz que grita en el desierto para preparar el camino del Señor.",
+   "Ese mensajero es Juan el Bautista. Aparece en el desierto predicando un bautismo de conversión para el perdón de los pecados. Acude a él gente de toda Judea y de Jerusalén; confiesan sus pecados y Juan los bautiza en el río Jordán. Vive con gran sencillez: se viste con piel de camello, lleva un cinturón de cuero y come langostas y miel silvestre.",
+   "Pero Juan no habla de sí mismo. Anuncia que detrás de él viene alguien más poderoso, tan grande que él no se siente digno ni de agacharse para desatarle las sandalias. Y marca la diferencia: él bautiza con agua, pero el que viene los bautizará con el Espíritu Santo."
+  ],
+  "contexto": "Este pasaje abre el Evangelio de san Marcos, el más breve de los cuatro, que la Iglesia lee los domingos de este Ciclo B. Marcos no cuenta la infancia de Jesús: empieza directamente con Juan el Bautista. La cita que pone al inicio une palabras de Malaquías y de Isaías 40, el mismo texto de la primera lectura de hoy. Desatar las sandalias era un trabajo propio de esclavos, por eso Juan lo usa para expresar su humildad ante Jesús.",
+  "significado": "El segundo domingo de Adviento nos pone delante a Juan el Bautista, el gran maestro de la espera. Isaías anunciaba un camino en el desierto para que el Señor llegara a su pueblo como pastor y consuelo; Juan es la voz que hace realidad esa profecía. Preparar el camino no es mover montañas de tierra, sino abrir el corazón: reconocer los propios pecados, convertirse y dejar espacio a Jesús. San Pedro, en la segunda lectura, nos explica por qué Dios parece tardar: no es lentitud, es paciencia, porque quiere que todos se salven. El salmo nos regala la meta: misericordia y fidelidad que se encuentran, justicia y paz que se besan. La humildad de Juan nos enseña también algo clave: el protagonista de la Navidad no somos nosotros, sino el que viene.",
+  "hoy": [
+   "Enciende hoy la segunda vela de la corona de Adviento y reza pidiendo un corazón convertido como el que predicaba Juan el Bautista.",
+   "Busca esta semana un momento para confesarte y preparar así el camino del Señor en tu propia vida.",
+   "Identifica un valle que rellenar (una omisión, alguien a quien no atiendes) y un monte que aplanar (un orgullo, un rencor) y da hoy un paso concreto."
+  ],
+  "pregunta": "¿Qué monte de orgullo o qué valle de tristeza tengo que allanar en mi corazón para que Jesús pueda entrar en esta Navidad?",
+  "oracion": "Señor Jesús, como Juan el Bautista quiero preparar tu camino. Dame un corazón humilde que reconozca sus pecados y se deje perdonar, y que no me ponga yo en el centro, sino a Ti, que vienes a salvarme. Amén.",
+  "sencillo": [
+   "Juan el Bautista aparece en el desierto y anuncia que viene alguien más grande que él.",
+   "Invita a todos a preparar el camino del Señor y a cambiar de vida.",
+   "Juan bautiza con agua; Jesús nos bautizará con el Espíritu Santo."
+  ],
+  "preguntaSencilla": "¿Qué tengo que cambiar para preparar mi corazón a Jesús?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": false,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 84(85), 9ab y 10. 11-12. 13-14",
+   "respuesta": "Muéstranos, Señor, tu misericordia y danos tu salvación."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Juan el Bautista prepara el camino del Señor",
+   "resumen": "Hoy no hay parábola: Juan el Bautista predica en el desierto la conversión, bautiza en el Jordán y anuncia que viene uno más poderoso que bautizará con el Espíritu Santo.",
+   "ensenanza": "Para recibir a Jesús hay que preparar el corazón con la conversión y la humildad, dejándole a Él el primer lugar."
+  },
+  "homilia": "Escucha pensando en qué camino concreto de tu vida necesita enderezarse para recibir a Jesús esta Navidad.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Preparen el camino del Señor, enderecen sus senderos.",
+   "cita": "Marcos 1, 3"
+  },
+  "luces": [
+   "Preparar el camino del Señor es convertir el corazón, no solo adornar la casa.",
+   "Juan no se pone en el centro: señala al que viene detrás.",
+   "Si Dios parece tardar, es porque tiene paciencia y quiere salvar a todos.",
+   "Jesús nos bautiza con el Espíritu Santo: la conversión es obra de Dios en nosotros."
+  ],
+  "conexion": {
+   "cita": "Juan 3, 30",
+   "idea": "El mismo Juan el Bautista resume su misión con una frase: es necesario que Él crezca y que yo disminuya. Es la humildad de quien prepara el camino para otro."
+  },
+  "ver": [
+   "¿Qué ocupa el centro de mis preparativos de Navidad: las compras, las hallacas y los estrenos, o Jesús que viene?",
+   "En mi familia o en mi trabajo, ¿hay algún camino torcido (una mentira, un rencor, una injusticia) que esté esperando que lo enderece?",
+   "¿Conozco en Barquisimeto a alguien que necesite hoy el consuelo de Dios del que habla Isaías?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús mi vida: como un camino abierto para Él o lleno de obstáculos?",
+   "¿Qué virtud está en juego: la humildad de Juan, la conversión sincera, la esperanza paciente?",
+   "¿En qué me pongo yo en el centro cuando debería señalar a Cristo?"
+  ],
+  "actuar": [
+   "Conversión: hacer esta semana un buen examen de conciencia y acercarme al sacramento de la Confesión antes de Navidad.",
+   "Apostolado: invitar a un amigo o familiar a confesarse conmigo o a rezar juntos ante la corona de Adviento."
+  ],
+  "compartir": "Me impactó la humildad de Juan el Bautista: tenía a toda la gente detrás y aun así decía que no era digno ni de desatarle las sandalias a Jesús. Yo a veces quiero que me reconozcan todo. Esta semana quiero confesarme para prepararle de verdad el camino al Señor."
+ }
+}

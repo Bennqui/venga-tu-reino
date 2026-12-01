@@ -1,0 +1,101 @@
+{
+ "clave": "lunes-de-la-semana-2-de-adviento",
+ "origen": "2026-12-07",
+ "celebracionOrigen": "San Ambrosio, obispo y doctor de la Iglesia",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 35, 1-10",
+   "resumen": "El profeta anuncia que el desierto se alegrará y florecerá, y pide fortalecer las manos cansadas y decir a los de corazón asustado que no teman, porque Dios mismo viene a salvarlos. Entonces los ciegos verán, los sordos oirán, el cojo saltará como un ciervo y el pueblo rescatado volverá a Sión cantando de alegría."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 84(85), 9abc y 10. 11-12. 13-14",
+   "resumen": "El salmista escucha lo que dice el Señor: anuncia la paz a su pueblo y su salvación ya está cerca; la misericordia y la fidelidad se encuentran, la justicia y la paz se besan."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 5, 17-26",
+   "resumen": "Unos hombres llevan en una camilla a un paralítico y, como no pueden entrar por la multitud, lo bajan por el techo hasta Jesús. Él, al ver su fe, le perdona los pecados y, para mostrar que tiene ese poder, lo cura; todos quedan asombrados y glorifican a Dios."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 5, 17-26",
+  "resumen": [
+   "Un día Jesús estaba enseñando, y entre los que lo escuchaban había fariseos y maestros de la ley venidos de los pueblos de Galilea, de Judea y de Jerusalén. El poder del Señor estaba con Él para curar. Entonces llegaron unos hombres que traían en una camilla a un paralítico y querían ponerlo delante de Jesús, pero la multitud no los dejaba pasar.",
+   "Sin rendirse, subieron al techo, quitaron unas tejas y bajaron al enfermo con su camilla justo en medio, frente a Jesús. Al ver la fe de ellos, Jesús le dijo al hombre que sus pecados le quedaban perdonados. Los escribas y fariseos pensaron que eso era una blasfemia, porque solo Dios puede perdonar los pecados.",
+   "Jesús, que conocía sus pensamientos, les preguntó qué era más fácil: decir que los pecados quedan perdonados o decir levántate y camina. Y para que supieran que el Hijo del hombre tiene poder en la tierra para perdonar pecados, mandó al paralítico levantarse, tomar su camilla e irse a su casa. El hombre se levantó delante de todos y se fue glorificando a Dios, y la gente, llena de asombro y de temor, decía: «Hoy hemos visto cosas maravillosas»."
+  ],
+  "contexto": "En Palestina muchas casas tenían techo plano, al que se subía por una escalera exterior, y la gente lo usaba para secar cosas o descansar al fresco. San Lucas, que escribía para lectores de cultura griega, habla de tejas; san Marcos, que cuenta la misma escena (Marcos 2, 1-12), dice que abrieron un hueco en el techo. Para los maestros de la ley, perdonar pecados era algo que solo Dios podía hacer; por eso la frase de Jesús les pareció una blasfemia: en realidad estaba mostrando quién es Él.",
+  "significado": "Isaías anunciaba que, cuando Dios viniera a salvar a su pueblo, el cojo saltaría como un ciervo; en el Evangelio vemos que esa promesa se cumple en Jesús, que hace caminar al paralítico. Pero Jesús va primero a lo más profundo: antes de curar el cuerpo, perdona los pecados, porque esa es la parálisis más grave. El Adviento nos prepara para recibir al Dios que viene en persona a salvarnos, no solo a arreglar problemas. También nos enseña el valor de la fe de los amigos: fue al ver la fe de ellos que Jesús actuó. San Ambrosio, cuya memoria celebramos hoy, ayudó con su testimonio a que muchos, entre ellos san Agustín, llegaran a Cristo. Hoy Jesús nos invita a dejarnos perdonar y a llevar a otros hasta Él.",
+  "hoy": [
+   "Busca un momento esta semana para confesarte antes de Navidad y deja que Jesús te diga que tus pecados quedan perdonados.",
+   "Piensa en una persona que está como paralizada por el dolor, la tristeza o el alejamiento de Dios, y reza hoy por ella con nombre y apellido.",
+   "Haz un gesto concreto para acercar a alguien a Jesús: una invitación a la Misa, una visita o una palabra de ánimo."
+  ],
+  "pregunta": "¿Quién me ha llevado a mí en camilla hasta Jesús, y a quién estoy dispuesto a cargar yo, aunque tenga que subir al techo?",
+  "oracion": "Señor Jesús, tú conoces mis parálisis y mis pecados mejor que yo. Perdóname, levántame y dame fuerzas para caminar hacia ti en este Adviento. Por intercesión de san Ambrosio, hazme un amigo que lleve a otros a tu encuentro. Amén.",
+  "sencillo": [
+   "Unos amigos llevan a un paralítico en una camilla y lo bajan por el techo hasta Jesús.",
+   "Al ver su fe, Jesús le perdona los pecados.",
+   "Luego le dice: «Levántate y camina», y el hombre se va alabando a Dios."
+  ],
+  "preguntaSencilla": "¿A quién puedo acercar hoy a Jesús con mi oración?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 84(85), 9abc y 10. 11-12. 13-14",
+   "respuesta": "He aquí nuestro Dios; viene en persona y nos salvará."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús perdona y cura al paralítico",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta cómo unos hombres bajan por el techo a un paralítico hasta Jesús. Él, al ver su fe, le perdona los pecados y, para mostrar que tiene ese poder, lo manda levantarse y volver a su casa con su camilla.",
+   "ensenanza": "Jesús tiene poder para perdonar los pecados y sanar la vida entera, y actúa ante la fe de quienes llevan a otros hasta Él."
+  },
+  "homilia": "Escucha pensando en qué te tiene paralizado por dentro y en quién necesita que tú lo acerques a Jesús en este Adviento.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Hoy hemos visto cosas maravillosas.",
+   "cita": "Lucas 5, 26"
+  },
+  "luces": [
+   "Jesús actúa al ver la fe de los amigos que cargan la camilla.",
+   "Antes de curar el cuerpo, Jesús perdona los pecados: es lo que más necesitamos.",
+   "Solo Dios perdona los pecados, y Jesús lo hace porque es Dios hecho hombre.",
+   "La fe es creativa y no se rinde ante los obstáculos: si no hay puerta, se abre el techo."
+  ],
+  "conexion": {
+   "cita": "Isaías 35, 4-6",
+   "idea": "El profeta anuncia que Dios vendrá a salvar a su pueblo y que entonces el cojo saltará como un ciervo. En el paralítico que se levanta vemos que esa promesa se cumple en Jesús."
+  },
+  "voz": {
+   "autor": "San Ambrosio de Milán",
+   "texto": "Si quieres curar una herida, él es el médico.",
+   "obra": "De virginitate 16, 99, citado por Benedicto XVI en la audiencia general del 24 de octubre de 2007",
+   "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2007/documents/hf_ben-xvi_aud_20071024.html",
+   "nota": "San Ambrosio habla de Cristo, que lo es todo para nosotros."
+  },
+  "ver": [
+   "¿Hay en mi trabajo alguien que vive como paralizado por el desánimo y al que yo podría acercar a Dios?",
+   "¿En mi familia sabemos cargar juntos las camillas de los que sufren, o cada quien se ocupa solo de lo suyo?",
+   "¿Qué obstáculos, como la multitud del Evangelio, impiden hoy a mucha gente en Barquisimeto y en Venezuela llegar a Jesús?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús al paralítico y a los amigos que lo llevan, y cómo ve a los que solo critican?",
+   "¿Qué virtud está en juego: la fe perseverante, la caridad con el que sufre, la humildad para dejarse perdonar?",
+   "¿Me acerco con frecuencia al sacramento de la confesión, o vivo cargando pecados que Jesús quiere perdonarme?"
+  ],
+  "actuar": [
+   "Conversión: preparar una buena confesión antes de Navidad, con un examen de conciencia sincero.",
+   "Apostolado: escoger a una persona alejada o enferma y ayudarla esta semana a acercarse a Jesús, con una visita, una oración juntos o una invitación a la Misa."
+  ],
+  "compartir": "Me impresionó la fe de los amigos que subieron al techo. Yo también llegué a Jesús porque otros me cargaron con su oración y su ejemplo. Esta semana quiero ser yo uno de esos amigos para alguien que está lejos."
+ }
+}

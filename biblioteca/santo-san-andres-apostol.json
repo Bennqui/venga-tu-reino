@@ -1,0 +1,88 @@
+{
+ "clave": "santo-san-andres-apostol",
+ "origen": "2026-11-30",
+ "celebracionOrigen": "San Andrés, apóstol",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Romanos 10, 9-18",
+   "resumen": "San Pablo enseña que quien confiesa con la boca que Jesús es el Señor y cree en su corazón que Dios lo resucitó se salvará. Pero nadie puede creer si no ha oído, ni oír si nadie le predica: por eso son hermosos los pies de los que anuncian el Evangelio, cuyo mensaje llega hasta los confines de la tierra."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 18(19), 2-3. 4-5",
+   "resumen": "Los cielos y el firmamento proclaman la gloria de Dios sin palabras, y su mensaje llega a toda la tierra, como la predicación de los apóstoles."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 4, 18-22",
+   "resumen": "Caminando junto al mar de Galilea, Jesús ve a Simón y a su hermano Andrés echando la red, y los llama para hacerlos pescadores de hombres. Ellos dejan las redes y lo siguen. Luego llama a Santiago y a Juan, que también lo dejan todo y van tras Él."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 4, 18-22",
+  "resumen": [
+   "Jesús camina a la orilla del mar de Galilea y ve a dos hermanos pescadores, Simón, al que llamarán Pedro, y Andrés, que están en plena faena echando la red al agua.",
+   "Jesús los mira y les hace una invitación sencilla y enorme a la vez: que vengan detrás de Él, y Él los hará pescadores de hombres. Y ellos, al instante, dejan las redes y lo siguen.",
+   "Un poco más adelante ve a otros dos hermanos, Santiago y Juan, hijos de Zebedeo, que están en la barca con su padre arreglando las redes. También los llama, y ellos dejan la barca y a su padre y se van con Jesús."
+  ],
+  "contexto": "Betsaida y Cafarnaún, a orillas del lago de Galilea (también llamado de Genesaret o de Tiberíades), vivían en buena parte de la pesca. Andrés y Pedro eran hijos de un pescador llamado Jonás. Según el Evangelio de san Juan, Andrés ya había conocido a Jesús antes, cuando era discípulo de Juan el Bautista y este le señaló a Jesús como el Cordero de Dios; por eso la tradición lo llama el primer llamado.",
+  "significado": "La fiesta de san Andrés llega justo al empezar el Adviento y nos recuerda que esperar al Señor no es quedarse quietos: es seguirlo. Andrés no esperó a tenerlo todo claro; escuchó la llamada y dejó las redes al instante. Antes, ya había hecho algo precioso: después de pasar una tarde con Jesús, corrió a buscar a su hermano para llevárselo. Por eso la primera lectura encaja tan bien: la fe nace de escuchar, y alguien tiene que anunciar. Andrés es el modelo del que encuentra a Cristo y no se lo guarda. Hoy Jesús también pasa por la orilla de nuestra vida, en medio del trabajo de cada día, y nos invita a seguirlo y a acercarle a otros.",
+  "hoy": [
+   "Haz una pausa en tu trabajo y dile a Jesús, con tus palabras, que quieres seguirlo también en lo que haces hoy.",
+   "Piensa en una persona a la que podrías acercar a Cristo, como Andrés hizo con Pedro, e invítala a algo concreto: una Misa, un rato de oración, una conversación.",
+   "Identifica una «red» que te ata, un hábito o una preocupación, y entrégasela al Señor en este Adviento."
+  ],
+  "pregunta": "Si Jesús pasara hoy junto a mi trabajo y me dijera «Vengan conmigo», ¿qué red me costaría más soltar?",
+  "oracion": "Señor Jesús, que llamaste a Andrés a la orilla del lago, llámame también a mí en medio de mi vida diaria. Dame un corazón dispuesto a dejar lo que me ata y la alegría de llevarte a otros, como él llevó a su hermano. Amén."
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 18(19), 2-3. 4-5",
+   "respuesta": "A toda la tierra alcanza su pregón."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "Jesús llama a los primeros discípulos",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta cómo Jesús llama junto al lago de Galilea a Pedro y a Andrés, y luego a Santiago y a Juan, y cómo ellos lo dejan todo para seguirlo.",
+   "ensenanza": "La llamada de Jesús llega en medio del trabajo ordinario y pide una respuesta generosa y pronta."
+  },
+  "homilia": "Escucha pensando en qué te está pidiendo Jesús que dejes para seguirlo mejor, y a quién podrías llevarle, como Andrés llevó a Pedro.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Vengan conmigo y los haré pescadores de hombres.",
+   "cita": "Mateo 4, 19"
+  },
+  "luces": [
+   "Jesús llama en medio del trabajo de todos los días.",
+   "Andrés y Pedro respondieron al instante, sin dar largas.",
+   "Seguir a Jesús implica soltar redes: seguridades, planes, costumbres.",
+   "Quien encuentra a Cristo lo comparte, como Andrés con su hermano."
+  ],
+  "conexion": {
+   "cita": "Juan 1, 35-42",
+   "idea": "Andrés, discípulo de Juan el Bautista, siguió a Jesús, pasó la tarde con Él y enseguida fue a buscar a su hermano Simón para decirle que había encontrado al Mesías. Lo llevó a Jesús, y Jesús le dio a Simón el nombre de Pedro."
+  },
+  "ver": [
+   "¿En qué momentos de mi trabajo diario siento que Dios me habla o me llama?",
+   "¿Hay en mi familia o entre mis amigos alguien a quien nunca le he hablado de Jesús?",
+   "¿Qué redes me atan hoy en Barquisimeto: preocupaciones económicas, el miedo, la comodidad?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a un pescador cansado en la orilla, y cómo me mira a mí en mi rutina?",
+   "¿Qué virtud está en juego: la prontitud, la generosidad, el celo apostólico?",
+   "¿Respondo a Dios al instante, o le pongo condiciones y lo dejo para después?"
+  ],
+  "actuar": [
+   "Conversión: soltar una red concreta esta semana de Adviento (un hábito, un rato de pantalla) para dárselo a la oración.",
+   "Apostolado: invitar a una persona concreta, como Andrés invitó a Pedro, a acompañarme a Misa o a un encuentro del Regnum Christi."
+  ],
+  "compartir": "Me impresiona que Andrés, apenas conoció a Jesús, corrió a buscar a su hermano. Yo a veces me guardo la fe para mí. Este Adviento quiero invitar a un amigo del trabajo a venir conmigo a Misa."
+ }
+}

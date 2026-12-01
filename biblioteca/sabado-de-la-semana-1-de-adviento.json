@@ -1,0 +1,95 @@
+{
+ "clave": "sabado-de-la-semana-1-de-adviento",
+ "origen": "2026-12-05",
+ "celebracionOrigen": "Sábado de la I semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 30, 19-21. 23-26",
+   "resumen": "El profeta consuela al pueblo de Sión: el Señor escuchará su clamor, su Maestro ya no se esconderá y una voz le indicará el camino que debe seguir. Dios promete lluvia para la siembra, pan abundante y una luz tan grande que el sol brillará siete veces más el día en que vende las heridas de su pueblo."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 146(147), 1-2. 3-4. 5-6",
+   "resumen": "Un himno de alabanza al Señor que reconstruye Jerusalén, reúne a los dispersos, sana los corazones destrozados y venda sus heridas; Él cuenta las estrellas y sostiene a los humildes."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 9, 35–10, 1. 5a. 6-8",
+   "resumen": "Jesús recorre pueblos y aldeas enseñando, anunciando el Reino y curando, y siente compasión de la gente, que anda como ovejas sin pastor. Pide rezar por más trabajadores para la cosecha, llama a sus doce discípulos y los envía a anunciar que el Reino está cerca y a sanar con generosidad, dando gratis lo que gratis recibieron."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 9, 35–10, 1. 5a. 6-8",
+  "resumen": [
+   "Jesús recorre todas las ciudades y aldeas de Galilea. Enseña en las sinagogas, anuncia la buena noticia del Reino y cura toda clase de enfermedades y dolencias. No se queda quieto esperando a que la gente venga a buscarlo: sale a su encuentro.",
+   "Al ver a las multitudes, cansadas y abandonadas como ovejas sin pastor, se le conmueven las entrañas. Entonces dice a sus discípulos que la cosecha es mucha y los trabajadores pocos, y les pide que rueguen al dueño de la cosecha que envíe trabajadores a recogerla.",
+   "Luego llama a sus doce discípulos y les da autoridad para expulsar espíritus impuros y curar enfermedades. Los envía primero a las ovejas perdidas de la casa de Israel, con un encargo claro: anunciar que el Reino de los cielos está cerca, curar enfermos, resucitar muertos, limpiar leprosos y expulsar demonios, dando gratis lo que gratis recibieron."
+  ],
+  "contexto": "Este pasaje une el final de los milagros de los capítulos 8 y 9 de san Mateo con el comienzo del llamado discurso misionero del capítulo 10. La imagen de las ovejas sin pastor viene del Antiguo Testamento: Moisés pidió a Dios un jefe para que el pueblo no quedara como rebaño sin pastor (Números 27, 17), y el profeta Ezequiel denunció a los malos pastores y anunció que Dios mismo cuidaría de sus ovejas (Ezequiel 34). Que Jesús elija a doce enviados recuerda a las doce tribus de Israel: con ellos empieza a reunir de nuevo al pueblo de Dios.",
+  "significado": "En la primera lectura Dios promete a su pueblo que escuchará su clamor, que le mostrará el camino y que vendará sus heridas; en el Evangelio vemos esa promesa cumplida en Jesús, que mira a la gente con compasión y la cura. El Salmo lo canta: el Señor sana los corazones destrozados. Pero Jesús no quiere hacerlo solo: llama a los Doce y les da su mismo poder para que sigan su obra. El Adviento no es solo esperar a que Dios venga, sino dejarnos enviar por Él a los que viven cansados y sin rumbo. Lo que hemos recibido de Dios, la fe, el perdón, su amor, no es para guardarlo, sino para compartirlo gratis. Hoy también la cosecha es grande y faltan manos: Jesús nos pide rezar por vocaciones y ofrecernos nosotros mismos.",
+  "hoy": [
+   "Reza hoy un padrenuestro por las vocaciones sacerdotales y religiosas de Venezuela, pidiendo al dueño de la cosecha que envíe trabajadores.",
+   "Fíjate en alguien de tu entorno que anda cansado o desanimado, como oveja sin pastor, y dedícale tiempo y escucha sin esperar nada a cambio.",
+   "Haz un favor gratis, sin cobrarlo ni recordarlo después, como signo de que lo que tienes lo has recibido de Dios."
+  ],
+  "pregunta": "¿Miro a la gente que me rodea con la compasión de Jesús, o paso de largo ante los que andan cansados y sin rumbo?",
+  "oracion": "Señor Jesús, tú miras con compasión a las multitudes cansadas y las curas. Dame un corazón como el tuyo, que no pase de largo ante el que sufre, y hazme un trabajador generoso en tu cosecha, capaz de dar gratis lo que de ti he recibido. Amén.",
+  "sencillo": [
+   "Jesús recorre pueblos enseñando y curando a los enfermos.",
+   "Siente compasión al ver a la gente cansada, como ovejas sin pastor.",
+   "Envía a sus discípulos a ayudar y a anunciar que el Reino de Dios está cerca."
+  ],
+  "preguntaSencilla": "¿A quién puedo ayudar hoy en nombre de Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 146(147), 1-2. 3-4. 5-6",
+   "respuesta": "Dichosos los que esperan en el Señor."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Jesús se compadece de la multitud y envía a los Doce",
+   "resumen": "Hoy no hay parábola: Jesús recorre los pueblos enseñando y curando, siente compasión de la gente que anda como ovejas sin pastor, pide rezar por trabajadores para la cosecha y envía a sus doce discípulos a anunciar el Reino y a sanar.",
+   "ensenanza": "La misión nace de la compasión: quien ha recibido el amor de Jesús es enviado a compartirlo gratis con los que están cansados y heridos."
+  },
+  "homilia": "Escucha pensando a quién te envía hoy Jesús y qué don recibido gratis de Dios puedes compartir esta semana.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Al ver a las multitudes, Jesús se compadeció de ellas, porque estaban como ovejas sin pastor.",
+   "cita": "Mateo 9, 36"
+  },
+  "luces": [
+   "Jesús no espera a que la gente venga: sale a buscarla por pueblos y aldeas.",
+   "La misión nace de la compasión: Jesús se conmueve ante el cansancio de la gente.",
+   "La cosecha es mucha y los trabajadores pocos: hay que rezar y ofrecerse.",
+   "Lo que recibimos gratis de Dios hay que darlo gratis."
+  ],
+  "conexion": {
+   "cita": "Ezequiel 34, 11-16",
+   "idea": "Dios promete que Él mismo buscará a sus ovejas, recogerá a las dispersas, vendará a las heridas y curará a las enfermas. En Jesús, que mira con compasión a las ovejas sin pastor, se cumple esa promesa."
+  },
+  "ver": [
+   "¿Quiénes en mi trabajo o en mi barrio andan cansados y sin rumbo, como ovejas sin pastor?",
+   "¿En mi familia doy gratis mi tiempo y mi cariño, o llevo la cuenta de lo que hago por los demás?",
+   "¿Cuántas parroquias en Barquisimeto y en Venezuela necesitan más sacerdotes, catequistas y servidores?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a las personas que yo a veces juzgo o ignoro?",
+   "¿Qué virtud está en juego: la compasión, la generosidad, la disponibilidad para ser enviado?",
+   "¿Vivo mi fe como un tesoro para guardar o como un don para compartir?"
+  ],
+  "actuar": [
+   "Conversión: cada vez que me cruce hoy con alguien cansado o de mal humor, mirarlo primero con compasión antes de reaccionar.",
+   "Apostolado: rezar esta semana por las vocaciones e invitar a un amigo a acompañarme a Misa o al Encuentro de mi equipo.",
+   "Hacer un servicio gratuito a alguien que no pueda devolvérmelo."
+  ],
+  "compartir": "Me tocó mucho que Jesús se compadeció de la gente antes de enviar a los discípulos. A veces yo veo a la gente cansada y solo me quejo. Quiero aprender a mirar como Él y ofrecerme para ayudar en lo que pueda."
+ }
+}

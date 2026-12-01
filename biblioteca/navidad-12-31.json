@@ -1,0 +1,94 @@
+{
+ "clave": "navidad-12-31",
+ "origen": "2026-12-31",
+ "celebracionOrigen": "Jueves de la Octava de Navidad (día VII)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 2, 18-21",
+   "resumen": "San Juan avisa a la comunidad de que es la última hora y de que han aparecido muchos anticristos, algunos salidos de entre ellos mismos. Pero los fieles han recibido la unción del Santo, conocen la verdad y saben que ninguna mentira viene de la verdad."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 95(96), 1-2. 11-12. 13",
+   "resumen": "Toda la tierra es invitada a cantar al Señor un cántico nuevo y a anunciar su salvación día tras día. El cielo, la tierra, el mar y los campos se alegran ante el Señor, que viene a gobernar el mundo con justicia."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 1-18",
+   "resumen": "El prólogo de san Juan contempla a Jesús como la Palabra eterna que estaba junto a Dios y era Dios, por quien todo fue hecho y que es la luz verdadera. Juan el Bautista da testimonio de esa luz, y la Palabra se hace hombre y habita entre nosotros, llena de gracia y de verdad."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 1-18",
+  "resumen": [
+   "San Juan empieza su Evangelio mirando más allá de Belén, hasta el principio de todo: antes de que existiera el mundo ya existía la Palabra, que estaba junto a Dios y era Dios. Por medio de ella fue hecho todo lo que existe, y en ella estaba la vida que es luz para los hombres, una luz que brilla en las tinieblas y que las tinieblas no pudieron apagar.",
+   "Dios envió a un hombre llamado Juan para dar testimonio de la luz, para que todos creyeran. Él no era la luz, sino su testigo. La luz verdadera vino al mundo, pero el mundo no la reconoció, y los suyos no la recibieron. A quienes sí la recibieron, les dio el poder de llegar a ser hijos de Dios.",
+   "Entonces el Evangelio dice lo más asombroso: la Palabra se hizo hombre y puso su tienda entre nosotros, y hemos visto su gloria, llena de gracia y de verdad. La ley vino por Moisés, pero la gracia y la verdad nos llegaron por Jesucristo. A Dios nadie lo ha visto nunca: el Hijo único, que está junto al Padre, es quien nos lo ha dado a conocer."
+  ],
+  "contexto": "San Juan escribe su Evangelio hacia finales del siglo I, probablemente en Éfeso, para comunidades que ya conocían los otros relatos sobre Jesús. En lugar de empezar con la genealogía o con el nacimiento, empieza con «En el principio», las mismas palabras con que comienza el libro del Génesis, para mostrar que con Jesús comienza una creación nueva. La palabra «Logos», que traducimos como Palabra o Verbo, era conocida tanto por los judíos, que hablaban de la Palabra creadora de Dios, como por los griegos. El verbo que se traduce como «habitó» significa literalmente «puso su tienda», y recuerda la tienda del encuentro donde Dios acompañaba a Israel en el desierto.",
+  "significado": "En el último día del año, la Iglesia no nos pone delante un balance de cifras, sino el gran prólogo de san Juan: el Niño del pesebre es la Palabra eterna de Dios, por quien todo fue hecho. El tiempo, los años que empiezan y terminan, tienen su principio y su sentido en Él. San Juan, en la primera lectura, nos habla de la última hora y nos pide permanecer en la verdad, porque hay muchas voces que confunden. La luz verdadera vino al mundo y no todos la recibieron; la pregunta para hoy es si nosotros la hemos recibido este año. A quien la recibe, Jesús le da algo inmenso: llegar a ser hijo de Dios. Por eso podemos cerrar el año con gratitud y empezar el nuevo con esperanza, porque la Palabra sigue habitando entre nosotros.",
+  "hoy": [
+   "Antes de que termine el día, haz una oración de acción de gracias por el año: nombra delante de Dios tres regalos concretos que recibiste.",
+   "Pide perdón por las veces en que este año no recibiste a Jesús en los demás, y si puedes, acércate a confesarte en estos días.",
+   "Lee despacio Juan 1, 14 y escribe un propósito sencillo para que Jesús habite más en tu vida el año que viene."
+  ],
+  "pregunta": "¿En qué momentos de este año dejé que la luz de Jesús entrara en mi vida, y en cuáles le cerré la puerta?",
+  "oracion": "Señor Jesús, Palabra eterna del Padre, que te hiciste hombre y pusiste tu tienda entre nosotros, gracias por todo lo que me diste este año. Perdona las veces que no te recibí y ayúdame a empezar el año nuevo como hijo de Dios, caminando en tu luz. Amén.",
+  "sencillo": [
+   "Antes de todo existía la Palabra, que es Dios.",
+   "Esa Palabra se hizo hombre y vivió entre nosotros: es Jesús.",
+   "De Él recibimos gracia tras gracia: es buen momento para dar gracias por este año."
+  ],
+  "preguntaSencilla": "¿Qué le agradezco a Dios de este año?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 95(96), 1-2. 11-12. 13",
+   "respuesta": "Alégrese el cielo, goce la tierra."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "La Palabra se hizo carne",
+   "resumen": "Hoy no hay parábola: san Juan presenta a Jesús como la Palabra eterna de Dios, por quien todo fue hecho, la luz verdadera que vino al mundo y que se hizo hombre para habitar entre nosotros.",
+   "ensenanza": "Jesús no es solo un niño bueno ni un gran maestro: es Dios hecho hombre, y quien lo recibe llega a ser hijo de Dios."
+  },
+  "homilia": "Escucha pensando en cómo quieres que Jesús, la luz del mundo, ocupe el primer lugar en tu vida el año que empieza.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Y el Verbo se hizo carne y habitó entre nosotros.",
+   "cita": "Juan 1, 14"
+  },
+  "luces": [
+   "Jesús es la Palabra eterna de Dios, por quien todo fue hecho.",
+   "Su luz brilla en las tinieblas y las tinieblas no la pueden apagar.",
+   "A quienes lo reciben les da el poder de ser hijos de Dios.",
+   "Dios se hizo cercano: puso su tienda entre nosotros."
+  ],
+  "conexion": {
+   "cita": "Génesis 1, 1-3",
+   "idea": "El Génesis empieza con las mismas palabras, «En el principio», y muestra a Dios creando con su palabra y haciendo la luz. San Juan revela que esa Palabra creadora es Jesús, que viene a iniciar una creación nueva."
+  },
+  "ver": [
+   "¿Qué lugar le he dado a Jesús en mis decisiones de este año: en el trabajo, en la familia y en el uso de mi tiempo?",
+   "¿Dónde veo tinieblas a mi alrededor, en Barquisimeto o en Venezuela, que necesitan la luz de Cristo?",
+   "¿Qué voces o ideas me han confundido este año y me han alejado de la verdad?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús este año que termina en mi vida, con sus caídas y sus logros?",
+   "¿Qué virtud está en juego: la gratitud, la fe o la fidelidad a la verdad?",
+   "Si Jesús quiere habitar en mí, ¿qué tendría que ordenar en mi corazón para recibirlo mejor?"
+  ],
+  "actuar": [
+   "Conversión: hacer esta noche, antes de la celebración de Año Nuevo, un rato de oración para dar gracias y pedir perdón por el año.",
+   "Apostolado: en la reunión familiar de fin de año, proponer una breve oración de acción de gracias antes de la cena."
+  ],
+  "compartir": "Me tocó que el último Evangelio del año hable del principio de todo: Jesús es la Palabra por quien todo fue hecho. Yo quiero cerrar este año dándole gracias y pidiéndole que sea la luz de mis decisiones el año que viene. Mi propósito es rezar con mi familia esta noche antes de recibir el año nuevo."
+ }
+}

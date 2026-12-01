@@ -1,0 +1,94 @@
+{
+ "clave": "martes-de-la-semana-1-de-adviento",
+ "origen": "2026-12-01",
+ "celebracionOrigen": "Martes de la I semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 11, 1-10",
+   "resumen": "Del tronco de Jesé brotará un retoño sobre el que reposará el espíritu del Señor: espíritu de sabiduría, de entendimiento, de consejo, de fortaleza, de ciencia y de temor de Dios. Él juzgará con justicia a los pobres, y en su reino el lobo habitará con el cordero y un niño jugará junto a la serpiente, porque la tierra estará llena del conocimiento del Señor."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 71(72), 1-2. 7-8. 12-13. 17",
+   "resumen": "El salmo pide a Dios un rey justo que defienda a los pobres y a los débiles, y anuncia que en sus días florecerán la justicia y la paz y su nombre será bendito para siempre."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 10, 21-24",
+   "resumen": "Jesús, lleno de la alegría del Espíritu Santo, alaba al Padre porque ha revelado sus secretos a los pequeños y no a los sabios y entendidos. Luego dice a sus discípulos que son dichosos por ver lo que ven, porque muchos profetas y reyes quisieron verlo y no lo vieron."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 10, 21-24",
+  "resumen": [
+   "Los setenta y dos discípulos acaban de volver de su misión, felices por todo lo que han vivido. En ese momento Jesús se llena de alegría en el Espíritu Santo y eleva una oración de alabanza al Padre, Señor del cielo y de la tierra.",
+   "Le da gracias porque ha escondido estas cosas a los sabios y entendidos y se las ha revelado a la gente sencilla. Explica que todo se lo ha confiado el Padre, y que nadie conoce de verdad quién es el Hijo sino el Padre, ni quién es el Padre sino el Hijo y aquel a quien el Hijo se lo quiera revelar.",
+   "Después se vuelve hacia sus discípulos y, aparte, les dice que son dichosos sus ojos por lo que están viendo: muchos profetas y reyes desearon ver y oír lo que ellos ven y oyen, y no pudieron."
+  ],
+  "contexto": "Este pasaje está justo después del regreso de los setenta y dos discípulos que Jesús había enviado de dos en dos a preparar su llegada a los pueblos (Lucas 10, 1-20). San Lucas es el evangelista que más destaca la acción del Espíritu Santo y la alegría; aquí es el único momento en que dice expresamente que Jesús se llenó de gozo en el Espíritu. Los profetas y reyes de los que habla Jesús son los de Israel, que esperaron durante siglos al Mesías anunciado, como el retoño de Jesé de la primera lectura.",
+  "significado": "En el Adviento la Iglesia nos hace mirar dos cosas a la vez: la promesa y su cumplimiento. Isaías anuncia a un rey lleno del Espíritu de Dios que traerá justicia y una paz tan grande que hasta los animales enemigos vivirán juntos. En el Evangelio vemos a ese rey: es Jesús, lleno del Espíritu Santo, que se alegra y alaba al Padre. Lo que los profetas solo pudieron desear, los discípulos lo tienen delante. Pero Jesús advierte quiénes lo reciben: no los que se creen sabios, sino los sencillos, los que se dejan enseñar. Por eso este tiempo es una invitación a hacernos pequeños, a pedir los dones del Espíritu que enumera Isaías y a no acostumbrarnos a la dicha de conocer a Cristo.",
+  "hoy": [
+   "Da gracias a Dios, en un momento concreto del día, por algo que te ha dejado ver o entender de Él, como hizo Jesús.",
+   "Pide hoy uno de los dones del Espíritu Santo que menciona Isaías (sabiduría, consejo, fortaleza…) para una situación precisa de tu trabajo o tu familia.",
+   "Escucha con atención a alguien sencillo que normalmente no tomas en cuenta: Dios suele hablar por los pequeños."
+  ],
+  "pregunta": "¿Me acerco a Dios con la sencillez de un niño que se deja enseñar, o con la autosuficiencia del que cree que ya lo sabe todo?",
+  "oracion": "Padre, Señor del cielo y de la tierra, te doy gracias porque me has dejado conocer a tu Hijo. Hazme sencillo de corazón para recibir lo que revelas a los pequeños, y lléname del Espíritu que reposó sobre Jesús. Amén.",
+  "sencillo": [
+   "Los discípulos vuelven felices de anunciar a Jesús.",
+   "Jesús se llena de alegría y da gracias al Padre porque se revela a los sencillos.",
+   "Hoy te dice: dichosos tus ojos, porque puedes conocerme."
+  ],
+  "preguntaSencilla": "¿Me acerco a Dios con un corazón sencillo?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 71(72), 1-2. 7-8. 12-13. 17",
+   "respuesta": "En sus días florezca la justicia y la paz abunde eternamente."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Jesús se llena de alegría y alaba al Padre",
+   "resumen": "Hoy no hay parábola: el Evangelio muestra a Jesús que, lleno de gozo en el Espíritu Santo, da gracias al Padre por revelarse a los sencillos, y llama dichosos a sus discípulos por ver lo que los profetas desearon ver.",
+   "ensenanza": "Dios se da a conocer a los que tienen un corazón humilde, y conocer a Cristo es una dicha que no hay que dar por descontada."
+  },
+  "homilia": "Escucha pensando en qué te pide hoy el Señor para ser más sencillo y en qué don del Espíritu Santo necesitas pedir en este Adviento.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Dichosos los ojos que ven lo que ustedes ven.",
+   "cita": "Lucas 10, 23"
+  },
+  "luces": [
+   "Jesús se alegra y alaba al Padre: la oración también es gozo y acción de gracias.",
+   "Dios se revela a los sencillos, no a los autosuficientes.",
+   "Conocer a Cristo es lo que los profetas y reyes desearon y no alcanzaron.",
+   "El retoño de Jesé lleno del Espíritu, anunciado por Isaías, es Jesús."
+  ],
+  "conexion": {
+   "cita": "Mateo 18, 3-4",
+   "idea": "Jesús enseña que si no nos hacemos como niños no entraremos en el Reino de los cielos, y que el más grande es el que se hace pequeño. La sencillez es la puerta para recibir lo que Dios revela."
+  },
+  "ver": [
+   "¿En mi trabajo o en mis estudios me cuesta reconocer que necesito aprender de otros?",
+   "¿Doy gracias a Dios en familia por lo que me ha dado, o solo le pido cosas?",
+   "¿Veo en Barquisimeto y en Venezuela a personas sencillas con una fe grande de las que podría aprender?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a los pequeños y sencillos, y cómo mira el orgullo del que se cree sabio?",
+   "¿Qué virtud está en juego: la humildad, la gratitud, la docilidad al Espíritu Santo?",
+   "¿Me dejo enseñar por Dios, o le pongo condiciones a lo que estoy dispuesto a creer y a cambiar?"
+  ],
+  "actuar": [
+   "Conversión: cada noche de esta semana dar gracias a Dios por tres cosas concretas del día, antes de pedirle nada.",
+   "Apostolado: contarle a alguien, con sencillez, algo que he descubierto de Jesús en el Encuentro o en la Misa."
+  ],
+  "compartir": "Me tocó mucho ver a Jesús alegre, dando gracias al Padre. Yo casi siempre rezo para pedir, y pocas veces para agradecer. Esta semana de Adviento quiero empezar mi oración dando gracias, como un niño que se sabe querido."
+ }
+}

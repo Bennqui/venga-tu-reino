@@ -1,0 +1,95 @@
+{
+ "clave": "martes-de-la-semana-3-de-adviento",
+ "origen": "2026-12-15",
+ "celebracionOrigen": "Martes de la III semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Sofonías 3, 1-2. 9-13",
+   "resumen": "El profeta reprocha a Jerusalén, la ciudad rebelde y orgullosa que no escuchó ni confió en el Señor. Pero Dios promete purificar los labios de los pueblos y dejar en medio de su pueblo un resto humilde y pobre que se refugiará en su nombre y no cometerá maldad."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 33(34), 2-3. 6-7. 17-19. 23",
+   "resumen": "Un canto de quien bendice al Señor en todo momento porque escucha al pobre que lo invoca, lo libra de sus angustias y está cerca de los que tienen el corazón quebrantado."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 21, 28-32",
+   "resumen": "Jesús cuenta la parábola de los dos hijos: uno dice que no va a trabajar a la viña, pero se arrepiente y va; el otro dice que sí, pero no va. Y les advierte a los jefes religiosos que los publicanos y las prostitutas, que creyeron a Juan el Bautista y se convirtieron, les llevan la delantera en el camino del Reino de Dios."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 21, 28-32",
+  "resumen": [
+   "Jesús está en el Templo de Jerusalén, hablando con los sumos sacerdotes y los ancianos del pueblo, que acaban de pedirle cuentas sobre su autoridad. Él les propone una pequeña historia y les pide su opinión: un hombre tenía dos hijos y le dijo al primero que fuera ese día a trabajar en la viña.",
+   "El primer hijo le contestó que no quería ir, pero después se arrepintió y fue. El padre le pidió lo mismo al segundo, y este le respondió enseguida que sí, que iba, pero no fue. Jesús pregunta cuál de los dos hizo la voluntad de su padre, y ellos responden, sin dudar, que el primero.",
+   "Entonces Jesús les aplica la parábola: los publicanos y las prostitutas les llevan la delantera en el camino del Reino de Dios. Juan el Bautista vino a mostrarles el camino de la justicia y ellos no le creyeron, mientras que esos pecadores sí le creyeron. Y ni siquiera al ver la conversión de los demás ellos se arrepintieron para creerle."
+  ],
+  "contexto": "Este pasaje ocurre en los últimos días de Jesús en Jerusalén, después de su entrada en la ciudad y de expulsar a los vendedores del Templo. Justo antes, los sumos sacerdotes y los ancianos le habían preguntado con qué autoridad hacía esas cosas, y Jesús les respondió con otra pregunta sobre el bautismo de Juan, que no quisieron contestar (Mateo 21, 23-27). La parábola de los dos hijos es la primera de tres que dirige a esos dirigentes. Los publicanos cobraban impuestos para los romanos y eran considerados traidores y pecadores públicos; por eso la comparación de Jesús resultaba tan fuerte.",
+  "significado": "La parábola nos muestra que a Dios no le bastan las palabras bonitas: lo que cuenta es hacer de verdad su voluntad. El segundo hijo dice que sí con facilidad, pero su sí se queda vacío; el primero empieza mal, pero se arrepiente y obedece. Sofonías anuncia lo mismo desde otro ángulo: la ciudad orgullosa no escuchó a Dios, y el Señor se queda con un resto humilde y pobre que confía en Él. Ese resto lo forman los que reconocen su pecado y se dejan transformar, como los publicanos que creyeron a Juan. En este tiempo de Adviento, el Señor nos dice que nunca es tarde para cambiar el no por un sí. La conversión no es solo para los grandes pecadores: también el que va a misa y reza puede tener un sí de labios que no llega a la vida. Prepararnos para la Navidad es dejar que nuestras obras coincidan con lo que decimos.",
+  "hoy": [
+   "Revisa una promesa que le hiciste a Dios o a alguien de tu familia y no has cumplido, y da hoy un paso concreto para cumplirla.",
+   "Busca un rato de silencio para hacer examen de conciencia y, si puedes, acércate a la confesión antes de Navidad.",
+   "Evita juzgar a quien tiene fama de pecador: pide por esa persona y piensa que tal vez te lleva la delantera en el camino hacia Dios."
+  ],
+  "pregunta": "¿En qué parte de mi vida le digo a Dios que sí con la boca, pero después no voy a la viña?",
+  "oracion": "Señor Jesús, perdóname por las veces en que te dije que sí y no cumplí. Dame un corazón humilde, que se arrepienta de verdad y haga tu voluntad con obras. Que en este Adviento mi vida entera sea un sí sincero a tu Padre. Amén.",
+  "sencillo": [
+   "Un padre pide a sus dos hijos que vayan a trabajar a su viña.",
+   "El primero dice que no, pero después se arrepiente y va; el segundo dice que sí, pero no va.",
+   "Jesús enseña que lo que cuenta es hacer la voluntad de Dios."
+  ],
+  "preguntaSencilla": "¿Cumplo lo que le prometo a Dios?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 33(34), 2-3. 6-7. 17-19. 23",
+   "respuesta": "El afligido invocó al Señor, y él lo escuchó."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Parábola",
+   "titulo": "Los dos hijos",
+   "resumen": "Un padre pide a sus dos hijos que vayan a trabajar a su viña. El primero dice que no, pero luego se arrepiente y va; el segundo dice que sí, pero no va. Jesús pregunta cuál hizo la voluntad del padre y aplica la historia a los jefes religiosos que no creyeron a Juan el Bautista.",
+   "ensenanza": "Dios no se fija en las promesas que no se cumplen, sino en el corazón que se convierte y obedece; siempre hay tiempo para arrepentirse y empezar a trabajar en su viña."
+  },
+  "homilia": "Escucha pensando en qué sí le has dado a Dios que todavía no se ha convertido en obras, y qué paso concreto puedes dar antes de Navidad.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Hijo, ve hoy a trabajar en la viña.",
+   "cita": "Mateo 21, 28"
+  },
+  "luces": [
+   "Dios no quiere palabras bonitas, sino una vida que haga su voluntad.",
+   "El arrepentimiento puede convertir un no en un sí: nunca es tarde para ir a la viña.",
+   "Los que se reconocen pecadores y se convierten le llevan la delantera a los que se creen buenos.",
+   "El Señor busca un pueblo humilde y pobre que confíe en Él, como anuncia Sofonías."
+  ],
+  "conexion": {
+   "cita": "Lucas 15, 17-20",
+   "idea": "El hijo pródigo, como el primer hijo de la parábola, se había ido lejos, pero recapacita, se levanta y vuelve a su padre. Dios siempre espera el regreso del que se arrepiente y sale a su encuentro."
+  },
+  "ver": [
+   "En mi trabajo y en mi casa, ¿hay compromisos que acepté con un sí rápido y que después dejé de lado?",
+   "¿Cómo miro a las personas de mi barrio, de mi familia o de Barquisimeto que tienen fama de alejadas de Dios o de pecadoras?",
+   "En medio de las dificultades que vivimos en Venezuela, ¿mi fe se nota en obras concretas o se queda en palabras?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús al que dice que sí y no cumple, y al que se equivoca pero se arrepiente?",
+   "¿Qué virtudes están en juego aquí: la humildad, la sinceridad, la obediencia, la coherencia de vida?",
+   "¿Me parezco más al primer hijo o al segundo? ¿Hay algo de lo que me tenga que arrepentir hoy?"
+  ],
+  "actuar": [
+   "Conversión: elegir un compromiso que dejé pendiente (con Dios, mi familia o mi trabajo) y cumplirlo esta semana, antes de que empiecen las Misas de aguinaldo.",
+   "Apostolado: acercarme con cariño, sin juzgar, a alguien que se ha alejado de la Iglesia e invitarlo a la Misa de Navidad.",
+   "Hacer cada noche un breve examen de conciencia preguntándome si mis obras del día coincidieron con lo que le prometí a Dios."
+  ],
+  "compartir": "Me vi reflejado en el segundo hijo, porque a veces le digo a Dios que sí en la oración y después, en el día a día, no cumplo. Me consuela saber que el primero se equivocó y aun así pudo arrepentirse. Mi propósito es cumplir esta semana algo que le prometí al Señor hace tiempo."
+ }
+}

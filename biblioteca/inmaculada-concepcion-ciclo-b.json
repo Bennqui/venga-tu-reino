@@ -1,0 +1,100 @@
+{
+ "clave": "inmaculada-concepcion-ciclo-b",
+ "origen": "2026-12-08",
+ "celebracionOrigen": "La Inmaculada Concepción de la Santísima Virgen María",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Génesis 3, 9-15. 20",
+   "resumen": "Después del pecado, Dios busca a Adán, que se esconde, y escucha cómo el hombre culpa a la mujer y la mujer a la serpiente. Dios anuncia entonces que pondrá enemistad entre la serpiente y la mujer, entre su descendencia y la de ella, y que esa descendencia le aplastará la cabeza: es el primer anuncio de la salvación."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 97(98), 1. 2-3ab. 3c-4",
+   "resumen": "Un canto de alegría porque el Señor ha hecho maravillas: ha dado a conocer su salvación y se ha acordado de su amor y su fidelidad, y toda la tierra lo ha visto."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Efesios 1, 3-6. 11-12",
+   "resumen": "San Pablo bendice a Dios porque nos eligió en Cristo antes de crear el mundo para que fuéramos santos e irreprochables ante Él por el amor, y nos destinó a ser sus hijos para alabanza de su gloria."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 26-38",
+   "resumen": "El ángel Gabriel es enviado a Nazaret, a una virgen llamada María, la saluda como llena de gracia y le anuncia que concebirá por obra del Espíritu Santo al Hijo del Altísimo. María pregunta cómo será eso, escucha que para Dios nada es imposible y responde con un sí total a la voluntad de Dios."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 26-38",
+  "resumen": [
+   "Dios envía al ángel Gabriel a Nazaret, un pueblo pequeño de Galilea, a una joven virgen llamada María, comprometida con José, de la familia de David. El ángel entra donde ella está y la saluda: «Alégrate, llena de gracia, el Señor está contigo». María se turba y se pregunta qué significa ese saludo.",
+   "Gabriel la tranquiliza: no debe tener miedo, porque ha hallado gracia ante Dios. Concebirá y dará a luz un hijo al que pondrá por nombre Jesús; será grande, se llamará Hijo del Altísimo y su Reino no tendrá fin. María pregunta con sencillez cómo será eso, si ella no conoce varón, y el ángel le explica que el Espíritu Santo vendrá sobre ella y la cubrirá con su sombra.",
+   "Como señal, el ángel le cuenta que su pariente Isabel, a quien llamaban estéril, ya está en el sexto mes de embarazo, porque para Dios nada es imposible. Entonces María da su respuesta: se declara la esclava del Señor y pide que se cumpla en ella lo que el ángel ha dicho. Y el ángel se retira."
+  ],
+  "contexto": "Nazaret era una aldea pequeña y poco conocida de Galilea, al norte de Israel. El saludo del ángel, que traducimos como llena de gracia, indica en el texto original griego a alguien que ha sido colmada de la gracia de Dios de forma permanente. La Iglesia lee este Evangelio en la solemnidad de hoy porque en esas palabras ve a María preparada por Dios, desde el primer instante de su existencia, para ser la Madre de su Hijo. Hoy no celebramos la concepción de Jesús, sino la de María en el seno de su madre, santa Ana, preservada de toda mancha de pecado original.",
+  "significado": "La primera lectura nos muestra el drama del pecado: Adán y Eva se esconden de Dios y se culpan uno al otro. Pero Dios no abandona al hombre y promete que la descendencia de la mujer vencerá a la serpiente. En María empieza a cumplirse esa promesa: ella es la nueva Eva, la mujer que, en lugar de esconderse, dice sí. Dios la preservó del pecado original desde su concepción, en atención a los méritos de Cristo, su Hijo y Salvador. San Pablo nos recuerda que también nosotros fuimos elegidos en Cristo antes de la creación del mundo para ser santos e irreprochables por el amor: lo que en María se realizó desde el principio, en nosotros se realiza por el Bautismo y la lucha de cada día. En pleno Adviento, María Inmaculada nos enseña a preparar el corazón para recibir a Jesús.",
+  "hoy": [
+   "Participa hoy en la Misa de la solemnidad y reza con calma el Ave María, saboreando cada palabra del saludo del ángel.",
+   "Ante una decisión o tarea difícil de hoy, repite como María: hágase en mí según tu palabra, y entrégasela a Dios.",
+   "Busca un momento para confesarte en este Adviento, para que el Señor limpie tu corazón como preparó el de María."
+  ],
+  "pregunta": "¿En qué parte de mi vida me escondo de Dios como Adán, en lugar de responderle con confianza como María?",
+  "oracion": "Virgen María, llena de gracia, Madre inmaculada, enséñame a decirle sí a Dios como tú, sin miedo y con todo el corazón. Ayúdame a apartarme del pecado y a preparar mi alma para recibir a Jesús en esta Navidad. Amén.",
+  "sencillo": [
+   "El ángel Gabriel visita a María y la saluda: «Llena de gracia, el Señor está contigo».",
+   "Le anuncia que será la madre de Jesús, el Hijo de Dios.",
+   "María responde con confianza: «Hágase en mí según tu palabra»."
+  ],
+  "preguntaSencilla": "¿Le digo sí a Dios como María?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 97(98), 1. 2-3ab. 3c-4",
+   "respuesta": "Canten al Señor un cántico nuevo, porque ha hecho maravillas."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "La Anunciación: el ángel Gabriel y María",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta el encuentro del ángel Gabriel con María en Nazaret. El ángel la saluda como llena de gracia, le anuncia que será la Madre del Hijo de Dios por obra del Espíritu Santo, y ella acepta con fe.",
+   "ensenanza": "Dios preparó a María con su gracia desde el primer instante, y ella respondió con libertad y confianza: también a nosotros Dios nos llena de su gracia y espera nuestro sí."
+  },
+  "homilia": "Escucha pensando en cómo Dios preparó a María para Jesús y qué necesita preparar Él en tu corazón en este Adviento.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Yo soy la esclava del Señor; cúmplase en mí lo que me has dicho.",
+   "cita": "Lucas 1, 38"
+  },
+  "luces": [
+   "Dios preparó a María desde su concepción, libre de todo pecado, para ser la Madre de Jesús.",
+   "María es la nueva Eva: donde Eva se escondió, ella respondió con un sí.",
+   "Para Dios nada es imposible, ni siquiera en mis situaciones más difíciles.",
+   "También yo fui elegido en Cristo para ser santo por el amor."
+  ],
+  "conexion": {
+   "cita": "Lucas 1, 46-49",
+   "idea": "En el Magníficat, María proclama que el Poderoso ha hecho en ella grandes cosas. Ella no se atribuye nada: reconoce que todo es obra de la gracia de Dios, como canta el salmo de hoy."
+  },
+  "ver": [
+   "¿Cómo respondo cuando Dios me pide algo que no entiendo del todo: con miedo, con excusas o con confianza?",
+   "En mi familia y en mi trabajo, ¿culpo a otros de mis errores, como Adán y Eva, o los reconozco con humildad?",
+   "¿Qué lugar ocupa la Virgen María en mi vida y en la devoción de la gente de Barquisimeto y de Venezuela?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a su Madre, y qué quiere enseñarme a través de ella?",
+   "¿Qué virtudes están en juego aquí: la fe, la humildad, la pureza de corazón, la disponibilidad?",
+   "¿Mi vida es un sí a Dios o un sí, pero con condiciones?"
+  ],
+  "actuar": [
+   "Conversión: identificar un pecado o costumbre que me aparta de Dios y llevarlo a la confesión antes de Navidad.",
+   "Apostolado: rezar un misterio del Rosario con mi familia o con un amigo esta semana y contarles por qué celebramos a la Inmaculada.",
+   "Rezar cada mañana un Ave María pidiendo a la Virgen que me ayude a decir sí a lo que Dios me pida ese día."
+  ],
+  "compartir": "Me impresionó que María no entendía todo, pero aun así se fió de Dios. Yo a veces quiero tener todo claro antes de decir que sí. Hoy le pido a la Virgen que me enseñe a confiar como ella."
+ }
+}

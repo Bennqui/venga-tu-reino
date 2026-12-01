@@ -1,0 +1,101 @@
+{
+ "clave": "san-esteban-protomartir-ciclo-b",
+ "origen": "2026-12-26",
+ "celebracionOrigen": "San Esteban, protomártir",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hechos 6, 8-10; 7, 54-59",
+   "resumen": "Esteban, lleno de gracia y de poder, hace prodigios en el pueblo, y los que discuten con él no pueden resistir la sabiduría y el Espíritu con que habla. Cuando proclama que ve el cielo abierto y a Jesús de pie a la derecha de Dios, lo sacan de la ciudad y lo apedrean, mientras él entrega su espíritu al Señor; los testigos dejan sus mantos a los pies de un joven llamado Saulo."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 30(31), 3cd-4. 6 y 8ab. 16bc-17",
+   "resumen": "El salmista se refugia en Dios como en una roca y una fortaleza, pone su vida en sus manos y le pide que lo libre de sus enemigos y haga brillar su rostro sobre él. Son las palabras que Jesús rezó en la cruz y que Esteban repite al morir."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 10, 17-22",
+   "resumen": "Jesús advierte a sus discípulos que serán llevados a tribunales y perseguidos por su causa, pero que no deben preocuparse por lo que han de decir, porque el Espíritu de su Padre hablará por ellos. Aunque los odien por su nombre, el que persevere hasta el fin se salvará."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 10, 17-22",
+  "resumen": [
+   "Jesús está enviando a los Doce a anunciar el Reino y no les esconde lo que les espera. Les pide que tengan cuidado con la gente, porque los entregarán a los tribunales, los azotarán en las sinagogas y los llevarán ante gobernadores y reyes por causa de Él. Pero eso mismo será una ocasión para dar testimonio de Cristo ante ellos y ante los paganos.",
+   "Cuando los entreguen, les dice, no tienen que angustiarse pensando cómo o qué van a decir, porque en ese momento se les dará lo que han de hablar. No serán ellos los que hablen, sino el Espíritu de su Padre, que hablará por medio de ellos.",
+   "Jesús anuncia también que la división llegará hasta dentro de las familias: un hermano entregará a su hermano, un padre a su hijo, y los hijos se levantarán contra sus padres. Todos los odiarán por causa de su nombre. Pero termina con una promesa firme: el que persevere hasta el final se salvará."
+  ],
+  "contexto": "Este pasaje pertenece al llamado discurso misionero del capítulo 10 de Mateo, en el que Jesús elige a los Doce apóstoles y los envía a predicar. La primera lectura muestra que su advertencia se cumplió muy pronto: Esteban, uno de los siete hombres que los apóstoles eligieron para el servicio de las mesas y de los pobres (Hechos 6, 1-6), fue llevado ante el Sanedrín, el tribunal supremo judío de Jerusalén, y habló con una sabiduría que sus adversarios no podían resistir, tal como Jesús había prometido. Su nombre, Esteban, viene del griego y significa «corona».",
+  "significado": "Ayer celebramos el nacimiento de Jesús en Belén, y hoy la Iglesia celebra el nacimiento al cielo del primer mártir, porque el Niño del pesebre es el mismo Señor por quien se da la vida. Puede parecer extraño pasar del gozo de la Navidad a una lapidación, pero la liturgia nos enseña que el amor de Dios que se hizo pequeño pide de nosotros una respuesta de amor total. En Esteban se cumple lo que Jesús anuncia en el Evangelio: lo llevan ante un tribunal y el Espíritu Santo habla por él con una sabiduría que nadie puede rebatir. Al morir, Esteban repite las palabras de Jesús en la cruz: entrega su espíritu, como en el salmo, y perdona a quienes lo matan. Su muerte no fue una derrota, porque a sus pies estaba Saulo, el futuro apóstol Pablo. Hoy se nos invita a mirar al Niño de Belén y a decirle que también nosotros queremos serle fieles hasta el final, aunque cueste.",
+  "hoy": [
+   "Reza hoy por alguien que te haya ofendido o te haya hecho daño, pidiendo a Dios que no le tome en cuenta ese pecado, como hizo Esteban.",
+   "Reza por los cristianos que hoy son perseguidos en el mundo por su fe, y busca alguna noticia sobre ellos para conocer su situación.",
+   "En las reuniones familiares de estos días, no escondas tu fe: bendice la mesa, invita a rezar o cuenta con naturalidad lo que vives en la Iglesia."
+  ],
+  "pregunta": "¿Hay alguien a quien todavía no he perdonado y a quien necesito poner hoy en las manos de Dios, como Esteban perdonó a quienes lo apedreaban?",
+  "oracion": "Señor Jesús, tú que naciste por amor a nosotros, dame la valentía de Esteban para dar testimonio de ti sin miedo. Lléname de tu Espíritu Santo para saber qué decir y para perdonar a quienes me hieren. Recibe mi vida en tus manos y ayúdame a perseverar hasta el final. Amén.",
+  "sencillo": [
+   "Jesús avisa a sus discípulos que sufrirán persecución por seguirlo.",
+   "Les promete que el Espíritu Santo les dará las palabras en ese momento.",
+   "Quien sea fiel hasta el final se salvará."
+  ],
+  "preguntaSencilla": "¿Doy testimonio de Jesús aunque me cueste?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 30(31), 3cd-4. 6 y 8ab. 16bc-17",
+   "respuesta": "A tus manos, Señor, encomiendo mi espíritu."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "Jesús anuncia la persecución de sus discípulos",
+   "resumen": "Hoy no hay parábola: Jesús advierte a los apóstoles que serán perseguidos, llevados a tribunales y odiados por su causa, pero les promete que el Espíritu de su Padre hablará por ellos y que quien persevere hasta el fin se salvará.",
+   "ensenanza": "Seguir a Jesús puede costar, pero nunca estamos solos: el Espíritu Santo nos sostiene y nos da las palabras cuando tenemos que dar testimonio."
+  },
+  "homilia": "Escucha pensando en dónde te cuesta más dar testimonio de tu fe y en a quién necesitas perdonar, como Esteban.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "El que persevere hasta el fin, se salvará.",
+   "cita": "Mateo 10, 22"
+  },
+  "luces": [
+   "El Niño de Belén merece que le entreguemos la vida entera.",
+   "En la prueba, el Espíritu Santo habla por nosotros.",
+   "Esteban murió como Jesús: confiando en el Padre y perdonando.",
+   "La sangre de un mártir es semilla: de la muerte de Esteban salió el apóstol Pablo."
+  ],
+  "conexion": {
+   "cita": "Lucas 23, 34. 46",
+   "idea": "En la cruz, Jesús pidió al Padre que perdonara a quienes lo crucificaban y puso su espíritu en sus manos. Esteban, al morir, repite esas mismas dos oraciones: el discípulo se parece al Maestro."
+  },
+  "voz": {
+   "autor": "Benedicto XVI",
+   "texto": "Fue lapidado a las puertas de la ciudad y murió, como Jesús, invocando el perdón para sus asesinos",
+   "obra": "Ángelus del 26 de diciembre de 2007",
+   "url": "https://www.ewtn.com/es/catolicismo/biblioteca/angelus-del-26-de-diciembre-18498"
+  },
+  "ver": [
+   "¿En mi trabajo o con mis amigos me da vergüenza que sepan que soy católico y que estoy entrando al Regnum Christi?",
+   "¿Hay en mi familia heridas o rencores que salen a flote en estas fiestas de Navidad?",
+   "¿Qué cristianos conozco, en Barquisimeto o en otras partes de Venezuela, que sufren burlas, rechazo o dificultades por vivir su fe?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a Esteban, que le es fiel hasta dar la vida y perdonar a sus verdugos?",
+   "¿Qué virtudes están en juego: la fortaleza, la fidelidad, la caridad que perdona?",
+   "¿Confío en que el Espíritu Santo me dará las palabras cuando tenga que hablar de Dios, o me callo por miedo?"
+  ],
+  "actuar": [
+   "Conversión: hacer hoy un acto concreto de perdón, rezando por quien me ha hecho daño y, si es posible, dando un paso hacia la reconciliación.",
+   "Apostolado: en una reunión de estos días navideños, proponer bendecir la mesa o rezar juntos, sin miedo al qué dirán.",
+   "Rezar esta semana un misterio del Rosario por los cristianos perseguidos en el mundo."
+  ],
+  "compartir": "Me impresionó que Esteban, mientras lo apedreaban, pidiera perdón para los que lo mataban. A mí me cuesta perdonar cosas mucho más pequeñas. En esta Navidad quiero rezar por una persona con la que tengo un rencor guardado."
+ }
+}

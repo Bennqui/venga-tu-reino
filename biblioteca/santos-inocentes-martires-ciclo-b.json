@@ -1,0 +1,94 @@
+{
+ "clave": "santos-inocentes-martires-ciclo-b",
+ "origen": "2026-12-28",
+ "celebracionOrigen": "Los Santos Inocentes, mártires",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 1, 5–2, 2",
+   "resumen": "San Juan anuncia que Dios es luz y que caminar en la luz nos une a Él y a los hermanos, mientras la sangre de Jesús nos limpia de todo pecado. Si decimos que no tenemos pecado nos engañamos; pero si confesamos nuestros pecados, Dios es fiel y nos perdona, porque Jesucristo, el Justo, es nuestro abogado ante el Padre."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 123(124), 2-3. 4-5. 7b-8",
+   "resumen": "Israel da gracias porque el Señor estuvo de su lado cuando los enemigos se alzaron contra él: escapó como un pájaro de la trampa del cazador. Nuestro auxilio es el nombre del Señor, que hizo el cielo y la tierra."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 2, 13-18",
+   "resumen": "Un ángel avisa en sueños a José que huya a Egipto con el Niño y su Madre, porque Herodes busca al Niño para matarlo. Herodes, furioso al verse burlado por los magos, manda matar a todos los niños de Belén menores de dos años, y se cumple la palabra de Jeremías sobre Raquel que llora a sus hijos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 2, 13-18",
+  "resumen": [
+   "Después de que los magos se marchan, un ángel del Señor se aparece en sueños a José y le dice que se levante, tome al Niño y a su Madre y huya a Egipto, porque Herodes va a buscar al Niño para matarlo. José obedece enseguida: se levanta de noche y parte con ellos hacia Egipto, donde se quedan hasta la muerte de Herodes.",
+   "Así se cumple lo que el Señor había dicho por medio del profeta Oseas: «De Egipto llamé a mi hijo». Jesús, como el antiguo pueblo de Israel, pasa por Egipto antes de volver a la tierra prometida.",
+   "Herodes, al darse cuenta de que los magos lo habían burlado, se enfurece y manda matar a todos los niños de Belén y de sus alrededores de dos años para abajo, según el tiempo que había averiguado por los magos. Entonces se cumple lo dicho por el profeta Jeremías: en Ramá se oye un llanto grande, es Raquel que llora a sus hijos y no quiere consolarse, porque ya no existen."
+  ],
+  "contexto": "Herodes el Grande gobernó Judea como rey aliado de Roma desde el año 37 hasta el 4 antes de nuestra era. Fue un gran constructor, pero también un hombre muy desconfiado y cruel, que llegó a mandar matar a miembros de su propia familia por miedo a perder el trono. Belén era entonces un pueblo pequeño, por lo que los niños asesinados debieron de ser pocos, aunque la tradición los ha recordado siempre como un grupo de mártires. Raquel, esposa de Jacob, estaba enterrada según la tradición cerca de Belén, y Jeremías la presenta llorando por sus hijos llevados al destierro.",
+  "significado": "En medio de la alegría de la Navidad, la Iglesia recuerda a los niños de Belén que murieron en lugar de Jesús. Ellos no podían hablar ni dar testimonio con palabras, pero lo dieron con su vida, y por eso la Iglesia los venera como mártires desde hace muchos siglos. El Niño Dios entra en un mundo donde hay violencia, miedo y poder mal usado, y no lo esquiva: comparte desde el principio la suerte de los pobres y de los perseguidos, y se hace refugiado en Egipto. La primera lectura nos recuerda que Dios es luz y que en Él no hay tiniebla, y el salmo canta que escapamos como un pájaro de la trampa del cazador. José nos enseña a escuchar a Dios y a obedecer sin demora para proteger la vida. Hoy pedimos por todos los niños que sufren, por los que no llegan a nacer y por las familias que tienen que huir de su tierra.",
+  "hoy": [
+   "Reza hoy de manera especial por los niños que sufren: los que no llegan a nacer, los que pasan hambre, los maltratados y los que tienen que emigrar con sus familias.",
+   "Haz un gesto concreto por algún niño cercano: dedícale tiempo, ayúdalo con sus tareas o colabora con alguna obra de la Iglesia que atienda a la infancia.",
+   "Como José, cuando sientas en la oración que Dios te pide algo para proteger a tu familia, no lo dejes para después: hazlo hoy."
+  ],
+  "pregunta": "¿Qué estoy haciendo yo, con mis palabras y mis obras, para proteger y defender la vida de los más pequeños e indefensos que tengo cerca?",
+  "oracion": "Señor Jesús, que siendo niño fuiste perseguido y tuviste que huir a Egipto, protege a todos los niños del mundo, especialmente a los que sufren violencia, abandono o hambre. Por intercesión de los Santos Inocentes, dame un corazón valiente como el de san José para cuidar la vida. Amén.",
+  "sencillo": [
+   "Un ángel avisa a José en sueños que huya a Egipto con María y el Niño.",
+   "El rey Herodes, por celos, manda matar a los niños de Belén.",
+   "José obedece y protege a Jesús."
+  ],
+  "preguntaSencilla": "¿Cómo puedo proteger a los más débiles a mi alrededor?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 123(124), 2-3. 4-5. 7b-8",
+   "respuesta": "Hemos salvado la vida, como un pájaro de la trampa del cazador."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La huida a Egipto y la matanza de los inocentes",
+   "resumen": "Hoy no hay parábola: José, avisado por un ángel, huye a Egipto con el Niño y María, mientras Herodes manda matar a los niños de Belén menores de dos años.",
+   "ensenanza": "Dios cuida de su Hijo por medio de la obediencia de José, y los niños que mueren por Jesús son los primeros que dan la vida por Él."
+  },
+  "homilia": "Escucha pensando en los niños que hoy sufren en Venezuela y en el mundo, y en qué puedes hacer tú para protegerlos.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Levántate, toma al niño y a su madre y huye a Egipto.",
+   "cita": "Mateo 2, 13"
+  },
+  "luces": [
+   "Jesús comparte desde niño la suerte de los perseguidos y de los refugiados.",
+   "José escucha a Dios y obedece enseguida, aunque sea de noche y sin entenderlo todo.",
+   "Los Santos Inocentes dan testimonio de Cristo sin palabras, con su vida.",
+   "Toda vida, sobre todo la más pequeña, tiene un valor inmenso ante Dios."
+  ],
+  "conexion": {
+   "cita": "Jeremías 31, 15-17",
+   "idea": "El llanto de Raquel que cita Mateo termina en Jeremías con una promesa: Dios le dice que deje de llorar, porque sus hijos volverán. Ni el dolor más grande tiene la última palabra."
+  },
+  "ver": [
+   "¿Conozco niños de mi familia, de mi barrio o de Barquisimeto que estén pasando necesidad, soledad o maltrato?",
+   "¿Cuántas familias venezolanas conozco que, como la Sagrada Familia, tuvieron que salir de su tierra para proteger a sus hijos?",
+   "¿Hay en mi vida algún Herodes interior, algún miedo o ambición, que me lleva a pasar por encima de los demás?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús, que fue niño refugiado, a los niños y a las familias que hoy sufren?",
+   "¿Qué virtud me falta más para defender la vida: la valentía, la caridad o la prontitud de José para obedecer?",
+   "¿Escucho a Dios en la oración y actúo cuando me pide algo, o lo dejo siempre para después?"
+  ],
+  "actuar": [
+   "Conversión: rezar cada noche de esta Octava un Avemaría por los niños que sufren, especialmente por los no nacidos.",
+   "Apostolado: hacer algo concreto por un niño o una familia necesitada de mi entorno antes de que termine la semana."
+  ],
+  "compartir": "Me impresiona que Jesús, recién nacido, ya tuviera que huir como tantos venezolanos que han tenido que irse del país. Me pregunto si yo soy como José, que se levanta y actúa enseguida cuando Dios le habla, o si lo dejo para mañana. Quiero cuidar más a los niños que tengo cerca."
+ }
+}

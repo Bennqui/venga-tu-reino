@@ -10,6 +10,9 @@
    node tareas/dias.js linea                              rehace dias/linea.json (línea del tiempo y estado); escribir, completar y hoy ya lo hacen solos
    node tareas/dias.js catecismo FECHA                    qué números del Catecismo tocan esa fecha (plan «el Catecismo en un año»)
    node tareas/dias.js hoy       AAAA-MM-DD               copia dias/AAAA-MM-DD.js a hoy.js (solo si es válido)
+   node tareas/dias.js reciclar  FECHA                    si ese día litúrgico ya está en la biblioteca, deja en /tmp/FECHA-base.json lo reutilizable
+   node tareas/dias.js clave     FECHA                    clave del día litúrgico en la biblioteca
+   node tareas/dias.js biblioteca                         rehace la biblioteca con todos los días guardados (escribir y completar ya la actualizan)
 
    En estado, faltan y hoy, AAAA-MM-DD es siempre la fecha de HOY en Venezuela (America/Caracas). */
 'use strict';
@@ -307,13 +310,14 @@ function guardar(fecha, H) {
   fs.mkdirSync(DIAS, { recursive: true });
   fs.writeFileSync(rutaDia(fecha), codigo);
   linea();
+  try { const k = require('./biblioteca').guardar(H); if (k) console.log('  biblioteca: ' + k); } catch (e) { console.log('  (biblioteca no actualizada: ' + e.message + ')'); }
   console.log('OK dias/' + fecha + '.js · ' + H.titulo + ' · ' + H.evangelio.cita + ' · persona: ' + H.conoce.persona.nombre + ' · hecho: ' + H.conoce.hecho.nombre + (H.catecismo ? ' · Catecismo ' + H.catecismo.desde + '–' + H.catecismo.hasta : ''));
 }
 
 const [, , cmd, a, b] = process.argv;
 function uso(msg) {
   if (msg) console.error(msg);
-  console.error('Uso: node tareas/dias.js estado|faltan|hoy AAAA-MM-DD [n] · escribir|completar FECHA archivo.json · validar dias/FECHA.js · temas · linea · catecismo FECHA');
+  console.error('Uso: node tareas/dias.js estado|faltan|hoy AAAA-MM-DD [n] · escribir|completar FECHA archivo.json · validar dias/FECHA.js · temas · linea · catecismo FECHA · reciclar|clave FECHA · biblioteca');
   process.exit(2);
 }
 
@@ -325,6 +329,27 @@ if (cmd === 'validar') {
   if (E.length) { console.log('NO VÁLIDO ' + nombre + ':\n- ' + E.join('\n- ')); process.exit(1); }
   const H = evaluar(fs.readFileSync(archivo, 'utf8')).HOY;
   console.log('OK ' + nombre + ' · ' + H.titulo + ' · ' + H.evangelio.cita + ' · persona: ' + H.conoce.persona.nombre + ' · hecho: ' + H.conoce.hecho.nombre);
+} else if (cmd === 'clave') {
+  if (!esFecha(a)) uso('Uso: node tareas/dias.js clave FECHA');
+  console.log(require('./biblioteca').clave(a));
+} else if (cmd === 'biblioteca') {
+  const B = require('./biblioteca'), F = fs.readdirSync(DIAS).filter(x => /^\d{4}-\d{2}-\d{2}\.js$/.test(x)).sort();
+  let n = 0; const vistas = new Set();
+  for (const x of F) { const f = x.slice(0, 10); if (validar(rutaDia(f), f).length) continue; const H = evaluar(fs.readFileSync(rutaDia(f), 'utf8')).HOY; vistas.add(B.guardar(H)); n++; }
+  console.log('Biblioteca al día: ' + n + ' días archivados en ' + vistas.size + ' días litúrgicos (carpeta biblioteca/)');
+} else if (cmd === 'reciclar') {
+  if (!esFecha(a)) uso('Uso: node tareas/dias.js reciclar FECHA');
+  const R = require('./biblioteca').recuperar(a, catPlan(a));
+  if (!R.base) { console.log('NUEVO ' + a + ' (' + R.clave + '): no está en la biblioteca; prepara el día completo y usa «escribir»'); }
+  else {
+    const out = '/tmp/' + a + '-base.json'; fs.writeFileSync(out, JSON.stringify(R.base, null, 1));
+    console.log('RECICLADO ' + a + ' (' + R.clave + ') desde ' + R.origen + ' («' + R.celebracionOrigen + '») → ' + out + '\n' +
+      '  Ya trae: lecturas, evangelio (con comentario y versión sencilla), salmo, relato, homilía, preces y Encuentro' + (R.base.catecismo ? ', y el Catecismo del día' : '') + '.\n' +
+      '  1. Confirma en una fuente católica que la cita del Evangelio de ' + a + ' sigue siendo ' + R.base.evangelio.cita + ' (una fiesta o un santo con lecturas propias puede cambiarla). Si cambió, no recicles: prepara el día completo.\n' +
+      '  2. Agrega lo propio de este año: titulo, fuente, misa.celebracion, misa.rango, misa.color, misa.aviso (si aplica), santo' + (R.base.catecismo ? '' : ', catecismo') + ' y conoce (persona y hecho NUEVOS: no se reciclan).\n' +
+      '  3. Revisa que la homilía, el Encuentro y el comentario no mencionen fechas, santos ni hechos propios de ' + R.origen.slice(0, 4) + '; corrige lo que haga falta.\n' +
+      '  4. Guarda el día completo con «escribir».');
+  }
 } else if (cmd === 'escribir') {
   if (!esFecha(a) || !b) uso('Uso: node tareas/dias.js escribir FECHA archivo.json');
   const H = leerJSON(b);

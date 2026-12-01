@@ -1,0 +1,95 @@
+{
+ "clave": "adviento-12-17",
+ "origen": "2026-12-17",
+ "celebracionOrigen": "17 de diciembre (Feria de Adviento)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Génesis 49, 2. 8-10",
+   "resumen": "Jacob, ya anciano, reúne a sus hijos para bendecirlos. A Judá le anuncia que sus hermanos lo alabarán, lo compara con un cachorro de león y le promete que el cetro no se apartará de su descendencia hasta que llegue aquel a quien obedecerán los pueblos."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 71(72), 1-2. 3-4ab. 7-8. 17",
+   "resumen": "El salmo pide a Dios que dé al rey su justicia para que defienda a los pobres, que en sus días florezcan la justicia y la paz, que su dominio llegue de mar a mar y que su nombre sea bendito para siempre."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 1, 1-17",
+   "resumen": "San Mateo abre su Evangelio con la genealogía de Jesucristo, hijo de David e hijo de Abraham: una lista de generaciones que va de Abraham a David, de David al destierro en Babilonia y del destierro hasta José, el esposo de María, de la que nació Jesús."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 1, 1-17",
+  "resumen": [
+   "San Mateo comienza su Evangelio presentando a Jesús como hijo de David e hijo de Abraham. Antes de contar su nacimiento, quiere dejar claro de dónde viene: Jesús pertenece a un pueblo concreto y a una historia larga, marcada por las promesas de Dios.",
+   "Luego desfila una lista de nombres, de padres a hijos: los patriarcas Abraham, Isaac y Jacob; Judá y sus descendientes; el rey David y los reyes que vinieron después; y, tras el destierro en Babilonia, personas casi desconocidas. Entre ellos aparecen también algunas mujeres: Tamar, Rajab, Rut y la que había sido mujer de Urías.",
+   "Al final, la cadena no termina con la frase de siempre. Mateo dice que Jacob fue padre de José, el esposo de María, de la cual nació Jesús, llamado Cristo. Y resume todo en tres grupos de catorce generaciones: de Abraham a David, de David al destierro y del destierro a Cristo."
+  ],
+  "contexto": "Para un judío del siglo I, la genealogía era una manera de decir quién era una persona y qué derechos tenía. Mateo escribe sobre todo para cristianos de origen judío y quiere mostrar que Jesús es el heredero de las promesas hechas a Abraham y al rey David. La división en tres grupos de catorce es un esquema pensado para la memoria; muchos estudiosos señalan que, en hebreo, las letras del nombre de David suman catorce. Llama la atención que mencione mujeres, algo poco habitual en estas listas, y que varias de ellas fueran extranjeras o tuvieran historias difíciles.",
+  "significado": "Desde hoy la Iglesia entra en la última semana del Adviento, con lecturas propias para cada día hasta Nochebuena. La primera lectura anuncia que el cetro no se apartaría de Judá, y el Evangelio muestra que Jesús nace precisamente de esa tribu y de la casa de David. El salmo pide un rey justo que defienda a los pobres: ese rey es Cristo. La genealogía enseña que Dios cumple sus promesas a lo largo de siglos, con paciencia y sin saltarse la historia humana. En la lista hay santos y pecadores, reyes y gente sencilla, judíos y extranjeros: Dios escribe derecho con renglones torcidos. Nada de nuestra historia personal o familiar queda fuera de su plan de salvación. El Hijo de Dios quiso tener una familia y unos antepasados, para hacerse de verdad uno de nosotros.",
+  "hoy": [
+   "Dedica un rato a dar gracias a Dios por tu familia y por quienes te transmitieron la fe: tus padres, abuelos, padrinos o catequistas.",
+   "Reza por alguien de tu familia que esté alejado de Dios o pasando por un momento difícil, confiando en que Dios puede sacar bien de cualquier historia.",
+   "Esta noche, en Vísperas o en tu oración personal, repite la antífona de hoy: «Oh Sabiduría, ven a enseñarnos el camino de la prudencia»."
+  ],
+  "pregunta": "¿Qué parte de mi historia personal o familiar me cuesta poner en manos de Dios, y creo que Él puede usarla para bien?",
+  "oracion": "Señor Jesús, tú quisiste tener una familia y una historia humana, con luces y sombras. Te entrego mi propia historia y la de los míos, para que la llenes de tu gracia. Ven pronto, Sabiduría de Dios, y enséñame a caminar por tus sendas. Amén.",
+  "sencillo": [
+   "San Mateo cuenta la lista de los antepasados de Jesús, desde Abraham.",
+   "Hay personas santas y también pecadoras.",
+   "Dios cumple sus promesas a lo largo de la historia, y Jesús entra en una familia real como la nuestra."
+  ],
+  "preguntaSencilla": "¿Creo que Dios actúa en la historia de mi familia?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 71(72), 1-2. 3-4ab. 7-8. 17",
+   "respuesta": "Ven, Señor, rey de justicia y de paz."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La genealogía de Jesucristo",
+   "resumen": "Hoy no hay parábola: san Mateo presenta la lista de los antepasados de Jesús, desde Abraham, pasando por el rey David y el destierro en Babilonia, hasta José, el esposo de María, de la que nació Jesús, llamado Cristo.",
+   "ensenanza": "Dios cumple sus promesas a lo largo de la historia, y en la familia de Jesús caben santos y pecadores: nadie queda fuera de su plan."
+  },
+  "homilia": "Escucha pensando en cómo Dios ha actuado en tu propia historia y en la de tu familia, y en qué promesa suya necesitas confiar hoy.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "De María nació Jesús, llamado Cristo.",
+   "cita": "Mateo 1, 16"
+  },
+  "luces": [
+   "Dios cumple sus promesas, aunque tarde siglos.",
+   "Jesús tiene una historia y una familia humana de verdad.",
+   "En su genealogía hay santos y pecadores: Dios no se avergüenza de nuestra historia.",
+   "El Rey prometido a Judá y a David es Cristo."
+  ],
+  "conexion": {
+   "cita": "Apocalipsis 5, 5",
+   "idea": "Juan ve que el único digno de abrir el libro es el León de la tribu de Judá, el retoño de David. Es el cumplimiento de la bendición de Jacob a Judá que hoy escuchamos en la primera lectura."
+  },
+  "ver": [
+   "¿Cómo miro la historia de mi familia: con rencor por lo que salió mal o con gratitud por lo que Dios hizo en ella?",
+   "¿Quiénes me transmitieron la fe, y les he dado gracias alguna vez?",
+   "En Barquisimeto y en Venezuela muchas familias están separadas por la distancia: ¿qué hago para mantener la fe y el cariño con los que están lejos?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús las historias familiares heridas: las rechaza o las asume para sanarlas?",
+   "¿Qué virtud está en juego: la esperanza, la gratitud, la paciencia ante los tiempos de Dios?",
+   "¿Confío en que Dios puede escribir algo bueno con mis errores, o pienso que mi pasado me descalifica?"
+  ],
+  "actuar": [
+   "Conversión: esta semana, hacer una oración por cada miembro de mi familia, también por aquel con quien tengo alguna herida pendiente.",
+   "Apostolado: llamar o escribir a un familiar o amigo que esté lejos, para saludarlo en esta Navidad y decirle que rezo por él.",
+   "Rezar cada noche, del 17 al 23, la antífona «O» del día."
+  ],
+  "compartir": "Me llamó la atención que en la familia de Jesús haya gente con historias complicadas. Yo a veces pienso que mi pasado o los problemas de mi familia me alejan de Dios. Hoy entendí que Él entra justo ahí y lo puede convertir todo en historia de salvación."
+ }
+}

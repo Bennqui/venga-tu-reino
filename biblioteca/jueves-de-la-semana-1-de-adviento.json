@@ -1,0 +1,94 @@
+{
+ "clave": "jueves-de-la-semana-1-de-adviento",
+ "origen": "2026-12-03",
+ "celebracionOrigen": "San Francisco Javier, presbítero",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 26, 1-6",
+   "resumen": "El profeta anuncia un canto de alegría por una ciudad fuerte cuyas puertas se abren a un pueblo justo que guarda la fidelidad. Invita a confiar siempre en el Señor, que es la Roca eterna, mientras la ciudad orgullosa es humillada y pisoteada por los pobres."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 117(118), 1. 8-9. 19-21. 25-27a",
+   "resumen": "Un canto de acción de gracias: es mejor refugiarse en el Señor que confiar en los poderosos; se abren las puertas del templo al justo y se bendice al que viene en nombre del Señor."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 7, 21. 24-27",
+   "resumen": "Jesús enseña que no basta con decirle «Señor, Señor» para entrar en el Reino, sino que hay que cumplir la voluntad del Padre. Quien escucha sus palabras y las pone en práctica es como el que construye su casa sobre roca; quien no las practica, como el que la construye sobre arena."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 7, 21. 24-27",
+  "resumen": [
+   "Jesús está terminando el Sermón de la Montaña. Advierte que no todo el que le dice «Señor, Señor» entrará en el Reino de los cielos, sino solo el que cumple la voluntad de su Padre que está en el cielo. Las palabras bonitas no bastan si la vida no cambia.",
+   "Luego cuenta una comparación. El que escucha sus palabras y las pone en práctica se parece a un hombre prudente que construyó su casa sobre roca: vino la lluvia, crecieron los ríos, soplaron los vientos y se lanzaron contra la casa, pero no se cayó, porque estaba cimentada sobre roca.",
+   "En cambio, el que escucha sus palabras y no las pone en práctica se parece a un hombre insensato que construyó su casa sobre arena. Cuando vinieron la lluvia, los ríos y los vientos, la casa se derrumbó, y su ruina fue completa."
+  ],
+  "contexto": "Estas palabras cierran el Sermón de la Montaña, el gran discurso de Jesús que san Mateo recoge en los capítulos 5 al 7. En Palestina las lluvias del invierno podían convertir en pocas horas los cauces secos en torrentes violentos, y una casa levantada sobre arena en el fondo de un valle quedaba indefensa. La imagen de Dios como Roca era muy conocida para los oyentes de Jesús por los salmos y los profetas, como la primera lectura de hoy.",
+  "significado": "La primera lectura llama a Dios la Roca eterna y pide confiar en Él; el Evangelio explica cómo se construye sobre esa Roca: escuchando las palabras de Jesús y poniéndolas en práctica. En el Adviento no basta con adornos y buenos deseos; el Señor que viene busca corazones que hagan la voluntad del Padre. Las tormentas llegan a todos, al prudente y al insensato; la diferencia está en los cimientos. San Francisco Javier, cuya memoria celebramos hoy, construyó toda su vida sobre la palabra de Cristo y por eso resistió viajes, naufragios, fracasos y soledad. Hoy Jesús nos invita a revisar sobre qué estamos construyendo nuestra vida.",
+  "hoy": [
+   "Elige una frase concreta del Evangelio que ya conoces y que te cuesta cumplir, y ponla en práctica hoy.",
+   "Ante una dificultad de hoy, haz una pausa y repite: Señor, tú eres mi Roca, antes de reaccionar.",
+   "Revisa si tu oración se queda en palabras o se traduce en un gesto concreto de caridad con alguien de tu casa o tu trabajo."
+  ],
+  "pregunta": "Si mañana llegara una tormenta fuerte a mi vida, ¿sobre qué la encontraría construida: sobre la roca de Cristo o sobre la arena de mis seguridades?",
+  "oracion": "Señor Jesús, no quiero quedarme en decirte «Señor, Señor». Ayúdame a escuchar tu palabra y a ponerla en práctica cada día, para que mi vida esté construida sobre ti, la Roca que no se mueve. Por intercesión de san Francisco Javier, dame su celo para llevarte a otros. Amén.",
+  "sencillo": [
+   "Jesús dice que no basta con decirle «Señor, Señor».",
+   "Hay que escuchar sus palabras y vivirlas.",
+   "Quien lo hace es como el que construye su casa sobre roca: aunque vengan tormentas, no se cae."
+  ],
+  "preguntaSencilla": "¿Sobre qué estoy construyendo mi vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 117(118), 1. 8-9. 19-21. 25-27a",
+   "respuesta": "Bendito el que viene en nombre del Señor."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Parábola",
+   "titulo": "La casa sobre roca y la casa sobre arena",
+   "resumen": "Jesús compara a dos hombres que construyen su casa: uno sobre roca y otro sobre arena. Cuando llegan la lluvia, los ríos y los vientos, la casa sobre roca resiste y la de arena se derrumba. Así es quien escucha sus palabras y las practica, y quien las escucha pero no las vive.",
+   "ensenanza": "No basta con oír el Evangelio ni con rezar de palabra: la vida se mantiene firme cuando ponemos en práctica lo que Jesús nos dice."
+  },
+  "homilia": "Escucha pensando en qué parte de tu vida está construida sobre arena y qué palabra de Jesús necesitas empezar a practicar para cimentarla en Él.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "El que escucha estas palabras mías y las pone en práctica se parece a un hombre prudente.",
+   "cita": "Mateo 7, 24"
+  },
+  "luces": [
+   "No basta con decir «Señor, Señor»: hay que hacer la voluntad del Padre.",
+   "Las tormentas llegan a todos; la diferencia está en los cimientos.",
+   "Dios es la Roca eterna en la que podemos confiar siempre.",
+   "Escuchar y practicar van juntos: la fe se demuestra con la vida."
+  ],
+  "conexion": {
+   "cita": "Santiago 1, 22",
+   "idea": "El apóstol Santiago pide ser de los que ponen en práctica la Palabra y no solo de los que la escuchan, engañándose a sí mismos. Es la misma enseñanza de la casa sobre roca."
+  },
+  "ver": [
+   "¿En mi trabajo hay algo que sé que Jesús me pide y que todavía no pongo en práctica?",
+   "¿Sobre qué está construida mi familia: sobre la oración y el perdón, o sobre la prisa y las cosas?",
+   "¿Qué tormentas vivimos hoy en Barquisimeto y en Venezuela, y cómo me sostiene la fe en ellas?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús la diferencia entre el que solo dice y el que hace?",
+   "¿Qué virtud está en juego: la prudencia, la coherencia, la obediencia a Dios?",
+   "¿Mi vida cristiana se queda en palabras y ritos, o se nota en mis decisiones concretas?"
+  ],
+  "actuar": [
+   "Conversión: escoger una enseñanza del Evangelio que me cuesta (perdonar, no criticar, ser honesto) y vivirla toda esta semana.",
+   "Apostolado: como san Francisco Javier, invitar a alguien alejado a un Encuentro, a la Misa o a rezar juntos."
+  ],
+  "compartir": "Me tocó la imagen de la casa sobre roca. Yo escucho mucho el Evangelio, pero me doy cuenta de que a veces no lo pongo en práctica, sobre todo cuando tengo que perdonar. Esta semana quiero construir sobre roca empezando por ahí."
+ }
+}

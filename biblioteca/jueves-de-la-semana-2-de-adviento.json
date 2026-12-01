@@ -1,0 +1,95 @@
+{
+ "clave": "jueves-de-la-semana-2-de-adviento",
+ "origen": "2026-12-10",
+ "celebracionOrigen": "Jueves de la II semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 41, 13-20",
+   "resumen": "Dios toma de la mano a su pueblo pequeño y débil y le dice: «No temas, yo mismo te auxilio». Promete abrir ríos en las colinas secas, convertir el desierto en estanques y plantar allí cedros, olivos y cipreses, para que todos reconozcan que lo hizo la mano del Señor."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 144(145), 1 y 9. 10-11. 12-13ab",
+   "resumen": "Un canto de alabanza al Señor, que es bueno con todos y tierno con todas sus criaturas; sus fieles anuncian la gloria de su reinado, un reino que dura por todos los siglos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 11, 11-15",
+   "resumen": "Jesús alaba a Juan el Bautista: entre los nacidos de mujer no hay nadie más grande que él, pero el más pequeño en el Reino de los cielos es mayor. Explica que Juan es el Elías que había de venir y termina invitando a escuchar con atención."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 11, 11-15",
+  "resumen": [
+   "Jesús habla a la gente sobre Juan el Bautista, que en ese momento está en la cárcel. Les asegura que entre todos los nacidos de mujer no ha surgido nadie más grande que Juan. Pero enseguida añade algo sorprendente: el más pequeño en el Reino de los cielos es mayor que él.",
+   "Luego dice que, desde los días de Juan hasta ahora, el Reino de los cielos se abre paso con fuerza, y que los esforzados lo conquistan. Todos los profetas y la Ley anunciaron lo que había de venir, hasta que llegó Juan.",
+   "Por último, Jesús revela quién es el Bautista: si quieren aceptarlo, Juan es el Elías que tenía que venir antes del Mesías. Y cierra con una invitación a abrir el corazón: «El que tenga oídos, que oiga»."
+  ],
+  "contexto": "El último libro del Antiguo Testamento, el del profeta Malaquías, termina con la promesa de que Dios enviaría al profeta Elías antes de que llegara el gran día del Señor (Malaquías 3, 23-24). Por eso en tiempos de Jesús muchos judíos esperaban el regreso de Elías. El ángel ya había anunciado a Zacarías que su hijo Juan caminaría delante del Señor con el espíritu y el poder de Elías (Lucas 1, 17), y más adelante Jesús volverá a decir a sus discípulos que Elías ya vino, refiriéndose a Juan (Mateo 17, 10-13).",
+  "significado": "Juan el Bautista es el gran personaje del Adviento: el último de los profetas, el que señala con el dedo al Mesías que ya está en medio de su pueblo. Jesús lo llama el más grande de los nacidos de mujer, pero nos dice que el más pequeño en el Reino es mayor, porque recibe algo que Juan solo anunció: la vida nueva que Cristo trae. Ese don es para nosotros, por el Bautismo. La primera lectura nos muestra a un Dios que toma de la mano al débil y hace brotar agua en el desierto; el Reino que Juan anuncia es precisamente esa obra de Dios en lo que parece seco y perdido. Pero el Reino también pide esfuerzo y decisión: no se recibe con indiferencia. Por eso Jesús termina pidiendo oídos abiertos para escuchar y acoger su Palabra en este Adviento.",
+  "hoy": [
+   "Dedica unos minutos a escuchar el Evangelio del día en silencio, sin prisa, preguntándole a Jesús qué quiere decirte hoy.",
+   "Pon en manos de Dios una situación que sientes como un desierto (en tu familia, tu trabajo o tu salud) y repite durante el día: No temas, yo mismo te auxilio.",
+   "Da gracias por tu Bautismo, que te hace parte del Reino, y haz hoy un gesto concreto de esfuerzo por el bien: una tarea pendiente, un perdón, una visita."
+  ],
+  "pregunta": "¿Escucho de verdad a Dios cuando me habla en su Palabra, o la oigo sin dejar que me cambie?",
+  "oracion": "Señor Jesús, tú que alabaste a Juan el Bautista, dame un corazón humilde y valiente como el suyo para preparar tu venida. Ábreme los oídos para escuchar tu Palabra y la fuerza para buscar tu Reino con decisión. Haz brotar agua en mis desiertos. Amén.",
+  "sencillo": [
+   "Jesús dice que Juan el Bautista es el más grande de los nacidos de mujer.",
+   "Pero el más pequeño en el Reino de Dios es todavía mayor.",
+   "Juan preparó el camino; ahora Jesús nos abre las puertas del Reino."
+  ],
+  "preguntaSencilla": "¿Escucho de verdad lo que Jesús me dice?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 144(145), 1 y 9. 10-11. 12-13ab",
+   "respuesta": "El Señor es clemente y misericordioso, lento a la cólera y rico en piedad."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "Jesús habla de Juan el Bautista",
+   "resumen": "Hoy no hay parábola: Jesús enseña a la gente quién es Juan el Bautista, el más grande de los nacidos de mujer y el Elías que debía venir, y explica que el más pequeño en el Reino de los cielos es mayor que él.",
+   "ensenanza": "Por el Bautismo somos parte del Reino que Juan anunció; ese regalo pide oídos abiertos y un corazón decidido."
+  },
+  "homilia": "Escucha pensando en qué te pide hoy el Señor para preparar su venida, como lo hizo Juan el Bautista, y qué desierto de tu vida quieres que Él transforme.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "No ha surgido entre los nacidos de mujer uno más grande que Juan el Bautista.",
+   "cita": "Mateo 11, 11"
+  },
+  "luces": [
+   "Juan el Bautista es grande porque vivió para señalar a Jesús, no para sí mismo.",
+   "Por el Bautismo hemos recibido el Reino que Juan solo pudo anunciar.",
+   "El Reino de Dios pide esfuerzo, decisión y valentía.",
+   "Dios toma de la mano al débil y hace brotar agua en el desierto."
+  ],
+  "conexion": {
+   "cita": "Juan 3, 30",
+   "idea": "El Bautista dice que Jesús debe crecer y él disminuir. Su grandeza está en esa humildad: dejarle todo el lugar a Cristo."
+  },
+  "ver": [
+   "¿En mi trabajo o en mi casa busco brillar yo, o ayudo a que otros conozcan a Jesús?",
+   "¿Qué desiertos veo en Barquisimeto y en Venezuela: familias separadas, necesidad, desánimo?",
+   "¿Escucho la Palabra de Dios con atención, o la dejo pasar entre tantas otras voces del día?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a Juan, y qué valora en él: su humildad, su fidelidad, su valentía?",
+   "¿Qué virtud está en juego hoy: la humildad, la fortaleza o la docilidad para escuchar?",
+   "¿Me esfuerzo de verdad por el Reino, o vivo mi fe con comodidad y sin decisiones concretas?"
+  ],
+  "actuar": [
+   "Conversión: leer cada día de esta semana el Evangelio de la Misa y quedarme con una frase.",
+   "Apostolado: invitar a un amigo o familiar a la confesión o a la Misa antes de Navidad, como Juan preparaba el camino.",
+   "Servicio: hacer hoy algo concreto por alguien que vive un desierto: una llamada, una visita o una ayuda."
+  ],
+  "compartir": "Me impresionó que Jesús diga que el más pequeño en el Reino es mayor que Juan. Yo a veces me siento poca cosa, pero entendí que por mi Bautismo soy parte de ese Reino. Quiero vivir este Adviento como Juan, señalando a Jesús con mi vida."
+ }
+}

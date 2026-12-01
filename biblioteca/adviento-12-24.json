@@ -1,0 +1,95 @@
+{
+ "clave": "adviento-12-24",
+ "origen": "2026-12-24",
+ "celebracionOrigen": "Feria privilegiada de Adviento (24 de diciembre, Misa de la mañana)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "2 Samuel 7, 1-5. 8b-12. 14a. 16",
+   "resumen": "El rey David, ya en paz en su palacio, quiere construirle una casa al Señor. Por medio del profeta Natán, Dios le responde que será Él quien le construya a David una casa: una descendencia cuyo reino durará para siempre, y de ese hijo Dios será padre."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 88(89), 2-3. 4-5. 27 y 29",
+   "resumen": "El salmista canta la fidelidad de Dios, que hizo una alianza con David, su elegido, y le juró que su descendencia y su trono durarían por siempre; David lo llamará «Tú eres mi Padre»."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 1, 67-79",
+   "resumen": "Zacarías, lleno del Espíritu Santo tras el nacimiento de su hijo Juan, bendice a Dios porque ha visitado y redimido a su pueblo, cumpliendo su promesa a David y a Abraham. Luego anuncia que el niño será profeta del Altísimo y preparará el camino del Señor, porque viene a visitarnos el sol que nace de lo alto."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 1, 67-79",
+  "resumen": [
+   "Después del nacimiento de Juan, cuando Zacarías recuperó el habla, quedó lleno del Espíritu Santo y profetizó. Comenzó bendiciendo al Señor, Dios de Israel, porque había visitado a su pueblo y lo había rescatado, haciendo surgir un poderoso Salvador en la casa de David, su siervo, tal como lo había anunciado desde antiguo por boca de sus santos profetas.",
+   "Zacarías recordó que Dios es fiel: se acordó de su santa alianza y del juramento que hizo a Abraham, para librar a su pueblo de sus enemigos y concederle servirlo sin temor, en santidad y justicia, todos los días de la vida. La salvación que esperaban sus padres por fin estaba llegando.",
+   "Después, mirando a su pequeño hijo, le dijo que sería llamado profeta del Altísimo, porque iría delante del Señor para prepararle el camino y enseñaría al pueblo que la salvación llega con el perdón de los pecados. Todo eso es obra de la entrañable misericordia de Dios, que nos traerá la luz del sol que nace de lo alto, para alumbrar a los que viven en tinieblas y en sombra de muerte y guiar nuestros pasos por el camino de la paz."
+  ],
+  "contexto": "Este canto de Zacarías se conoce como el Benedictus, por la primera palabra de su versión latina, que significa «Bendito». La Iglesia lo reza cada mañana en la Liturgia de las Horas, en el rezo de Laudes, al despuntar el día, porque habla de Cristo como el sol que amanece. En la Biblia, el «cuerno» o la fuerza de salvación que Zacarías menciona era una imagen del poder de un rey, y aquí se aplica al Mesías, descendiente de David.",
+  "significado": "Esta es la última Misa del Adviento: esta misma noche la Iglesia empieza a celebrar la Navidad. La primera lectura y el Evangelio se unen como promesa y cumplimiento: Dios le prometió a David una casa y un reino eterno, y Zacarías proclama que esa promesa se cumple en el Salvador que nace de la casa de David. Dios no olvida lo que promete, aunque pasen siglos; por eso el salmo canta para siempre sus misericordias. Zacarías, que había dudado y quedado mudo, ahora abre la boca para alabar: el silencio de la espera se convierte en canto. Su hijo Juan será el precursor, pero la luz verdadera es Jesús, el sol que viene a iluminar nuestras oscuridades. Hoy se nos invita a terminar el Adviento con un corazón agradecido y a dejarnos guiar por Él en el camino de la paz.",
+  "hoy": [
+   "Reza esta mañana el Benedictus, despacio, dándole gracias a Dios por las promesas que ha cumplido en tu vida y en tu familia.",
+   "Antes de la cena de Nochebuena, busca un momento para pedir perdón o reconciliarte con alguien, porque Juan anuncia que la salvación llega con el perdón.",
+   "En medio de los preparativos, asegura el lugar de Jesús: organiza con tu familia la ida a la Misa de esta noche y pon en el centro el Niño del pesebre."
+  ],
+  "pregunta": "¿En qué zona de mi vida sigo viviendo en tinieblas, y qué necesito para dejar que Jesús, el sol que nace de lo alto, la ilumine esta Navidad?",
+  "oracion": "Bendito seas, Señor, Dios de Israel, porque no te olvidas de tus promesas y vienes a visitar a tu pueblo. Ilumina mis tinieblas con la luz de tu Hijo que va a nacer y guía mis pasos por el camino de la paz. Que esta noche te reciba con un corazón limpio y agradecido. Amén.",
+  "sencillo": [
+   "Zacarías, lleno del Espíritu Santo, alaba a Dios.",
+   "Dios cumple su promesa y envía un Salvador a su pueblo.",
+   "Su hijo Juan preparará el camino del Señor, que viene como luz en la oscuridad."
+  ],
+  "preguntaSencilla": "¿Estoy preparado para recibir a Jesús esta Navidad?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 88(89), 2-3. 4-5. 27 y 29",
+   "respuesta": "Cantaré eternamente tus misericordias, Señor."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El cántico de Zacarías (Benedictus)",
+   "resumen": "Hoy no hay parábola: Zacarías, lleno del Espíritu Santo tras el nacimiento de su hijo Juan, bendice a Dios porque cumple sus promesas a David y a Abraham, y anuncia que el niño preparará el camino del Señor, el sol que nace de lo alto.",
+   "ensenanza": "Dios es fiel a sus promesas y viene a visitarnos con su misericordia; nuestra respuesta es la alabanza y una vida en santidad y justicia."
+  },
+  "homilia": "Escucha pensando en las promesas que Dios ya cumplió en tu vida y en cómo prepararte hoy para recibir a Jesús esta noche.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Nos visitará el sol que nace de lo alto, para iluminar a los que viven en tinieblas.",
+   "cita": "Lucas 1, 78-79"
+  },
+  "luces": [
+   "Dios cumple sus promesas, aunque pasen siglos.",
+   "Zacarías pasó del silencio de la duda a la alabanza.",
+   "La salvación llega con el perdón de los pecados.",
+   "Jesús es la luz que guía nuestros pasos por el camino de la paz."
+  ],
+  "conexion": {
+   "cita": "Isaías 9, 1",
+   "idea": "El profeta anunció que el pueblo que caminaba en tinieblas vería una gran luz. Zacarías proclama que esa luz ya está por llegar: es el Mesías, el sol que nace de lo alto."
+  },
+  "ver": [
+   "¿Qué promesas de Dios he visto cumplirse en mi familia y en mi trabajo, aunque haya tardado?",
+   "¿Qué tinieblas veo en Barquisimeto y en Venezuela que necesitan la luz de Cristo esta Navidad?",
+   "¿Llego a la Nochebuena con el corazón en paz con todos, o con resentimientos pendientes?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quienes viven en tinieblas y en sombra de muerte?",
+   "¿Qué virtud está en juego: la gratitud, la esperanza, la reconciliación?",
+   "¿Mi vida muestra que sirvo a Dios sin temor, en santidad y justicia, todos los días?"
+  ],
+  "actuar": [
+   "Conversión: rezar hoy el Benedictus y hacer un breve examen de conciencia para recibir la Navidad con el corazón limpio.",
+   "Apostolado: invitar a un familiar o amigo alejado a la Misa de Nochebuena y acompañarlo.",
+   "Bendecir el pesebre en familia esta noche y poner al Niño Jesús en el centro de la celebración."
+  ],
+  "compartir": "Me impresionó que Zacarías, que había quedado mudo por dudar, termine cantando de alegría. Yo también he dudado de que Dios cumpla, y he visto que sí cumple. Esta Nochebuena quiero darle gracias y llevar a alguien conmigo a la Misa."
+ }
+}

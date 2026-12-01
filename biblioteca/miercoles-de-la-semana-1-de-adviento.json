@@ -1,0 +1,95 @@
+{
+ "clave": "miercoles-de-la-semana-1-de-adviento",
+ "origen": "2026-12-02",
+ "celebracionOrigen": "Miércoles de la I semana de Adviento",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 25, 6-10a",
+   "resumen": "El Señor prepara sobre su monte un gran banquete para todos los pueblos, quita el velo que cubría a las naciones, destruye la muerte para siempre y enjuga las lágrimas de todos los rostros. Ese día el pueblo dirá con alegría: «Aquí está nuestro Dios», el que esperábamos para que nos salvara."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 22(23), 1-3a. 3b-4. 5. 6",
+   "resumen": "El salmo del Buen Pastor: con el Señor nada falta; Él conduce a fuentes tranquilas, acompaña en las cañadas oscuras, prepara una mesa y unge con perfume, y su bondad nos sigue todos los días."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 15, 29-37",
+   "resumen": "Jesús sube a un monte junto al mar de Galilea y la gente le trae cojos, ciegos, mudos y muchos enfermos, y Él los cura. Luego, compadecido de la multitud que lleva tres días con Él sin comer, multiplica siete panes y unos pocos peces: todos comen hasta saciarse y sobran siete canastos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 15, 29-37",
+  "resumen": [
+   "Jesús llega a la orilla del mar de Galilea, sube a un monte y se sienta. Enseguida acude mucha gente que le trae cojos, lisiados, ciegos, mudos y muchos otros enfermos, y los ponen a sus pies. Él los cura a todos, y la multitud se llena de asombro al ver que los mudos hablan, los cojos caminan y los ciegos ven, y alaba al Dios de Israel.",
+   "Entonces Jesús llama a sus discípulos y les dice que siente compasión de la gente, porque ya llevan tres días con Él y no tienen qué comer; no quiere despedirlos en ayunas, para que no desfallezcan por el camino. Los discípulos le preguntan de dónde podrían sacar, en un lugar despoblado, pan suficiente para tanta gente.",
+   "Jesús les pregunta cuántos panes tienen: siete y unos pocos pescados. Manda que la gente se siente en el suelo, toma los panes y los peces, da gracias, los parte y se los da a los discípulos, y ellos a la gente. Todos comen hasta quedar satisfechos, y con los pedazos que sobran llenan siete canastos."
+  ],
+  "contexto": "San Mateo cuenta dos multiplicaciones de los panes: la primera, con cinco panes y cinco mil hombres (Mateo 14), y esta segunda, con siete panes y cuatro mil hombres, sin contar mujeres y niños (Mateo 15, 38). Ocurre en la región del mar de Galilea, después de que Jesús pasara por tierras paganas de Tiro y Sidón, y muchos ven en esta multitud a gente de pueblos distintos. Los gestos de Jesús (tomar el pan, dar gracias, partirlo y darlo) son los mismos que hará en la Última Cena.",
+  "significado": "La primera lectura y el Evangelio se iluminan mutuamente. Isaías anuncia que en un monte Dios preparará un banquete para todos los pueblos y secará las lágrimas de todos los rostros. En el Evangelio, también en un monte, Jesús cura a los enfermos y da de comer a una multitud hasta saciarla: la promesa empieza a cumplirse en Él. El Adviento nos recuerda que el Señor que esperamos no es lejano, sino que se compadece de nuestras necesidades concretas, del cuerpo y del alma. Además, Jesús no hace el milagro sin los discípulos: les pide lo poco que tienen y lo pone en sus manos para que lo repartan. Cada Misa es un anticipo de ese banquete, donde Cristo mismo se nos da como pan.",
+  "hoy": [
+   "Entrega hoy a Jesús lo poco que tienes (tiempo, cansancio, pocos recursos) en una situación concreta, en lugar de pensar que no alcanza.",
+   "Fíjate en alguien a tu alrededor que esté pasando necesidad y haz algo práctico por él: una comida, una ayuda, una visita.",
+   "Antes de comer, da gracias a Dios con calma, recordando que todo lo que tienes viene de sus manos."
+  ],
+  "pregunta": "¿Qué tengo yo, aunque me parezca poco, que Jesús me está pidiendo para poder multiplicarlo y dárselo a otros?",
+  "oracion": "Señor Jesús, tú te compadeces de la multitud cansada y hambrienta. Toma lo poco que soy y lo poco que tengo, bendícelo y multiplícalo para el bien de los que me rodean. Prepara mi corazón en este Adviento para sentarme a tu mesa. Amén.",
+  "sencillo": [
+   "Mucha gente enferma llega donde Jesús, y Él los cura a todos.",
+   "Siente compasión porque llevan tres días sin comer.",
+   "Con siete panes y unos peces da de comer a una multitud: nadie se queda con hambre."
+  ],
+  "preguntaSencilla": "¿Qué poco puedo darle hoy a Jesús para que Él lo multiplique?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 22(23), 1-3a. 3b-4. 5. 6",
+   "respuesta": "Habitaré en la casa del Señor toda la vida."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús cura a muchos y multiplica siete panes",
+   "resumen": "Hoy no hay parábola: el Evangelio cuenta cómo Jesús cura a muchos enfermos junto al mar de Galilea y luego, compadecido de la gente que lleva tres días sin comer, multiplica siete panes y unos pocos peces para alimentar a una multitud.",
+   "ensenanza": "Jesús se compadece de nuestras necesidades y hace maravillas con lo poco que le entregamos, si lo ponemos en sus manos."
+  },
+  "homilia": "Escucha pensando en qué necesidad tuya o de tu familia quieres poner hoy ante Jesús, y qué poco que tienes puedes ofrecerle para que lo multiplique.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Siento compasión de la gente, porque ya llevan tres días conmigo y no tienen qué comer.",
+   "cita": "Mateo 15, 32"
+  },
+  "luces": [
+   "Jesús se compadece de las necesidades concretas de la gente, del cuerpo y del alma.",
+   "Con lo poco que le damos, Él hace mucho.",
+   "Los discípulos reparten: Jesús quiere contar con nosotros para alimentar a otros.",
+   "El banquete que anuncia Isaías se cumple en Jesús y se anticipa en la Eucaristía."
+  ],
+  "conexion": {
+   "cita": "Juan 6, 35",
+   "idea": "Jesús dice que Él es el pan de vida y que quien va a Él no tendrá hambre. El pan multiplicado en el monte apunta al pan que Él mismo nos da en la Eucaristía."
+  },
+  "ver": [
+   "¿En mi trabajo o en mi familia me paralizo pensando que lo que tengo no alcanza?",
+   "¿Conozco en Barquisimeto a personas o familias que pasan hambre o necesidad?",
+   "¿Comparto lo que tengo o lo guardo por miedo a que me falte?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a la multitud cansada, y cómo miro yo a los que necesitan algo de mí?",
+   "¿Qué virtud está en juego: la compasión, la generosidad, la confianza en la Providencia?",
+   "¿Le entrego a Jesús mis siete panes, o me quedo calculando que no sirven para nada?"
+  ],
+  "actuar": [
+   "Conversión: antes de cada comida de esta semana, dar gracias a Dios en voz alta o en silencio.",
+   "Apostolado: preparar o comprar una comida para alguien que lo necesite y llevársela en nombre de Jesús.",
+   "Servicio: ofrecer una hora de mi tiempo esta semana a una obra de caridad de mi parroquia."
+  ],
+  "compartir": "Me impactó que Jesús les preguntara a los discípulos cuántos panes tenían. Muchas veces siento que lo que tengo no alcanza para ayudar a nadie. Hoy entendí que Jesús solo me pide que se lo dé, y que Él se encarga de multiplicarlo."
+ }
+}
