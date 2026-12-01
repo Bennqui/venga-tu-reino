@@ -851,7 +851,7 @@ details.mini>summary{min-height:44px}
 .vvsw button span{display:block;font-size:.74rem}
 .vvsw button[aria-pressed="true"]{background:var(--card,#fff);box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .vvsw button[aria-pressed="true"] b{color:var(--red)}
-.vn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:.9rem}
+.vnum{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:.9rem}
 ol.vvst{list-style:none;padding:0;margin:6px 0 14px}
 ol.vvst>li{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
 ol.vvst>li>div{flex:1;min-width:0}
@@ -866,7 +866,7 @@ details.vvora .in{padding:0 14px 14px}
 .vvimg{position:relative;border-radius:16px;overflow:hidden;height:150px;margin:4px 0 10px;background:#2A2316}
 .vvimg.big{height:220px}
 .vvimg img{width:100%;height:100%;object-fit:cover}
-.vvimg .vn{position:absolute;left:12px;top:12px;width:36px;height:36px;font-size:1.05rem}
+.vvimg .vnum{position:absolute;left:12px;top:12px;width:36px;height:36px;font-size:1.05rem}
 .vvfig{display:flex;gap:12px;align-items:center;margin:6px 0 10px}
 .vvfig ol{margin:0;padding-left:18px;line-height:1.5}
 svg.vvi{width:110px;height:auto;flex:none;fill:none;stroke:var(--red);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
@@ -936,6 +936,60 @@ textarea.api{min-height:90px}
 .rtd{display:flex;gap:6px;margin:8px 0 10px}
 .rtd i{font-style:normal;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:.82rem;color:var(--mut)}
 .rtd i.on{background:var(--red);border-color:var(--red);color:#fff}
+/* ===== Diseño 9: escenas animadas ===== */
+.escena{position:relative;margin:14px 0;border-radius:24px;overflow:hidden;background:#140D06;box-shadow:0 14px 34px rgba(30,18,6,.28)}
+.escena svg.esv{display:block;width:100%;height:auto;aspect-ratio:360/220}
+.escena .esx{padding:12px 18px 16px;background:#16110C;color:#fff;text-align:center}
+.escena .kk{font-family:var(--fd);letter-spacing:.2em;font-size:.68rem;text-transform:uppercase;color:#F2CF73}
+.escena h3{font-family:var(--fd);font-weight:400;margin:4px 0 2px;font-size:1.3rem;color:#fff;line-height:1.2}
+.escena p{margin:2px 0 0;font-size:.84rem;color:#EFE4CB;line-height:1.4}
+.corona.esa .esst{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.corona.esa>*:not(.esst){position:relative}
+.corona .escd{margin-top:10px;font-size:.86rem;color:#FFE7A6}
+.corona .escd b{font-size:1.15rem}
+.escena .tw,.corona .tw{animation:esTw 3.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes esTw{0%,100%{opacity:.25}50%{opacity:1}}
+.escena .pulse{transform-box:fill-box;transform-origin:center;animation:esPulse 4s ease-in-out infinite}
+@keyframes esPulse{0%,100%{transform:scale(.9);opacity:.75}50%{transform:scale(1.1);opacity:1}}
+.escena .spin{animation:esSpin 60s linear infinite}.escena .spin.lento{animation-duration:140s}
+@keyframes esSpin{to{transform:rotate(360deg)}}
+.escena .flick{transform-box:fill-box;transform-origin:50% 100%;animation:esFlick 1.3s ease-in-out infinite alternate}
+@keyframes esFlick{0%{transform:scale(1,1) skewX(0)}40%{transform:scale(.92,1.08) skewX(3deg)}100%{transform:scale(1.04,.94) skewX(-2deg)}}
+.escena .beam{animation:esBeam 5s ease-in-out infinite}
+@keyframes esBeam{0%,100%{opacity:.45}50%{opacity:.9}}
+.escena .viaje{animation:esViaje 16s linear infinite}
+@keyframes esViaje{0%{transform:translate(20px,70px)}100%{transform:translate(340px,36px)}}
+.escena .camina{animation:esCamina 16s linear infinite}
+@keyframes esCamina{0%{transform:translateX(-170px)}100%{transform:translateX(330px)}}
+.escena .ruta{animation:esRuta 3s linear infinite}
+@keyframes esRuta{to{stroke-dashoffset:-20}}
+.escena .oveja{transform-box:fill-box;animation:esBob 2.4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes esBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.escena .cae{animation:esCae var(--t,7s) linear infinite;animation-delay:var(--d,0s);transform:translate(var(--x),-20px)}
+@keyframes esCae{0%{transform:translate(var(--x),-20px) rotate(0)}100%{transform:translate(calc(var(--x) + 40px),240px) rotate(300deg)}}
+.escena .ceniza{animation:esCeniza var(--t,8s) linear infinite;animation-delay:var(--d,0s);transform:translate(var(--x),-10px);opacity:.7}
+@keyframes esCeniza{0%{transform:translate(var(--x),-10px)}100%{transform:translate(calc(var(--x) - 30px),230px)}}
+.escena .traza{stroke-dasharray:1;stroke-dashoffset:1;animation:esTraza 2.6s .6s ease-out forwards}
+@keyframes esTraza{to{stroke-dashoffset:0}}
+.escena .huella{opacity:0;animation:esHuella 6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes esHuella{0%{opacity:0}15%,60%{opacity:.9}100%{opacity:0}}
+.escena .viento{animation:esViento 7s linear infinite}.escena .viento.v2{animation-duration:10s}
+@keyframes esViento{0%{transform:translateX(-80px);opacity:0}30%,70%{opacity:.5}100%{transform:translateX(160px);opacity:0}}
+.escena .palma{animation:esPalma 3.6s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes esPalma{0%{transform:rotate(-4deg)}100%{transform:rotate(4deg)}}
+.escena .oscurece{opacity:0;animation:esOsc 12s ease-in-out infinite alternate}
+@keyframes esOsc{to{opacity:.85}}
+.escena .sale{animation:esSale 4s ease-out forwards;transform:translateY(40px)}
+@keyframes esSale{to{transform:translateY(0)}}
+.escena .rueda{transform:translate(166px,162px);animation:esRueda 3s 1.2s ease-out forwards}
+@keyframes esRueda{to{transform:translate(222px,166px) rotate(150deg)}}
+.escena .aleteo{transform-box:fill-box;transform-origin:50% 100%;animation:esAla 1.6s ease-in-out infinite alternate}
+@keyframes esAla{to{transform:scaleY(.55)}}
+.escena .baja{animation:esBaja 4s ease-out infinite;animation-delay:var(--d)}
+@keyframes esBaja{0%{transform:translateY(-60px);opacity:0}40%,85%{transform:translateY(0);opacity:1}100%{opacity:.2}}
+.escena .late{animation:esLate 1.8s ease-in-out infinite}
+@keyframes esLate{0%,100%{transform:scale(1)}15%{transform:scale(1.07)}30%{transform:scale(1)}45%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.escena *,.corona .tw{animation:none!important}.escena .traza{stroke-dashoffset:0}.escena .huella{opacity:.9}.escena .sale{transform:none}.escena .rueda{transform:translate(222px,166px) rotate(150deg)}}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -3267,11 +3321,11 @@ VV.hoy=function(){
   h+=VV.sw();
   h+='<div class="d5k">Tu rato con Dios hoy · 5 minutos</div>';
   h+='<ol class="vvst">';
-  h+='<li><span class="vn">1</span><div><b>Escucha</b><p class="small mut">Lo que Jesús dice hoy en el Evangelio'+(E?' ('+esc(E.cita)+')':'')+'.</p>'+
+  h+='<li><span class="vnum">1</span><div><b>Escucha</b><p class="small mut">Lo que Jesús dice hoy en el Evangelio'+(E?' ('+esc(E.cita)+')':'')+'.</p>'+
      (E?'<div class="vvev">'+E.S.map(x=>'<p>'+esc(x)+'</p>').join('')+'</div><div class="row">'+sayBtn('vvev',E.S.join(' '))+'<a class="btn ghost" href="'+esc(E.url)+'" target="_blank" rel="noopener noreferrer">Leerlo completo</a></div>'
        :'<p>El Evangelio de hoy se publica pasada la medianoche. Mientras tanto, puedes leerlo en Vatican News.</p><a class="btn ghost" href="'+esc(misaURL(t))+'" target="_blank" rel="noopener noreferrer">Leer el Evangelio de hoy</a>')+'</div></li>';
-  h+='<li><span class="vn">2</span><div><b>Piensa</b><p class="small mut">Llévate esta pregunta durante el día.</p><div class="say">'+esc(E?E.P:'¿Qué quiere decirme Jesús hoy a mí?')+'</div></div></li>';
-  h+='<li><span class="vn">3</span><div><b>Habla con Dios</b><p class="small mut">Rezar es hablar con Él como con un amigo. Puedes usar estas palabras o las tuyas.</p><p class="prayer">'+esc(E&&E.O?E.O:'Señor Jesús, gracias por este día. Ayúdame a conocerte y a quererte un poco más. Amén.')+'</p></div></li>';
+  h+='<li><span class="vnum">2</span><div><b>Piensa</b><p class="small mut">Llévate esta pregunta durante el día.</p><div class="say">'+esc(E?E.P:'¿Qué quiere decirme Jesús hoy a mí?')+'</div></div></li>';
+  h+='<li><span class="vnum">3</span><div><b>Habla con Dios</b><p class="small mut">Rezar es hablar con Él como con un amigo. Puedes usar estas palabras o las tuyas.</p><p class="prayer">'+esc(E&&E.O?E.O:'Señor Jesús, gracias por este día. Ayúdame a conocerte y a quererte un poco más. Amén.')+'</p></div></li>';
   h+='</ol><button class="btn big'+(hecho?' ghost':'')+'" data-act="oredone">'+(hecho?'Ya oraste hoy '+ic('tick','sm'):'Lo hice hoy')+'</button>';
   {const n=rachaN();if(n)h+='<p class="small mut" style="text-align:center;margin:8px 0 0">'+n+(n===1?' día':' días seguidos')+' orando. ¡Sigue así!</p>'}
   /* Hoy en la Iglesia, explicado */
@@ -3298,7 +3352,7 @@ VV.orar=function(){
   if(s==='ros'){state.sub.orar='ros';return h+'<p class="d5s">María te acompaña: baja con el dedo y reza cuenta por cuenta. No necesitas saberlo de memoria.</p>'+VV.sinSeg(VV.V0.orar())}
   h+='<p class="d5s">Empieza por la primera y avanza a tu ritmo. Toca «Escuchar» para oírla.</p>';
   VV.ORA.forEach(([id,k,cuando],i)=>{const o=ORACIONES.find(x=>x.id===id);if(!o)return;
-    h+='<details class="vvora"'+(i===0?' open':'')+'><summary><span class="vn">'+(i+1)+'</span><span><b>'+esc(o.n)+'</b><br><span class="small mut">'+esc(cuando)+'</span></span></summary><div class="in">'+
+    h+='<details class="vvora"'+(i===0?' open':'')+'><summary><span class="vnum">'+(i+1)+'</span><span><b>'+esc(o.n)+'</b><br><span class="small mut">'+esc(cuando)+'</span></span></summary><div class="in">'+
       (id==='cruz'?'<div class="vvfig">'+VV.CRUZ+'<ol class="small"><li>En el nombre del Padre: <b>en la frente</b>.</li><li>y del Hijo: <b>en el pecho</b>.</li><li>y del Espíritu: <b>hombro izquierdo</b>…</li><li>…Santo: <b>hombro derecho</b>. Amén.</li></ol></div>':'<div class="vvimg">'+feImg(FE[k]||FE.basilica,true)+'</div>')+
       '<p class="prayer">'+esc(o.t)+'</p><div class="row">'+sayBtn('vo_'+id,o.t.replace(/\n/g,' '))+'</div><p class="small">'+esc(o.m)+'</p></div></details>'});
   return h};
@@ -3317,7 +3371,7 @@ VV.misa=function(){
   if(state.vvm==='vivo'){state.sub.misa='vivo';return '<button class="btn ghost" data-d6="vvm" data-v="" style="margin:0 0 10px">‹ Volver a la Misa en imágenes</button>'+VV.sinSeg(VV.V0.misa())}
   let h='<p class="d5s">La Misa es el encuentro más grande con Jesús. Aquí la entiendes en 4 partes y aprendes qué hacer y qué responder.</p>';
   h+='<h2 class="sec">La Misa en 4 partes</h2>';
-  VV.PARTES.forEach(([k,n,t,s,d])=>{h+='<div class="vvparte"><div class="vvimg">'+feImg(FE[k],true)+'<span class="vn">'+n+'</span></div><div class="lbl">'+esc(s)+'</div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div>'});
+  VV.PARTES.forEach(([k,n,t,s,d])=>{h+='<div class="vvparte"><div class="vvimg">'+feImg(FE[k],true)+'<span class="vnum">'+n+'</span></div><div class="lbl">'+esc(s)+'</div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div>'});
   h+='<h2 class="sec">¿De pie, sentado o de rodillas?</h2><p class="d5s">Lo más común en las parroquias. Si tienes dudas, haz lo que hace la gente a tu alrededor.</p><div class="vvpos">'+
     [['pie','De pie','Al empezar, en el Evangelio, el Credo, la oración de los fieles, desde el «Oren, hermanos» y al final.'],['sent','Sentado','En las primeras lecturas y el salmo, la homilía y mientras se preparan el pan y el vino.'],['rod','De rodillas','En la consagración, cuando el sacerdote eleva el Cuerpo y la Sangre de Cristo. Quien no puede arrodillarse, se queda de pie con respeto.']]
     .map(([k,n,d])=>'<div class="card">'+VV.POS[k]+'<b>'+n+'</b><p class="small">'+esc(d)+'</p></div>').join('')+'</div>';
@@ -3548,7 +3602,7 @@ AP.T.ret=()=>{const R=AP.obj('ret',{lista:[]});
   let h='';const ul=R.lista[0];
   if(ul&&ul.p)h+='<div class="card tint"><div class="lbl">Tu propósito del último retiro</div><p style="margin:2px 0 4px"><b>'+esc(ul.p)+'</b></p><p class="small mut" style="margin:0">'+esc(ul.t)+' · '+esc(fCorta(ul.f))+'. ¿Cómo te ha ido con él?</p></div>';
   h+='<div class="card"><label class="small mut">Próximo retiro</label>'+inp('ret.prox',R.prox,'','date')+'<label class="small mut" style="display:block;margin-top:10px">Tipo</label><select class="api" data-ap="ret.tipo">'+AP.TIPOS.map(x=>'<option'+(x===(R.tipo||AP.TIPOS[0])?' selected':'')+'>'+x+'</option>').join('')+'</select></div>';
-  h+='<h2 class="sec">El día del retiro</h2><p class="d5s">Si el retiro es organizado, sigue el horario de quien lo dirige. Si lo haces tú solo, esta es una guía.</p><ol class="vvst">'+AP.RPASOS.map(([a,b],i)=>'<li><span class="vn">'+(i+1)+'</span><div><b>'+esc(a)+'</b><p class="small" style="margin:2px 0 0">'+esc(b)+'</p></div></li>').join('')+'</ol>';
+  h+='<h2 class="sec">El día del retiro</h2><p class="d5s">Si el retiro es organizado, sigue el horario de quien lo dirige. Si lo haces tú solo, esta es una guía.</p><ol class="vvst">'+AP.RPASOS.map(([a,b],i)=>'<li><span class="vnum">'+(i+1)+'</span><div><b>'+esc(a)+'</b><p class="small" style="margin:2px 0 0">'+esc(b)+'</p></div></li>').join('')+'</ol>';
   h+='<div class="row"><button class="btn ghost" data-act="go" data-v="orar" data-s="sil">Temporizador de silencio</button></div>';
   h+='<h2 class="sec">Temas para meditar</h2><p class="d5s">Inspirados en los Ejercicios Espirituales de san Ignacio de Loyola.</p>'+AP.RTEMAS.map(([a,c,d])=>'<details class="mini"><summary>'+esc(a)+' <span class="mut small" style="font-weight:400">· '+esc(c)+'</span></summary><div class="in"><p>'+esc(d)+'</p></div></details>').join('');
   h+='<h2 class="sec">Mi propósito</h2>'+txa('ret.prop',R.prop,'Un propósito concreto para este mes…',3)+'<div class="row"><button class="btn" data-d7="retok">Guardar retiro</button></div>';
@@ -3570,7 +3624,7 @@ AP.KER=[['Dios te ama','Jn 3, 16','Dios te creó por amor y tiene un plan para t
 AP.GUION=['Pregunta o historia para empezar (1 min)','Texto de la Biblia','Idea 1','Idea 2','Idea 3','Testimonio breve','Propuesta concreta para la semana','Oración final'];
 AP.DIN=[['Una palabra','Al empezar, cada uno dice en una palabra cómo llega. Rompe el hielo y ayuda a conocerse.'],['Lectio en grupo','Se lee el Evangelio dos veces. Cada uno comparte la palabra o frase que le tocó, sin debatir.'],['Propósito cruzado','Cada uno escribe su propósito de la semana y lo intercambia: rezará por el del otro.'],['Ver, juzgar y actuar','Un caso real: qué pasa, cómo lo ve Jesús y qué hacemos. Es el método del Encuentro.']];
 AP.T.charla=()=>{const C=AP.obj('charla',{});
-  let h='<h2 class="sec">El anuncio en 5 minutos</h2><p class="d5s">Lo esencial de la fe para contarlo a alguien que no conoce a Jesús.</p><ol class="vvst">'+AP.KER.map(([a,c,d],i)=>'<li><span class="vn">'+(i+1)+'</span><div><b>'+esc(a)+'</b> <span class="small mut">'+esc(c)+'</span><p class="small" style="margin:2px 0 0">'+esc(d)+'</p></div></li>').join('')+'</ol>';
+  let h='<h2 class="sec">El anuncio en 5 minutos</h2><p class="d5s">Lo esencial de la fe para contarlo a alguien que no conoce a Jesús.</p><ol class="vvst">'+AP.KER.map(([a,c,d],i)=>'<li><span class="vnum">'+(i+1)+'</span><div><b>'+esc(a)+'</b> <span class="small mut">'+esc(c)+'</span><p class="small" style="margin:2px 0 0">'+esc(d)+'</p></div></li>').join('')+'</ol>';
   h+='<h2 class="sec">Arma tu charla</h2><p class="d5s">Una charla de 15 a 20 minutos con esta estructura.</p><button class="btn ghost" data-d7="guion">Poner la estructura en mi guion</button>'+txa('charla.guion',C.guion,'Tema de tu charla…',9)+'<div class="row"><button class="btn ghost" data-d7="share" data-v="charla.guion">Compartir</button></div>';
   h+='<h2 class="sec">Tu testimonio en 3 partes</h2><div class="card"><p style="margin-top:0"><b>1. Antes:</b> cómo era tu vida sin Cristo o lejos de Él.<br><b>2. El encuentro:</b> qué pasó y quién te ayudó.<br><b>3. Ahora:</b> qué cambió y qué sigues luchando.</p><p class="small mut" style="margin:0">Tres minutos, concreto y centrado en Jesús, no en ti. Sin detalles que no ayuden.</p></div>'+txa('charla.test',C.test,'Escribe tu testimonio…',5);
   h+='<h2 class="sec">Dinámicas para grupos</h2>'+AP.DIN.map(([a,b])=>'<details class="mini"><summary>'+esc(a)+'</summary><div class="in"><p>'+esc(b)+'</p></div></details>').join('');
@@ -3690,6 +3744,98 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d8]');if(!
   else if(a==='bkpos'){store.set('bkpos',dHoy());render(true)}
   else if(a==='comp7'){AP.compartir('Te invito a un reto de 7 días para empezar a rezar, con la app Venga tu Reino (modo «Ven y verás»): '+location.origin+location.pathname)}
 });
+/* ===== Diseño 9 (dic 2026): escenas animadas de cada tiempo y fiesta =====
+   Arriba de Hoy (en los dos caminos) aparece una escena que cambia con el año litúrgico:
+   corona de Adviento (con más estrellas cada semana y la cuenta para Navidad), Belén, Epifanía, Divina Pastora,
+   fiestas de la Virgen, Guadalupe, Ceniza, Cuaresma, Ramos, Jueves, Viernes y Sábado Santo, Pascua, Pentecostés,
+   Corpus, Sagrado Corazón y Cristo Rey. Con «Reducir movimiento» del iPhone las escenas se quedan quietas.
+   Versión anterior: rama `antes-escenas`. */
+const ES={};
+const rnd=s=>{let x=Math.sin(s)*1e4;return x-Math.floor(x)};
+ES.estrellas=(n,sem,h)=>Array.from({length:n},(_,i)=>{const x=rnd(i*7.1+sem)*360,y=rnd(i*3.3+sem*2)*(h||150),r=.6+rnd(i+sem)*1.3;return '<circle class="tw" style="--d:'+(rnd(i*1.7)*4).toFixed(2)+'s" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r.toFixed(2)+'" fill="#FFF6D8"/>'}).join('');
+ES.svg=(d,bg)=>'<svg class="esv" viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>'+
+ '<radialGradient id="esGlow"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".95"/><stop offset=".35" stop-color="#F5C75A" stop-opacity=".45"/><stop offset="1" stop-color="#F5C75A" stop-opacity="0"/></radialGradient>'+
+ '<linearGradient id="esFl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F08A1B"/><stop offset=".6" stop-color="#FFD24A"/><stop offset="1" stop-color="#FFF8D6"/></linearGradient>'+
+ '<linearGradient id="esBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".7"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></linearGradient>'+
+ '</defs><rect width="360" height="220" fill="'+bg+'"/>'+d+'</svg>';
+ES.rayos=(cx,cy,n,r1,r2,cls)=>'<g class="'+(cls||'spin')+'" style="transform-origin:'+cx+'px '+cy+'px">'+Array.from({length:n},(_,i)=>{const a=i/n*Math.PI*2,l=i%2?r2*.72:r2;return '<line x1="'+(cx+Math.cos(a)*r1).toFixed(1)+'" y1="'+(cy+Math.sin(a)*r1).toFixed(1)+'" x2="'+(cx+Math.cos(a)*l).toFixed(1)+'" y2="'+(cy+Math.sin(a)*l).toFixed(1)+'" stroke="#FFE39A" stroke-width="'+(i%2?1:1.8)+'" stroke-linecap="round" opacity=".85"/>'}).join('')+'</g>';
+ES.llama=(x,y,s)=>'<g transform="translate('+x+' '+y+') scale('+(s||1)+')"><circle class="pulse" cx="0" cy="-6" r="12" fill="url(#esGlow)"/><path class="flick" d="M0 -16 C5 -9 5 -2 0 0 C-5 -2 -5 -9 0 -16Z" fill="url(#esFl)"/></g>';
+ES.colinas='<path d="M0 182 C70 165 130 175 190 170 C260 164 310 176 360 168 V220 H0Z" fill="#0E1024"/><g fill="#0B0C1C"><path d="M40 184v-34a4 4 0 0 1 8 0v34z"/><path d="M40 166h-8v-12a3.5 3.5 0 0 1 7 0v8h1z"/><path d="M48 162h7v-14a3.5 3.5 0 0 1 7 0v18H48z"/><path d="M318 180v-26a3.5 3.5 0 0 1 7 0v26z"/></g>';
+ES.ESC={
+ navidad:()=>({bg:'#0B1030',k:'Navidad',t:'Hoy nos ha nacido un Salvador',s:'«Y la Palabra se hizo carne y habitó entre nosotros» (Jn 1, 14).',d:
+  ES.estrellas(46,3)+'<polygon class="beam" points="176,52 184,52 236,172 124,172" fill="url(#esBeam)"/>'+ES.rayos(180,48,16,8,34)+'<circle class="pulse" cx="180" cy="48" r="22" fill="url(#esGlow)"/><path d="M180 34 L183 45 L194 48 L183 51 L180 62 L177 51 L166 48 L177 45Z" fill="#FFF8DE"/>'+
+  ES.colinas+'<g><path d="M130 176 L180 136 L230 176Z" fill="#1E1730"/><rect x="142" y="160" width="76" height="18" fill="#1E1730"/><rect x="160" y="150" width="40" height="28" fill="#2A1E10"/><circle class="pulse" cx="180" cy="168" r="26" fill="url(#esGlow)"/><path d="M171 170 q9 -8 18 0 v4 h-18z" fill="#E9C98A"/><circle cx="180" cy="165" r="3.4" fill="#FFF1CF"/></g>'}),
+ epifania:()=>({bg:'#101538',k:'Epifanía del Señor',t:'La estrella guía a los Magos',s:'Jesús se manifiesta a todos los pueblos: oro, incienso y mirra.',d:
+  ES.estrellas(40,6)+'<g class="viaje"><circle class="pulse" cx="0" cy="0" r="18" fill="url(#esGlow)"/>'+ES.rayos(0,0,12,6,22)+'<path d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5Z" fill="#FFF8DE"/></g>'+
+  '<path d="M0 186 C80 176 150 182 220 178 C280 175 320 182 360 178 V220 H0Z" fill="#2A1F18"/><g class="camina" fill="#120D08">'+[0,46,92].map(x=>'<g transform="translate('+x+' 0)"><path d="M40 178 c0-10 6-16 14-16 c4-6 10-6 12 0 l8 -10 c2 -2 4 -1 4 2 l-6 12 c2 6 0 12 -4 12 l0 12 h-3 v-10 h-14 v10 h-3 v-10 c-4 0-8-2-8-2z"/><circle cx="58" cy="152" r="3.6"/><path d="M55 156 h7 l2 8 h-11z"/></g>').join('')+'</g>'}),
+ pastora:()=>({bg:'#1A1438',k:'Divina Pastora · Barquisimeto',t:'La Pastora visita su ciudad',s:'Desde Santa Rosa hasta la Catedral, un pueblo entero camina con María.',d:
+  ES.estrellas(30,9,110)+'<path d="M0 160 C60 140 120 150 180 146 C250 140 300 150 360 142 V220 H0Z" fill="#2B2450"/>'+
+  '<path id="esCam" class="ruta" d="M10 200 C80 186 120 176 180 170 C240 164 290 160 350 156" fill="none" stroke="#FFD57A" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>'+
+  '<g fill="#F3F1FF">'+[[70,196],[110,192],[150,198],[200,194],[240,197],[290,193]].map(([x,y],i)=>'<g class="oveja" style="--d:'+(i*.4)+'s"><ellipse cx="'+x+'" cy="'+y+'" rx="9" ry="6"/><circle cx="'+(x+8)+'" cy="'+(y-3)+'" r="3.5" fill="#2A2240"/></g>').join('')+'</g>'+
+  '<g transform="translate(300 118)"><circle class="pulse" cx="0" cy="10" r="30" fill="url(#esGlow)"/><path d="M0 -8 c-8 0 -12 8 -12 14 l-6 26 h36 l-6 -26 c0 -6 -4 -14 -12 -14z" fill="#F7F4FF"/><circle cx="0" cy="-12" r="5" fill="#F7F4FF"/><path d="M-9 -16 h18 l-3 -4 h-12z" fill="#E7C35A"/><path d="M14 0 v34" stroke="#E7C35A" stroke-width="2"/><path d="M14 0 c6 0 6 -6 0 -6" fill="none" stroke="#E7C35A" stroke-width="2"/></g>'}),
+ mariana:(ti)=>({bg:'#0F2350',k:ti||'Fiesta de la Virgen',t:'Una mujer vestida de sol',s:'«Con la luna bajo sus pies y una corona de doce estrellas» (Ap 12, 1).',d:
+  ES.estrellas(34,12)+'<circle class="pulse" cx="180" cy="104" r="70" fill="url(#esGlow)"/><g class="spin lento" style="transform-origin:180px 104px">'+Array.from({length:12},(_,i)=>{const a=i/12*Math.PI*2-Math.PI/2,x=180+Math.cos(a)*58,y=104+Math.sin(a)*58;return '<path class="tw" style="--d:'+(i*.3)+'s" transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')" d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6Z" fill="#FFF1B8"/>'}).join('')+'</g>'+
+  '<path d="M180 60 c-14 0 -22 12 -22 24 c0 8 -14 46 -26 86 h96 c-12 -40 -26 -78 -26 -86 c0 -12 -8 -24 -22 -24z" fill="#F4F7FF"/><path d="M180 66 c-10 0 -16 10 -16 18 c0 8 -10 40 -20 80 h72 c-10 -40 -20 -72 -20 -80 c0 -8 -6 -18 -16 -18z" fill="#2E5FB8"/><circle cx="180" cy="80" r="8" fill="#F3D9C2"/><path d="M150 176 q30 14 60 0 q-8 10 -30 12 q-22 -2 -30 -12z" fill="#F3E7B8"/>'}),
+ guadalupe:()=>({bg:'#123A3A',k:'Nuestra Señora de Guadalupe',t:'Rosas en pleno invierno',s:'La Morenita del Tepeyac, patrona de América: «¿No estoy yo aquí, que soy tu madre?»',d:
+  ES.rayos(180,108,40,44,96,'spin lento')+'<circle class="pulse" cx="180" cy="108" r="60" fill="url(#esGlow)"/>'+
+  '<path d="M180 52 c-16 0 -24 14 -24 26 c0 10 -12 50 -22 92 h92 c-10 -42 -22 -82 -22 -92 c0 -12 -8 -26 -24 -26z" fill="#1F6E5E"/><path d="M180 70 c-8 0 -12 8 -12 14 c0 10 -6 46 -12 82 h48 c-6 -36 -12 -72 -12 -82 c0 -6 -4 -14 -12 -14z" fill="#E9A3A1"/><circle cx="180" cy="74" r="7" fill="#C99A78"/>'+[[150,100],[208,92],[160,140],[204,132],[176,120]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="1.8" fill="#F3D57A"/>').join('')+
+  Array.from({length:14},(_,i)=>'<g class="cae" style="--x:'+(rnd(i*5)*340+10).toFixed(0)+'px;--d:'+(rnd(i*3)*6).toFixed(2)+'s;--t:'+(5+rnd(i)*4).toFixed(2)+'s"><path d="M0 0 c4 -6 10 -2 8 3 c4 3 0 9 -5 6 c-3 4 -9 1 -7 -4 c-4 -2 -1 -7 4 -5z" fill="#D93A4A"/></g>').join('')}),
+ ceniza:()=>({bg:'#2E2B2A',k:'Miércoles de Ceniza',t:'Conviértete y cree en el Evangelio',s:'Empieza la Cuaresma: 40 días de oración, ayuno y limosna. Hoy es día de ayuno y abstinencia.',d:
+  Array.from({length:40},(_,i)=>'<circle class="ceniza" style="--x:'+(rnd(i*9)*360).toFixed(0)+'px;--d:'+(rnd(i*4)*6).toFixed(2)+'s;--t:'+(6+rnd(i*2)*5).toFixed(2)+'s" cx="0" cy="0" r="'+(1+rnd(i)*1.8).toFixed(1)+'" fill="#A7A29C"/>').join('')+
+  '<circle cx="180" cy="108" r="62" fill="#3B3734"/><path class="traza" d="M180 66 V150 M150 98 H210" stroke="#1A1817" stroke-width="13" stroke-linecap="round" fill="none" pathLength="1"/>'}),
+ cuaresma:(n)=>({bg:'#2A1E3A',k:'Cuaresma'+(n?' · día '+n+' de 44':''),t:'Camino hacia la Pascua',s:'Jesús fue al desierto cuarenta días. Cada día, un paso más cerca de la Resurrección.',d:
+  ES.estrellas(16,20,80)+'<circle cx="290" cy="62" r="22" fill="#E8B46B" opacity=".85"/><path d="M0 150 C80 128 140 142 200 136 C260 130 310 140 360 134 V220 H0Z" fill="#7A5A7E"/><path d="M0 176 C90 160 160 172 230 166 C290 161 330 170 360 166 V220 H0Z" fill="#5A3F60"/>'+
+  '<g stroke="#2A1E3A" stroke-width="3" stroke-linecap="round"><path d="M268 134 v-28 M258 116 h20"/></g>'+
+  '<g fill="#3A2A44">'+Array.from({length:9},(_,i)=>'<ellipse class="huella" style="--d:'+(i*.5)+'s" cx="'+(40+i*26)+'" cy="'+(206-i*6+(i%2?4:0))+'" rx="4" ry="6.5" transform="rotate(-20 '+(40+i*26)+' '+(206-i*6)+')"/>').join('')+'</g>'+
+  '<path class="viento" d="M20 100 q40 -8 80 0 t80 0" stroke="#C9A9D9" stroke-width="1.4" fill="none" opacity=".5"/><path class="viento v2" d="M120 84 q40 -8 80 0 t80 0" stroke="#C9A9D9" stroke-width="1.2" fill="none" opacity=".4"/>'}),
+ ramos:()=>({bg:'#1E4A2E',k:'Domingo de Ramos',t:'¡Hosanna al Hijo de David!',s:'Jesús entra en Jerusalén. Acompáñalo esta Semana Santa.',d:
+  '<circle class="pulse" cx="180" cy="80" r="80" fill="url(#esGlow)" opacity=".5"/><path d="M0 182 h360 V220 H0z" fill="#16301F"/>'+[[60,182,-8],[130,186,6],[230,186,-5],[300,182,8]].map(([x,y,r],i)=>'<g class="palma" style="--d:'+(i*.6)+'s;transform-origin:'+x+'px '+y+'px"><path d="M'+x+' '+y+' Q'+(x+r)+' '+(y-70)+' '+(x+r*2)+' '+(y-120)+'" stroke="#8FBF5A" stroke-width="3" fill="none"/>'+Array.from({length:9},(_,j)=>{const yy=y-20-j*11,xx=x+r*(j/9)*1.6;return '<path d="M'+xx+' '+yy+' q-18 -4 -26 6 M'+xx+' '+yy+' q18 -4 26 6" stroke="#A9D36B" stroke-width="2.2" fill="none" stroke-linecap="round"/>'}).join('')+'</g>').join('')}),
+ jueves:()=>({bg:'#2A1A0E',k:'Jueves Santo',t:'«Hagan esto en memoria mía»',s:'La Última Cena: Jesús nos deja la Eucaristía, el sacerdocio y el mandamiento del amor.',d:
+  '<circle class="pulse" cx="180" cy="100" r="90" fill="url(#esGlow)" opacity=".7"/>'+ES.llama(110,120,1.3)+ES.llama(250,120,1.3)+'<rect x="104" y="120" width="12" height="60" rx="2" fill="#F4E6C8"/><rect x="244" y="120" width="12" height="60" rx="2" fill="#F4E6C8"/>'+
+  '<circle cx="180" cy="74" r="16" fill="#FFF8E6"/><path d="M180 66 v16 M172 74 h16" stroke="#D9B45A" stroke-width="2"/><path d="M152 96 h56 c0 26 -14 38 -28 40 c-14 -2 -28 -14 -28 -40z" fill="#D8A940"/><path d="M180 136 v24 M164 166 h32" stroke="#D8A940" stroke-width="6" stroke-linecap="round"/><path d="M0 184 h360 V220 H0z" fill="#1A0F07"/>'}),
+ viernes:()=>({bg:'#141218',k:'Viernes Santo',t:'«Todo está cumplido»',s:'Jesús muere en la cruz por amor a ti. Hoy es día de ayuno y abstinencia.',d:
+  '<rect class="oscurece" width="360" height="220" fill="#3B1E1E"/><path d="M0 176 C90 150 150 156 180 150 C210 156 270 150 360 176 V220 H0Z" fill="#0A090C"/><g fill="#0A090C"><rect x="174" y="44" width="12" height="110"/><rect x="146" y="70" width="68" height="10"/><rect x="104" y="96" width="6" height="56"/><rect x="92" y="108" width="30" height="5"/><rect x="250" y="96" width="6" height="56"/><rect x="238" y="108" width="30" height="5"/></g>'}),
+ sabado:()=>({bg:'#0C0F1E',k:'Sábado Santo',t:'El silencio de la espera',s:'Jesús reposa en el sepulcro. María espera con fe. Esta noche, la Vigilia Pascual.',d:
+  ES.estrellas(40,31,120)+'<circle cx="280" cy="56" r="18" fill="#EDEBDF"/><circle cx="288" cy="50" r="16" fill="#0C0F1E"/><path d="M0 176 C90 160 170 170 250 164 C300 160 330 168 360 166 V220 H0Z" fill="#1C2036"/><path d="M150 176 a40 36 0 0 1 80 0z" fill="#2A2F48"/><circle cx="190" cy="168" r="20" fill="#3A3F5C"/>'+ES.llama(90,150,1)+'<rect x="86" y="150" width="8" height="30" fill="#F4E6C8"/>'}),
+ pascua:()=>({bg:'#F3C680',k:'Pascua de Resurrección',t:'¡Cristo ha resucitado! ¡Aleluya!',s:'El sepulcro está vacío. Jesús vive, y su vida es para ti.',d:
+  '<g class="sale">'+ES.rayos(180,170,28,40,190)+'<circle cx="180" cy="170" r="44" fill="#FFF6DA"/></g><path d="M0 176 C90 160 170 170 250 164 C300 160 330 168 360 166 V220 H0Z" fill="#7FA35A"/>'+
+  '<path d="M120 180 a46 40 0 0 1 92 0z" fill="#8A7A66"/><path d="M144 180 a22 22 0 0 1 44 0z" fill="#2C241C"/><g class="rueda"><circle cx="0" cy="0" r="21" fill="#A8977F"/><path d="M-10 -8 q6 4 14 0" stroke="#8A7A66" stroke-width="2" fill="none"/></g>'+
+  [[60,190],[90,196],[270,192],[305,198]].map(([x,y])=>'<g><path d="M'+x+' '+y+' v-12" stroke="#4E7A34" stroke-width="2"/><circle cx="'+x+'" cy="'+(y-14)+'" r="4.5" fill="#fff"/><circle cx="'+x+'" cy="'+(y-14)+'" r="1.8" fill="#F2C94C"/></g>').join('')}),
+ pentecostes:()=>({bg:'#6E1420',k:'Pentecostés',t:'Ven, Espíritu Santo',s:'El Espíritu desciende sobre María y los apóstoles como lenguas de fuego.',d:
+  '<circle class="pulse" cx="180" cy="50" r="60" fill="url(#esGlow)"/><g transform="translate(180 46)"><path class="aleteo" d="M0 0 c-10 -10 -26 -8 -34 -2 c10 0 18 4 22 10 z" fill="#fff"/><path class="aleteo a2" d="M0 0 c10 -10 26 -8 34 -2 c-10 0 -18 4 -22 10 z" fill="#fff"/><ellipse cx="0" cy="4" rx="6" ry="10" fill="#fff"/></g>'+
+  Array.from({length:12},(_,i)=>'<g class="baja" style="--d:'+(i*.35)+'s">'+ES.llama(40+i*25.5,150+(i%3)*10,.9)+'</g>').join('')+'<path d="M0 188 h360 V220 H0z" fill="#3E0A12"/>'}),
+ corpus:()=>({bg:'#2A1A08',k:'Corpus Christi',t:'Jesús, presente en la Eucaristía',s:'El Cuerpo y la Sangre de Cristo: adorémoslo y llevémoslo por las calles.',d:
+  ES.rayos(180,96,36,36,92)+'<circle class="pulse" cx="180" cy="96" r="60" fill="url(#esGlow)"/><circle cx="180" cy="96" r="30" fill="#E1B23A"/><circle cx="180" cy="96" r="22" fill="#FFF8E6"/><path d="M180 86 v20 M170 96 h20" stroke="#D9B45A" stroke-width="2"/><path d="M180 126 v40 M160 174 q20 -12 40 0z" stroke="#E1B23A" stroke-width="6" fill="#E1B23A"/>'}),
+ corazon:()=>({bg:'#4A0E18',k:'Sagrado Corazón de Jesús',t:'«Aprendan de mí, que soy manso y humilde de corazón»',s:'Un corazón que arde de amor por cada uno de nosotros (Mt 11, 29).',d:
+  '<circle class="pulse" cx="180" cy="110" r="80" fill="url(#esGlow)"/>'+ES.rayos(180,110,24,50,96)+'<g class="late" style="transform-origin:180px 112px"><path d="M180 150 C120 112 136 70 164 78 C174 81 180 90 180 96 C180 90 186 81 196 78 C224 70 240 112 180 150Z" fill="#C8243A"/><path d="M162 92 q18 10 36 0" stroke="#5B7A3A" stroke-width="3" fill="none"/></g><g transform="translate(180 76)">'+ES.llama(0,0,1.2)+'</g><path d="M180 64 v-14 M173 56 h14" stroke="#FFE39A" stroke-width="2.5"/>'}),
+ cristorey:()=>({bg:'#3A0E16',k:'Jesucristo, Rey del Universo',t:'¡Cristo, Rey nuestro! ¡Venga tu Reino!',s:'Su Reino es de verdad y de vida, de santidad y de gracia, de justicia, de amor y de paz.',d:
+  ES.estrellas(24,40)+ES.rayos(180,104,32,40,100)+'<circle class="pulse" cx="180" cy="104" r="64" fill="url(#esGlow)"/><path d="M136 128 L128 80 L156 104 L180 70 L204 104 L232 80 L224 128Z" fill="#E1B23A"/><rect x="134" y="128" width="92" height="14" rx="3" fill="#C9981E"/>'+[[156,135],[180,135],[204,135]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3.5" fill="#C8243A"/>').join('')+'<path d="M180 62 v-14 M173 54 h14" stroke="#FFE39A" stroke-width="2.5"/>'})
+};
+ES.cual=t=>{const y=t.getFullYear(),E=easter(y),n=diff(t,E),L=liturgia(t),MH=misaHoy(),ti=(MH.titulo||'')+' '+(L.titulo||''),rango=(MH.rango||'')+' '+(L.rango||'');
+  if(n===-46)return ['ceniza'];if(n===-7)return ['ramos'];if(n===-3)return ['jueves'];if(n===-2)return ['viernes'];if(n===-1)return ['sabado'];
+  if(n>=0&&n<=7)return ['pascua'];if(n===49)return ['pentecostes'];
+  if(/Guadalupe/i.test(ti))return ['guadalupe'];if(/Epifan/i.test(ti)||(t.getMonth()===0&&t.getDate()===6))return ['epifania'];
+  if(t.getMonth()===0&&t.getDate()===14)return ['pastora'];
+  if(/Corpus|Cuerpo y la Sangre/i.test(ti))return ['corpus'];if(/Sagrado Coraz/i.test(ti))return ['corazon'];if(/Rey del Universo/i.test(ti))return ['cristorey'];
+  if(/Inmaculada|Asunci|Coromoto|Rosario|Madre de Dios|Natividad de la (Santísima )?Virgen|Anunciaci/i.test(ti)&&/Solemnidad|Fiesta/i.test(rango+' '+ti))return ['mariana',(MH.titulo||'').replace(/\s*\(.*\)$/,'')];
+  if(L.tiempo==='Navidad'||(t.getMonth()===11&&t.getDate()===24&&t.getHours()>=18))return ['navidad'];
+  if(L.tiempo==='Cuaresma')return ['cuaresma',typeof RT!=='undefined'?RT.cuarDia(t):0];
+  if(L.tiempo==='Pascua'&&t.getDay()===0)return ['pascua'];
+  return null};
+/* Adviento: la corona, con más estrellas cada semana y la cuenta para Navidad */
+ES.adviento=t=>{let h=D3.coronaHtml(t);if(!h)return '';const A=advHoy(t);if(!A)return h;
+  const falta=diff(new Date(t.getFullYear(),11,25),t);
+  h=h.replace('<div class="corona">','<div class="corona esa"><svg class="esst" viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+ES.estrellas(8+A.w*10,A.w+1,200)+'</svg>');
+  return h.replace(/<\/div>$/,'<p class="escd">'+(falta===1?'¡Mañana es Navidad!':'Faltan <b>'+falta+'</b> días para Navidad')+'</p></div>')};
+ES.html=t=>{const c=ES.cual(t);if(!c)return ES.adviento(t);const S=ES.ESC[c[0]](c[1]);
+  return '<div class="escena es-'+c[0]+'" role="img" aria-label="'+esc(S.k+': '+S.t)+'">'+ES.svg(S.d,S.bg)+'<div class="esx"><div class="kk">'+esc(S.k)+'</div><h3>'+esc(S.t)+'</h3><p>'+esc(S.s)+'</p></div></div>'};
+
+/* Hoy (Apóstol): la escena va arriba, debajo del interruptor; la corona ya no queda escondida */
+{const f=AP.hoy;AP.hoy=h=>{let o=f(h);const t=new Date(),e=ES.html(t);
+  const W=document.createElement('div');W.innerHTML=o;W.querySelectorAll('.corona').forEach(x=>x.remove());
+  const sw=W.querySelector('.vvsw');if(e){if(sw)sw.insertAdjacentHTML('afterend',e);else W.insertAdjacentHTML('afterbegin',e)}return W.innerHTML}}
+/* Hoy (Ven y verás): también */
+{const f=VV.hoy;VV.hoy=function(){const h=f.apply(this,arguments),e=ES.html(new Date());if(!e)return h;const k=h.indexOf('<div class="d5k">');return k<0?e+h:h.slice(0,k)+e+h.slice(k)}}
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
