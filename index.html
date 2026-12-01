@@ -929,6 +929,13 @@ svg.vvi .vvn text{fill:#fff;stroke:none;font:700 8px var(--fb);text-anchor:middl
 .api{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px/1.4 var(--fb);padding:10px 12px;margin-top:4px;min-height:44px}
 textarea.api{min-height:90px}
 .apsel{border:0;background:transparent;color:var(--red);font:inherit;font-size:.86rem;padding:0}
+/* ===== Diseño 8: retos ===== */
+.rt{margin:14px 0}
+.rt .bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.rt .bar i{display:block;height:100%;background:var(--red)}
+.rtd{display:flex;gap:6px;margin:8px 0 10px}
+.rtd i{font-style:normal;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:.82rem;color:var(--mut)}
+.rtd i.on{background:var(--red);border-color:var(--red);color:#fff}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -2732,8 +2739,8 @@ function speak(id,btn){
   if(state.speaking===id){stopSpeak();return}
   stopSpeak();
   const txt=state.say[id]||'',u=new SpeechSynthesisUtterance(txt);
-  u.lang='es-419';u.rate=.95;
-  try{const v=speechSynthesis.getVoices().find(x=>/^es/i.test(x.lang));if(v)u.voice=v}catch(e){}
+  u.lang='es-419';u.rate=store.get('vozv',.95);
+  try{const v=VOZ.mejor();if(v){u.voice=v;u.lang=v.lang}}catch(e){}
   Object.assign(PLY,{id,txt,t0:Date.now(),pausa:0,p0:0,bnd:false,btn,est:Math.max(5,txt.length/14)});
   u.onboundary=ev=>{if(ev.charIndex>0){PLY.bnd=true;PLY.p0=ev.charIndex/Math.max(1,txt.length)}};
   u.onend=u.onerror=()=>{if(state.speaking===id){const i=document.querySelector('#player .bar i');if(i)i.style.width='100%';setTimeout(()=>{if(state.speaking===id)stopSpeak()},700)}};
@@ -3626,6 +3633,63 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d7]');if(!
   else if(a==='vvconx'){state.vvCon=null;state.tab='hoy';store.set('tab','hoy');render()}
 });
 document.addEventListener('click',e=>{if(e.target.closest('[data-act="tab"],[data-act="go"]'))state.vvCon=null},true);
+/* ===== Diseño 8 (dic 2026): voz mejorada, retos y copia de seguridad ===== Versión anterior: rama `antes-retos`. */
+/* --- 1. Voz: elegir la mejor voz en español del teléfono --- */
+const VOZ={};
+VOZ.lista=()=>{try{return speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang))}catch(e){return []}};
+VOZ.mejorada=v=>/mejorad|enhanced|premium|neural|natural|siri/i.test(v.name+' '+(v.voiceURI||''));
+VOZ.punt=v=>(VOZ.mejorada(v)?10:0)+(/es[-_](MX|US|419|VE|CO|AR)/i.test(v.lang)?3:0)+(/Paulina|M[oó]nica|Marisol|Juan|Diego|Jorge/i.test(v.name)?1:0)+(v.localService?1:0);
+VOZ.mejor=()=>{const L=VOZ.lista(),n=store.get('voz','');return L.find(v=>v.name===n)||L.slice().sort((a,b)=>VOZ.punt(b)-VOZ.punt(a))[0]||null};
+VOZ.probar=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Dios te salve, María, llena eres de gracia, el Señor es contigo.');u.lang='es-419';u.rate=store.get('vozv',.95);const v=VOZ.mejor();if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}};
+try{speechSynthesis.addEventListener('voiceschanged',()=>{if(ajAbierto())$('#shc').innerHTML=viewAjustes()})}catch(e){}
+VOZ.html=()=>{if(!TTS)return '';const L=VOZ.lista(),m=VOZ.mejor(),r=store.get('vozv',.95),hayM=L.some(VOZ.mejorada);
+  return '<div class="card"><h3>Voz para «Escuchar»</h3>'+(L.length?'<select class="api" data-d8="voz">'+L.slice().sort((a,b)=>VOZ.punt(b)-VOZ.punt(a)).map(v=>'<option value="'+esc(v.name)+'"'+(m&&v.name===m.name?' selected':'')+'>'+esc(v.name.replace(/\s*\(.*?\)\s*/g,' ').trim())+' · '+esc(v.lang)+(VOZ.mejorada(v)?' · mejorada':'')+'</option>').join('')+'</select>':'<p class="small mut">Este teléfono aún no mostró sus voces. Vuelve a abrir Ajustes en un momento.</p>')+
+  '<div class="opts3" role="group" aria-label="Velocidad" style="margin-top:10px">'+[[.85,'Lenta'],[.95,'Normal'],[1.05,'Rápida']].map(([v,n])=>'<button data-d8="vozv" data-v="'+v+'" aria-pressed="'+(r===v)+'">'+n+'</button>').join('')+'</div>'+
+  '<div class="row" style="margin-bottom:0"><button class="btn ghost" data-d8="probar">Probar la voz</button></div>'+
+  '<details class="mini"><summary>'+(hayM?'Más voces naturales':'Cómo conseguir una voz más natural')+'</summary><div class="in"><p class="small" style="margin-top:0">El iPhone trae voces mejoradas gratis que suenan mucho más humanas:</p><ol class="tight small"><li>Abre <b>Ajustes</b> del iPhone › <b>Accesibilidad</b> › <b>Contenido leído</b> › <b>Voces</b>.</li><li>Entra en <b>Español</b> y elige, por ejemplo, <b>Paulina</b> o <b>Mónica</b>.</li><li>Descarga la versión <b>(Mejorada)</b> o <b>(Premium)</b>. Conviene hacerlo con wifi.</li><li>Vuelve a la app, ciérrala del todo y ábrela: la voz nueva aparecerá en esta lista.</li></ol><p class="small mut" style="margin-bottom:0">Los nombres de los menús pueden cambiar un poco según la versión de iOS.</p></div></details></div>'};
+{const f=viewAjustes;viewAjustes=function(){const h=f.apply(this,arguments),k=h.indexOf('<div class="card"><h3>Apariencia</h3>');return k<0?h+VOZ.html():h.slice(0,k)+VOZ.html()+h.slice(k)}}
+
+/* --- 2. Retos --- */
+const RT={};
+RT.S7=['Al despertar, haz la Señal de la Cruz y dile a Dios «buenos días».','Reza un Padre Nuestro despacio, pensando en cada frase.','Lee el Evangelio de hoy (paso 1) y quédate con una sola frase.','Antes de dormir, dale gracias a Dios por tres cosas de tu día.','Reza un Ave María por alguien que lo necesite.','Entra a una iglesia, o busca un rincón de silencio, y quédate 5 minutos con Jesús.','Pídele perdón a Dios por algo de esta semana y elige algo concreto para la próxima.'];
+RT.r7=()=>Object.assign({h:{}},store.get('reto7',{}));
+RT.html7=()=>{const R=RT.r7(),d=Object.keys(R.h).length,hoy=Object.values(R.h).includes(dHoy());
+  if(d>=7){const ult=Object.values(R.h).sort().pop();if(dias(ult)>3)return '';return '<div class="card tint rt"><div class="lbl">Reto de 7 días</div><b>¡Lo lograste! 7 de 7</b><p class="small" style="margin:4px 0 0">Ya tienes un hábito de oración. Sigue con Tu camino, una lección a la vez.</p></div>'}
+  const n=hoy?d:d+1;
+  return '<div class="card rt"><div class="lbl">Reto · 7 días para empezar a rezar</div><div class="rtd">'+[1,2,3,4,5,6,7].map(i=>'<i class="'+(i<=d?'on':'')+'">'+i+'</i>').join('')+'</div><b>Día '+n+'</b><p style="margin:4px 0 10px">'+esc(RT.S7[n-1])+'</p>'+(hoy?'<p class="small mut" style="margin:0">¡Bien! Mañana te espera el día '+(d+1<=7?d+1:7)+'.</p>':'<button class="btn" data-d8="r7" data-v="'+n+'">Lo hice</button>')+'</div>'};
+RT.CUAR=['Recibe la ceniza. Hoy es día de ayuno y abstinencia.','Elige un propósito concreto para toda la Cuaresma y escríbelo.','Viernes: no comas carne y ofrece una pequeña incomodidad.','Haz un examen de conciencia esta noche.','Domingo: en la Misa, ofrécele a Dios tu Cuaresma.','Apaga el celular 30 minutos y regálaselos a Dios en silencio.','Llama a alguien que está solo.','Reza el Rosario, o una decena, por los que sufren.','Lee despacio el Evangelio del día y quédate con una frase.','Viernes: abstinencia y Vía Crucis.','Da una limosna a quien lo necesite.','Domingo: agradece a Dios tres cosas de la semana.','Ayuna de quejas todo el día.','Perdona a alguien en tu corazón y reza por esa persona.','Visita al Santísimo unos minutos.','Comparte tu comida o algo tuyo con alguien.','Viernes: abstinencia y Vía Crucis.','Prepárate para confesarte esta semana.','Domingo: invita a alguien a Misa.','Haz un trabajo de la casa sin que te lo pidan.','Reza por tu párroco y por los sacerdotes.','Escribe un mensaje de agradecimiento a alguien.','Ayuna de redes sociales hoy.','Viernes: abstinencia y medita la Pasión 10 minutos.','Confiésate, si aún no lo has hecho.','Domingo de la alegría (Laetare): la Pascua se acerca.','Visita o llama a un enfermo.','Reza un Padre Nuestro por alguien que te cae mal.','Dona ropa o algo que no uses.','Haz 10 minutos de silencio para escuchar a Dios.','Viernes: abstinencia y Vía Crucis.','Revisa tu propósito de Cuaresma: ¿cómo vas?','Domingo: lee el Evangelio del día en familia.','Pide perdón a alguien a quien ofendiste.','Ayuna de un gusto: dulces, café o una serie.','Reza por los que no conocen a Dios.','Ayuda en algo de tu parroquia.','Viernes: abstinencia y Vía Crucis.','Organiza tus horarios para ir a los oficios de la Semana Santa.','Domingo de Ramos: lleva tu ramo y acompaña a Jesús que entra en Jerusalén.','Lunes Santo: lee la unción en Betania (Jn 12, 1-11).','Martes Santo: medita cómo Pedro negó a Jesús y después lloró (Jn 13, 21-38).','Miércoles Santo: medita la traición de Judas (Mt 26, 14-25) y renueva tu fidelidad.','Jueves Santo: ve a la Misa de la Cena del Señor y acompaña a Jesús en el monumento.'];
+RT.cuarDia=t=>{const E=easter(t.getFullYear()),ash=addDays(E,-46),n=diff(t,ash)+1;return n>=1&&n<=RT.CUAR.length?n:0};
+RT.cuarIni=t=>{let y=t.getFullYear();let a=addDays(easter(y),-46);if(diff(t,a)>0)a=addDays(easter(y+1),-46);return a};
+RT.cuarHtml=(t,compacto)=>{const n=RT.cuarDia(t);if(!n)return '';const C=store.get('cuar',{}),ok=!!C[dHoy()],hechos=Object.keys(C).filter(k=>RT.cuarDia(new Date(k+'T12:00'))).length;
+  return '<div class="card rt"><div class="lbl">Reto de Cuaresma · día '+n+' de '+RT.CUAR.length+'</div><b>'+esc(RT.CUAR[n-1])+'</b><div class="bar" style="margin:10px 0"><i style="width:'+Math.round(hechos/RT.CUAR.length*100)+'%"></i></div>'+(ok?'<p class="small mut" style="margin:0">Hecho hoy '+ic('tick','sm')+' · '+hechos+' días cumplidos</p>':'<button class="btn" data-d8="cuar">Lo hice</button> <span class="small mut">'+hechos+' días cumplidos</span>')+'</div>'};
+RT.advHtml=t=>{const A=advHoy(t);if(!A)return '';const H=store.get('advh',{}),tot=diff(A.fin,A.ini)+1,hechos=Object.keys(H).filter(k=>{const d=new Date(k+'T12:00');return diff(d,A.ini)>=0&&diff(A.fin,d)>=0}).length;
+  return '<div class="card rt"><div class="lbl">Reto de Adviento · día '+(A.k+1)+' de '+tot+'</div><b>'+esc(A.gesto)+'</b><div class="bar" style="margin:10px 0"><i style="width:'+Math.round(hechos/tot*100)+'%"></i></div><p class="small mut" style="margin:0">'+hechos+' gestos cumplidos. Lo marcas en Hoy, en «Te toca hoy».</p></div>'};
+/* Ven y verás: el reto de 7 días bajo los tres pasos */
+{const f=VV.hoy;VV.hoy=function(){let h=f.apply(this,arguments);const r=RT.html7()+(RT.cuarDia(new Date())?RT.cuarHtml(new Date()):'')+RT.copiaHtml();if(!r)return h;const k=h.indexOf('<h2 class="sec">Hoy en la Iglesia</h2>');return k<0?h+r:h.slice(0,k)+r+h.slice(k)}}
+/* Apóstol: el reto de Cuaresma en «Te toca hoy»; todos los retos en Formación */
+{const f=AP.toca;AP.toca=t=>{const L=f(t);if(RT.cuarDia(t)&&!store.get('cuar',{})[dHoy()])L.unshift('<div class="aprow">'+ic('cross','sm')+'<span><b>Reto de Cuaresma · día '+RT.cuarDia(t)+'</b><br><span class="small mut">'+esc(RT.CUAR[RT.cuarDia(t)-1])+'</span></span><button class="btn ghost" data-d8="cuar">Lo hice</button></div>');
+  if(RT.copiaToca())L.push('<div class="aprow">'+ic('check','sm')+'<span><b>Guarda una copia de tus notas</b><br><span class="small mut">'+esc(RT.copiaTxt())+'</span></span><button class="btn ghost" data-act="bk">Guardar</button></div>');return L}}
+{const f=VIEWS.apo;VIEWS.apo=function(){let h=f.apply(this,arguments);if(vyv()||state.sub.apo!=='med')return h;const t=new Date();
+  const r='<h2 class="sec">Retos</h2><p class="d5s">Un pequeño paso cada día durante los tiempos fuertes.</p>'+(RT.advHtml(t)||'')+(RT.cuarHtml(t)||'<div class="card"><div class="lbl">Reto de Cuaresma</div><b>44 días, un gesto concreto cada día</b><p class="small mut" style="margin:4px 0 0">Empieza el Miércoles de Ceniza: '+esc(cap(fmt(RT.cuarIni(t))))+'. Aparecerá solo en «Te toca hoy».</p></div>')+
+   '<div class="card"><div class="lbl">Para compartir</div><b>Reto de 7 días para empezar a rezar</b><p class="small" style="margin:4px 0 8px">Está en Ven y verás. Ideal para alguien que se está acercando a la fe.</p><button class="btn ghost" data-d8="comp7">Invitar a alguien</button></div>';
+  const k=h.indexOf('<h2 class="sec">Para seguir formándote</h2>');return k<0?h+r:h.slice(0,k)+r+h.slice(k)}}
+
+/* --- 3. Recordatorio mensual de copia de seguridad --- */
+RT.hayDatos=()=>['ore','notes','diario','fichas','intenc','exa','ap_dirp','ap_ret','ap_lec','ap_acts','ap_charla','vvl','rut','equipo'].some(k=>{const v=store.get(k,null);return v&&(typeof v!=='object'||Object.keys(v).length)});
+RT.copiaToca=()=>{if(!RT.hayDatos())return false;const b=store.get('bkfecha',null),p=store.get('bkpos',null);if(p&&dias(p)<7)return false;return !b||dias(b)>=30};
+RT.copiaTxt=()=>{const b=store.get('bkfecha',null);return b?'Tu última copia fue hace '+dias(b)+' días. Si cambias de teléfono, la necesitarás.':'Lo que escribes vive solo en este teléfono. Guárdalo en Archivos o en iCloud.'};
+RT.copiaHtml=()=>RT.copiaToca()?'<div class="card tint rt"><b>Guarda una copia de tus notas</b><p class="small" style="margin:4px 0 8px">'+esc(RT.copiaTxt())+'</p><div class="row" style="margin:0"><button class="btn" data-act="bk">Guardar copia</button><button class="btn ghost" data-d8="bkpos">Más tarde</button></div><p class="note" id="bkmsg" style="margin:6px 0 0"></p></div>':'';
+
+/* --- Eventos --- */
+document.addEventListener('change',e=>{const s=e.target.closest('[data-d8="voz"]');if(s){store.set('voz',s.value);VOZ.probar()}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d8]');if(!b||b.tagName==='SELECT')return;const a=b.dataset.d8,v=b.dataset.v;
+  if(a==='vozv'){store.set('vozv',+v);$('#shc').innerHTML=viewAjustes();VOZ.probar()}
+  else if(a==='probar')VOZ.probar();
+  else if(a==='r7'){const R=RT.r7();R.h[v]=dHoy();store.set('reto7',R);const o=oreDays();if(!o[dHoy()]){o[dHoy()]=true;store.set('ore',o)}celebrar();render(true)}
+  else if(a==='cuar'){const C=store.get('cuar',{});C[dHoy()]=1;store.set('cuar',C);celebrar();render(true)}
+  else if(a==='bkpos'){store.set('bkpos',dHoy());render(true)}
+  else if(a==='comp7'){AP.compartir('Te invito a un reto de 7 días para empezar a rezar, con la app Venga tu Reino (modo «Ven y verás»): '+location.origin+location.pathname)}
+});
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
