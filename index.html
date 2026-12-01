@@ -1015,6 +1015,17 @@ html.vyv .seg button{min-height:48px;font-size:1rem}
 .vvigl .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 .vvfin{margin:26px 0 8px;text-align:center}
 .vvfin p{margin:0}
+/* ===== Diseño 11: píldora del camino y engranaje ===== */
+.aa .ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.aa.modo{width:auto;right:64px;padding:0 14px 0 11px;gap:6px;border-radius:999px;font-family:var(--fb);font-size:.86rem;font-weight:600}
+.aa.modo .ic{width:18px;height:18px;color:#FFE39A}
+.ajtop{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.ajtop .btn{min-height:50px;padding:8px 10px;font-size:.92rem;gap:6px}
+#ajt{position:fixed;left:12px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:70;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:16px;background:#2A2316;color:#fff;font-size:.92rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s}
+#ajt.on{opacity:1;transform:none;pointer-events:auto}
+#ajt span{flex:1;display:block;line-height:1.4}
+#ajt .ic{color:#FFE39A;width:18px;height:18px;vertical-align:-3px;margin-right:4px}
+#ajt button{border:0;background:transparent;color:#FFE39A;font:inherit;font-weight:700;min-height:40px;padding:0 6px}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -3925,6 +3936,28 @@ VV.hoy=function(){
 document.addEventListener('click',e=>{const b=e.target.closest('[data-d10]');if(!b)return;const v=+b.dataset.v;
   if(b.dataset.d10==='r'){if(v<0){state.vvR=null}else if(v>=VV.ratoPasos().length){state.vvR=null;const o=oreDays();if(!o[dHoy()]){o[dHoy()]=true;store.set('ore',o)}celebrar()}else state.vvR=v;stopSpeak();render();window.scrollTo(0,0)}});
 document.addEventListener('click',e=>{if(e.target.closest('[data-act="tab"],[data-act="go"]'))state.vvR=null},true);
+/* ===== Diseño 11 (dic 2026): arriba, solo dos botones =====
+   El de la derecha (engranaje) abre Ajustes: letra, buscar, modo claro u oscuro, voz y lo demás.
+   A su lado, una píldora con el camino actual: ojo «Ven y verás» (Jn 1, 39: «vengan y lo verán») o llama «Apóstol» (el fuego del envío).
+   Al tocarla se cambia de camino, con un aviso de unos segundos para deshacer si fue sin querer.
+   Versión anterior: rama `antes-ajustes`. */
+const GEAR='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/><circle cx="12" cy="12" r="6.6"/></svg>';
+const AJ={};
+AJ.pill=()=>{const v=vyv();return '<button class="aa modo" data-d11="modo" aria-label="Camino actual: '+(v?'Ven y verás':'Apóstol')+'. Toca para cambiar a '+(v?'Apóstol':'Ven y verás')+'">'+(v?ic('eye'):ic('flame'))+'<span>'+(v?'Ven y verás':'Apóstol')+'</span></button>'};
+{const f=phHtml;phHtml=function(){let h=f.apply(this,arguments);
+  h=h.replace(/<button class="aa bus"[\s\S]*?<\/button>/,'').replace(/<button class="aa tm"[\s\S]*?<\/button>/,'');
+  return h.replace(/<button class="aa" data-act="aa"[^>]*>Aa<\/button>/,AJ.pill()+'<button class="aa" data-act="aa" aria-label="Ajustes: letra, buscar, modo oscuro y más">'+GEAR+'</button>')}}
+/* Ajustes: buscar y modo oscuro arriba de todo */
+{const f=viewAjustes;viewAjustes=function(){const dk=temaOscuro();return '<div class="ajtop"><button class="btn ghost" data-d11="bq">'+ic('search','sm')+' Buscar</button><button class="btn ghost" data-act="tmq">'+(dk?ic('sun','sm')+' Modo claro':ic('moon','sm')+' Modo oscuro')+'</button></div>'+f.apply(this,arguments)}}
+/* El interruptor grande ya no hace falta en Hoy: queda en Ajustes y en la píldora de arriba */
+{const f=VV.hoy;VV.hoy=function(){return f.apply(this,arguments).replace(/<div class="vvfin">[\s\S]*?<\/div><\/div>$/,'')}}
+{const f=AP.hoy;AP.hoy=h=>f(h).replace(/<div class="vvsw"[\s\S]*?<\/button><\/div>/,'')}
+AJ.toast=(txt,undo)=>{let e=$('#ajt');if(!e){document.body.insertAdjacentHTML('beforeend','<div id="ajt" role="status"></div>');e=$('#ajt')}
+  e.innerHTML='<span>'+txt+'</span>'+(undo?'<button data-d11="undo" data-v="'+undo+'">Deshacer</button>':'');e.classList.add('on');clearTimeout(AJ.tt);AJ.tt=setTimeout(()=>e.classList.remove('on'),5000)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d11]');if(!b)return;const a=b.dataset.d11;
+  if(a==='modo'){const antes=vyv()?'vyv':'apo',nuevo=antes==='vyv'?'apo':'vyv';VV.set(nuevo);window.scrollTo(0,0);AJ.toast(nuevo==='vyv'?ic('eye','sm')+' Estás en <b>Ven y verás</b>: lo básico, paso a paso':ic('flame','sm')+' Estás en <b>Apóstol</b>: la app completa',antes)}
+  else if(a==='undo'){VV.set(b.dataset.v);window.scrollTo(0,0);$('#ajt').classList.remove('on')}
+  else if(a==='bq'){cerrarAjustes();D3.abrirBusq()}});
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
