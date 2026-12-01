@@ -1,0 +1,21 @@
+name: Prueba de la app (iPhone simulado)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['index.html','datos.js','sw.js','assets/**','tareas/prueba-app.py','.github/workflows/prueba-app.yml']
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: America/Caracas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar Playwright y Chromium
+        run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Recorrer la app en los dos caminos
+        run: python tareas/prueba-app.py

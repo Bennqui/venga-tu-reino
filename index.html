@@ -1027,6 +1027,7 @@ html.vyv .seg button{min-height:48px;font-size:1rem}
 #ajt span{flex:1;display:block;line-height:1.4}
 #ajt .ic{color:#FFE39A;width:18px;height:18px;vertical-align:-3px;margin-right:4px}
 #ajt button{border:0;background:transparent;color:#FFE39A;font:inherit;font-weight:700;min-height:40px;padding:0 6px}
+.aptodo{margin-top:10px}.aptodo>summary{min-height:48px;color:var(--red);font-weight:600}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -3960,6 +3961,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d11]');if(
   if(a==='modo'){const antes=vyv()?'vyv':'apo',nuevo=antes==='vyv'?'apo':'vyv';VV.set(nuevo);window.scrollTo(0,0);AJ.toast(nuevo==='vyv'?ic('eye','sm')+' Estás en <b>Ven y verás</b>: lo básico, paso a paso':ic('flame','sm')+' Estás en <b>Apóstol</b>: la app completa',antes)}
   else if(a==='undo'){VV.set(b.dataset.v);window.scrollTo(0,0);$('#ajt').classList.remove('on')}
   else if(a==='bq'){cerrarAjustes();D3.abrirBusq()}});
+/* ===== Diseño 12 (dic 2026): «Te toca hoy» con máximo 3 cosas; el resto en «Ver todo» =====
+   Orden: lo tuyo y con fecha (dirección, retiro, actividades, retos) y lo de la hora (Ángelus), luego novena, Adviento, «¿Qué rezo ahora?» y recordatorios. */
+{const f=AP.hoy;AP.hoy=h=>{const o=f(h),W=document.createElement('div');W.innerHTML=o;const T=W.querySelector('.aptoca');if(!T)return o;
+  const U=[];[...T.children].forEach(el=>{if(el.classList.contains('apl'))[...el.querySelectorAll('.aprow')].forEach(r=>U.push(r));else U.push(el)});
+  const pr=el=>{if(el.classList.contains('aprow')){const t=el.textContent;return /dirección|retiro|Hoy:|Mañana:|Reto/i.test(t)?0:/Encuentro/.test(t)?4:/copia/i.test(t)?7:6}
+    if(el.classList.contains('angelus'))return 1;if(el.classList.contains('novnow'))return el.hasAttribute('data-act')?2:3;if(el.classList.contains('corona'))return 3;return 5};
+  U.sort((a,b)=>pr(a)-pr(b));
+  const caja=x=>x.classList.contains('aprow')?(()=>{const d=document.createElement('div');d.className='card apl';d.appendChild(x);return d})():x;
+  T.innerHTML='';U.slice(0,3).forEach(x=>T.appendChild(caja(x)));
+  if(U.length>3){const m=document.createElement('details');m.className='mini aptodo';m.innerHTML='<summary>Ver todo ('+(U.length-3)+' más)</summary><div class="in"></div>';U.slice(3).forEach(x=>m.querySelector('.in').appendChild(caja(x)));T.appendChild(m)}
+  return W.innerHTML}}
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
