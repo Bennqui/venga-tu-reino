@@ -1,0 +1,100 @@
+{
+ "clave": "santa-maria-madre-de-dios-ciclo-b",
+ "origen": "2027-01-01",
+ "celebracionOrigen": "Santa María, Madre de Dios",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Números 6, 22-27",
+   "resumen": "Dios le enseña a Moisés la bendición que Aarón y sus hijos deben dar al pueblo: que el Señor lo bendiga y lo guarde, que haga brillar su rostro sobre él, le muestre su gracia y le conceda la paz. Así invocarán su nombre sobre Israel, y él los bendecirá."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 66(67), 2-3. 5. 6 y 8",
+   "resumen": "El pueblo pide a Dios que tenga piedad y lo bendiga, para que todas las naciones conozcan su camino y su salvación, y todos los pueblos lo alaben porque gobierna con justicia."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Gálatas 4, 4-7",
+   "resumen": "Al llegar la plenitud de los tiempos, Dios envió a su Hijo, nacido de una mujer, para rescatarnos y hacernos hijos adoptivos. Dios puso en nuestros corazones el Espíritu de su Hijo, que clama «¡Abbá, Padre!»: ya no somos esclavos, sino hijos y herederos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Lucas 2, 16-21",
+   "resumen": "Los pastores van deprisa a Belén y encuentran a María, a José y al Niño acostado en el pesebre; cuentan lo que el ángel les dijo y todos se asombran. María guarda todo esto y lo medita en su corazón. A los ocho días, al circuncidar al Niño, le ponen el nombre de Jesús."
+  }
+ ],
+ "evangelio": {
+  "cita": "Lucas 2, 16-21",
+  "resumen": [
+   "Después del anuncio del ángel, los pastores no se quedan quietos: van de prisa a Belén. Allí encuentran exactamente lo que se les había dicho: a María, a José y al Niño acostado en un pesebre. Al verlo, comprenden que lo que habían escuchado de ese Niño era verdad, y lo cuentan a todos.",
+   "Quienes oyen a los pastores se quedan maravillados. Pero María hace algo distinto: guarda todas esas cosas y las medita en su corazón. No lo entiende todo de una vez, pero lo acoge, lo conserva y lo va rumiando en silencio, como quien guarda un tesoro.",
+   "Los pastores regresan a sus rebaños glorificando y alabando a Dios por todo lo que han visto y oído. A los ocho días, según la Ley de Moisés, el Niño es circuncidado y recibe el nombre de Jesús, el mismo que el ángel había anunciado antes de que fuera concebido en el seno de María."
+  ],
+  "contexto": "La circuncisión al octavo día era la señal de la alianza de Dios con Abraham, y en ese momento se le ponía nombre al niño. El nombre Jesús, en hebreo Yeshúa, significa «Dios salva». Por eso este Evangelio se lee en el octavo día de la Navidad: el 1 de enero cierra la Octava y la Iglesia celebra a María con su título más grande, Madre de Dios, proclamado por el Concilio de Éfeso en el año 431. Desde 1968, por deseo de san Pablo VI, este día es también la Jornada Mundial de la Paz.",
+  "significado": "La Iglesia empieza el año civil mirando a María, la Madre de Dios. Ella no es solo la madre de un hombre bueno: el Niño que lleva en brazos es el Hijo eterno de Dios hecho hombre, y por eso la llamamos Madre de Dios. San Pablo lo dice en la segunda lectura: Dios envió a su Hijo, nacido de una mujer, para que nosotros fuéramos hijos. La primera lectura nos regala la antigua bendición de Aarón, y hoy esa bendición tiene rostro: el rostro de Dios brilla sobre nosotros en Jesús. María nos enseña cómo recibir ese regalo: guardando y meditando en el corazón lo que Dios hace. Los pastores, en cambio, nos enseñan a salir corriendo a anunciarlo. Empezar el año así es ponerlo entero bajo la mirada de Dios y en las manos de nuestra Madre.",
+  "hoy": [
+   "Antes de los abrazos de Año Nuevo, reza con tu familia la bendición de Números 6, 24-26 sobre cada uno, y encomienden el año a la Virgen María.",
+   "Escoge un momento de silencio hoy, como María, para repasar con Dios lo que viviste en 2026: da gracias, pide perdón y entrégale el año que empieza.",
+   "Por ser la Jornada Mundial de la Paz, reza un misterio del Rosario por la paz en Venezuela y en el mundo, y haz las paces con alguien con quien estés distanciado."
+  ],
+  "pregunta": "¿Qué cosas que Dios ha hecho en mi vida este año necesito guardar y meditar en mi corazón, como María, en lugar de dejarlas pasar?",
+  "oracion": "Santa María, Madre de Dios y Madre mía, pongo en tus manos este año que comienza. Enséñame a guardar en el corazón lo que Dios hace en mi vida y a anunciarlo con la alegría de los pastores. Que tu Hijo Jesús nos bendiga y nos dé su paz a mi familia, a Barquisimeto y a Venezuela. Amén.",
+  "sencillo": [
+   "Los pastores corren a Belén y encuentran a Jesús recién nacido con María y José.",
+   "María guarda todo en su corazón y lo piensa en silencio, y al Niño le ponen por nombre Jesús.",
+   "Empezamos el año pidiendo a Dios su bendición y su paz, de la mano de María, la Madre de Jesús."
+  ],
+  "preguntaSencilla": "¿Qué le pido a Dios para este año que empieza?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 66(67), 2-3. 5. 6 y 8",
+   "respuesta": "Que Dios tenga piedad y nos bendiga."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Lucas",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Los pastores en Belén y el nombre de Jesús",
+   "resumen": "Hoy no hay parábola: los pastores encuentran al Niño con María y José y alaban a Dios, María guarda todo en su corazón, y a los ocho días el Niño recibe el nombre de Jesús.",
+   "ensenanza": "María nos enseña a acoger a Dios en silencio y a meditar lo que hace en nuestra vida; los pastores, a anunciarlo con alegría."
+  },
+  "homilia": "Piensa en María como tu Madre y en lo que quieres poner en sus manos este año; escucha qué te dice Dios sobre la paz que debes construir.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "María conservaba todas estas cosas, meditándolas en su corazón",
+   "cita": "Lucas 2, 19"
+  },
+  "luces": [
+   "María es Madre de Dios porque su Hijo, Jesús, es Dios hecho hombre.",
+   "Guardar y meditar en el corazón: así se vive la fe en lo cotidiano.",
+   "Los pastores van de prisa y luego anuncian lo que vieron.",
+   "El nombre de Jesús significa Dios salva: el año empieza con su nombre."
+  ],
+  "conexion": {
+   "cita": "Lucas 2, 51",
+   "idea": "Años después, cuando encuentran a Jesús en el Templo, san Lucas repite que su madre conservaba todo en su corazón. María no medita una sola vez: lo hace toda la vida, aun cuando no entiende."
+  },
+  "ver": [
+   "¿Cómo estoy empezando este año: con prisa y ruido, o con un momento para Dios?",
+   "¿Qué lugar tiene la Virgen María en mi vida y en mi casa?",
+   "¿Dónde veo falta de paz: en mi familia, en mi trabajo, en Barquisimeto o en Venezuela?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a su Madre y cómo quiere que yo la mire?",
+   "¿Qué virtud de María necesito más: el silencio, la escucha o la confianza?",
+   "¿Soy constructor de paz o a veces alimento las divisiones a mi alrededor?"
+  ],
+  "actuar": [
+   "Conversión: cada noche de esta semana, dedicar cinco minutos a repasar el día con Dios, como María.",
+   "Apostolado: invitar a mi familia a rezar juntos un misterio del Rosario por la paz.",
+   "Escribir un propósito concreto para 2027 y ponerlo a los pies de una imagen de la Virgen."
+  ],
+  "compartir": "Me llamó la atención que María no hablaba mucho, sino que guardaba todo en el corazón. Yo empiezo los años con mucha prisa y muchos planes; este año quiero empezarlo con ella, en silencio, poniéndole a Dios lo que viene."
+ }
+}
