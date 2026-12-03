@@ -1,0 +1,94 @@
+{
+ "clave": "navidad-01-02",
+ "origen": "2027-01-02",
+ "celebracionOrigen": "Santos Basilio Magno y Gregorio Nacianceno, obispos y doctores de la Iglesia",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 2, 22-28",
+   "resumen": "San Juan advierte contra quien niega que Jesús es el Cristo, el Hijo: quien niega al Hijo tampoco tiene al Padre. Invita a permanecer en lo que se oyó desde el principio y en la unción recibida, que enseña todas las cosas, para tener confianza cuando el Señor venga."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 97(98), 1. 2-3ab. 3cd-4",
+   "resumen": "El pueblo canta al Señor un cántico nuevo por sus maravillas: ha dado a conocer su salvación a las naciones, se ha acordado de su misericordia y su fidelidad, y toda la tierra lo aclama."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 19-28",
+   "resumen": "Los sacerdotes y levitas enviados desde Jerusalén preguntan a Juan el Bautista quién es. Él confiesa que no es el Mesías, ni Elías, ni el Profeta: es la voz que grita en el desierto que se prepare el camino del Señor, y anuncia que en medio de ellos hay uno a quien no conocen."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 19-28",
+  "resumen": [
+   "Juan el Bautista está bautizando junto al río Jordán, y mucha gente acude a él. Desde Jerusalén, las autoridades religiosas envían a unos sacerdotes y levitas para averiguar quién es ese hombre que mueve a tantos.",
+   "Le preguntan si es el Mesías, si es Elías o si es el Profeta esperado. Juan responde con total claridad que no: no se atribuye nada que no le corresponde. Cuando insisten, se presenta con palabras del profeta Isaías: es solo una voz que grita en el desierto para que se prepare el camino del Señor.",
+   "Los fariseos le preguntan entonces por qué bautiza. Juan explica que él bautiza con agua, pero que en medio de ellos ya está alguien a quien no conocen, que viene detrás de él, y ante quien él no se siente digno ni de desatarle la correa de las sandalias. Todo esto sucede en Betania, al otro lado del Jordán."
+  ],
+  "contexto": "En tiempos de Jesús muchos judíos esperaban el regreso del profeta Elías, que según el profeta Malaquías vendría antes del día del Señor, y también a un Profeta como Moisés, anunciado en el Deuteronomio. Desatar las sandalias era el trabajo del esclavo más humilde de la casa. La frase de la voz que clama en el desierto viene del libro de Isaías, en el capítulo 40, donde se anuncia el consuelo de Dios para su pueblo.",
+  "significado": "En plena Navidad, cuando todavía contemplamos al Niño de Belén, el Evangelio nos presenta al testigo que lo señala ya adulto. Juan el Bautista es grande precisamente porque no se pone en el centro: sabe que es la voz y no la Palabra, el que prepara y no el que salva. La primera lectura toca el mismo punto: lo decisivo es confesar que Jesús es el Cristo, el Hijo de Dios, y permanecer en él. Hoy la Iglesia recuerda a san Basilio y san Gregorio Nacianceno, dos amigos que gastaron la vida defendiendo esa misma verdad sobre Jesús frente a quienes la negaban. Como el Bautista, no buscaron brillar ellos: quisieron que Cristo fuera conocido. Esa es también nuestra tarea: ser voz que apunta a Jesús en medio de un mundo que muchas veces no lo conoce.",
+  "hoy": [
+   "Antes de hablar de ti mismo en una conversación, pregúntate cómo puedes dejar que se note a Jesús en lo que dices y haces.",
+   "Haz un acto de humildad concreto: reconoce el mérito de otro, cede el protagonismo o pide perdón por haberte puesto en el centro.",
+   "Como Basilio y Gregorio, cuida una amistad que te acerque a Dios: escribe o llama hoy a un amigo con quien compartes la fe."
+  ],
+  "pregunta": "¿Mi vida señala a Jesús, como la de Juan el Bautista, o estoy más pendiente de que me vean a mí?",
+  "oracion": "Señor Jesús, que estás en medio de nosotros aunque muchas veces no te reconozcamos, hazme humilde como Juan el Bautista. Que mi palabra y mi vida sean una voz que prepare tu camino en mi casa, en mi trabajo y en Venezuela. Amén.",
+  "sencillo": [
+   "Unos enviados de Jerusalén le preguntan a Juan el Bautista si él es el salvador que esperaban.",
+   "Juan dice que no: él solo es una voz que prepara el camino, y el importante es Jesús, que ya está cerca.",
+   "Jesús nos invita a ser como Juan: personas humildes que ayudan a otros a encontrarlo."
+  ],
+  "preguntaSencilla": "¿A quién puedo ayudar hoy a acercarse a Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 97(98), 1. 2-3ab. 3cd-4",
+   "respuesta": "Los confines de la tierra han contemplado la salvación de nuestro Dios."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El testimonio de Juan el Bautista",
+   "resumen": "Hoy no hay parábola: los enviados de Jerusalén interrogan a Juan el Bautista, que confiesa no ser el Mesías y se presenta como la voz que prepara el camino del Señor.",
+   "ensenanza": "El verdadero testigo no se pone en el centro: señala a Jesús, que está en medio de nosotros aunque no lo conozcamos."
+  },
+  "homilia": "Escucha qué te pide Dios para ser voz que anuncia a Jesús, y piensa en cómo vivir la humildad del Bautista y la amistad en la fe de Basilio y Gregorio.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Yo soy la voz que grita en el desierto: Enderecen el camino del Señor",
+   "cita": "Juan 1, 23"
+  },
+  "luces": [
+   "Juan el Bautista es grande porque no se atribuye lo que no es suyo: es voz, no Palabra.",
+   "Jesús está en medio de nosotros, aunque muchas veces no lo reconozcamos.",
+   "Confesar que Jesús es el Cristo y permanecer en él es el centro de la fe.",
+   "Basilio y Gregorio muestran que una amistad puede ser camino de santidad."
+  ],
+  "conexion": {
+   "cita": "Juan 3, 30",
+   "idea": "Más adelante el mismo Bautista lo resume: Jesús tiene que crecer y yo tengo que disminuir. Es la regla de todo apóstol."
+  },
+  "ver": [
+   "En mi trabajo, ¿busco reconocimiento o busco servir bien y dejar ver a Dios en lo que hago?",
+   "En mi familia, ¿hay alguien que todavía no conoce a Jesús y a quien yo podría ayudar a acercarse?",
+   "Entre mis amigos de Barquisimeto, ¿tengo alguna amistad que me acerque a Dios como la de Basilio y Gregorio?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús la humildad de Juan, que no se apropia de un lugar que no es suyo?",
+   "¿Qué virtud está en juego aquí: la humildad, la veracidad o la fortaleza para dar testimonio?",
+   "¿En qué momentos me pongo yo en el centro en lugar de señalar a Cristo?"
+  ],
+  "actuar": [
+   "Conversión: hoy ceder el protagonismo en una conversación y reconocer sinceramente lo bueno de otra persona.",
+   "Apostolado: escribirle a un amigo para compartirle una frase del Evangelio de hoy o invitarlo a la Misa del domingo."
+  ],
+  "compartir": "A mí me tocó mucho que Juan el Bautista dijera con sencillez: no soy yo. A veces quiero que me vean y me feliciten, y olvido que lo importante es que se vea a Jesús. Esta semana quiero ser más voz y menos protagonista."
+ }
+}
