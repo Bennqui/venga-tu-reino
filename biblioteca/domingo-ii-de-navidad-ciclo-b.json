@@ -1,0 +1,99 @@
+{
+ "clave": "domingo-ii-de-navidad-ciclo-b",
+ "origen": "2027-01-03",
+ "celebracionOrigen": "II Domingo después de Navidad",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Eclesiástico (Sirácide) 24, 1-2. 8-12",
+   "resumen": "La Sabiduría de Dios toma la palabra y se alaba en medio de su pueblo. Cuenta que el Creador le mandó poner su tienda en Jacob y echar raíces en Israel, y que en Jerusalén, la ciudad amada, ejerce su poder."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 147, 12-13. 14-15. 19-20",
+   "resumen": "Jerusalén alaba a su Dios, que la protege, le da paz y la sacia con lo mejor del trigo. Su palabra corre veloz por la tierra, y a Israel le ha revelado sus mandatos como a ningún otro pueblo."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Efesios 1, 3-6. 15-18",
+   "resumen": "San Pablo bendice a Dios Padre, que en Cristo nos eligió antes de crear el mundo para ser santos y nos destinó a ser sus hijos. Luego reza para que Dios dé a los cristianos espíritu de sabiduría y les ilumine el corazón, y así comprendan la esperanza a la que han sido llamados."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 1-18",
+   "resumen": "San Juan abre su Evangelio contemplando a la Palabra, que existía desde el principio junto a Dios y era Dios. Por ella se hizo todo, en ella estaba la vida y la luz de los hombres. Esa Palabra se hizo carne y puso su morada entre nosotros, y de su plenitud todos hemos recibido gracia tras gracia."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 1-18",
+  "resumen": [
+   "San Juan empieza su Evangelio no en Belén, sino en la eternidad: en el principio ya existía la Palabra, que estaba junto a Dios y era Dios. Todo fue hecho por medio de ella, y nada de lo que existe se hizo sin ella. En ella estaba la vida, y esa vida es la luz que brilla en las tinieblas sin que las tinieblas la puedan apagar.",
+   "Dios envió a un hombre, Juan el Bautista, como testigo de la luz, para que todos creyeran por él. La luz verdadera venía al mundo, pero el mundo no la reconoció, y los suyos no la recibieron. Sin embargo, a todos los que la recibieron y creen en su nombre, les dio el poder de llegar a ser hijos de Dios.",
+   "Y la Palabra se hizo carne y habitó entre nosotros; hemos visto su gloria, llena de gracia y de verdad. De su plenitud todos hemos recibido gracia sobre gracia: la Ley se dio por medio de Moisés, pero la gracia y la verdad nos llegaron por Jesucristo. A Dios nadie lo ha visto nunca; el Hijo único, que está junto al Padre, es quien nos lo ha dado a conocer."
+  ],
+  "contexto": "Este pasaje es el prólogo del Evangelio de san Juan, escrito en griego. Juan llama a Jesús «Logos», que se traduce como Palabra o Verbo. Sus primeras palabras, «En el principio», repiten a propósito el comienzo del Génesis: el mismo Dios que creó el mundo con su palabra ahora la envía hecha hombre. Cuando dice que la Palabra «habitó» entre nosotros, el texto griego evoca la tienda en que Dios acompañaba a Israel en el desierto. Estas lecturas son las mismas en los tres ciclos (A, B y C); este año corresponde al Ciclo B.",
+  "significado": "Este segundo domingo de Navidad nos invita a mirar el pesebre con más hondura: el Niño de Belén es la Palabra eterna de Dios hecha carne. La primera lectura hablaba de la Sabiduría que pone su tienda en medio del pueblo; en Jesús esa promesa se cumple del todo, porque Dios mismo viene a vivir con nosotros. San Pablo nos recuerda para qué vino: para que seamos hijos de Dios, elegidos y amados desde antes de la creación del mundo. Pero el Evangelio también advierte algo serio: la luz vino a los suyos y no la recibieron. La Navidad no es solo un recuerdo bonito; es una pregunta sobre si dejamos entrar a Jesús en nuestra vida. Quien lo recibe, recibe gracia sobre gracia y la dignidad de hijo de Dios.",
+  "hoy": [
+   "Lee despacio el prólogo de san Juan (Juan 1, 1-18) y quédate con la frase que más te toque; repítela varias veces durante el día.",
+   "Antes de que se recojan los adornos de Navidad, detente un momento ante el pesebre de tu casa y dile a Jesús que quieres recibirlo de verdad, no solo celebrarlo.",
+   "Sé luz para alguien hoy: una llamada, una visita o una palabra de ánimo a un familiar o vecino de Barquisimeto que esté pasando por tinieblas."
+  ],
+  "pregunta": "¿En qué parte de mi vida todavía no he dejado entrar la luz de Jesús, como aquellos que no lo recibieron?",
+  "oracion": "Señor Jesús, Palabra eterna del Padre hecha carne, gracias por venir a poner tu morada entre nosotros. Quiero recibirte en mi corazón y vivir como hijo de Dios. Que tu luz venza las tinieblas de mi vida y de mi país. Amén.",
+  "sencillo": [
+   "Antes de que existiera el mundo, ya estaba Jesús, la Palabra de Dios.",
+   "Esa Palabra se hizo hombre y vino a vivir entre nosotros como una luz.",
+   "Quien recibe a Jesús en su vida se convierte en hijo de Dios."
+  ],
+  "preguntaSencilla": "¿Dejo que Jesús sea la luz de mi día?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 147, 12-13. 14-15. 19-20",
+   "respuesta": "El Verbo se hizo carne y habitó entre nosotros."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "El prólogo de san Juan: la Palabra se hizo carne",
+   "resumen": "Hoy no hay parábola: san Juan contempla a la Palabra eterna de Dios, por quien todo fue hecho, que vino al mundo como luz y se hizo hombre para que quienes la reciben lleguen a ser hijos de Dios.",
+   "ensenanza": "El Niño de Belén es Dios mismo que viene a vivir con nosotros; recibirlo con fe nos hace hijos de Dios."
+  },
+  "homilia": "Escucha pensando en esta pregunta: ¿recibo a Jesús como la luz de mi vida o lo dejo afuera, como los que no lo recibieron?",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Y la Palabra se hizo carne y habitó entre nosotros",
+   "cita": "Juan 1, 14"
+  },
+  "luces": [
+   "Jesús no empezó en Belén: es la Palabra eterna de Dios, que existe desde siempre.",
+   "Dios no se quedó lejos: puso su tienda en medio de nosotros.",
+   "La luz vino al mundo, pero hay que recibirla; Dios no se impone.",
+   "Quien recibe a Jesús recibe la dignidad de hijo de Dios y gracia sobre gracia."
+  ],
+  "conexion": {
+   "cita": "Génesis 1, 1-3",
+   "idea": "Juan empieza su Evangelio con las mismas palabras del Génesis. Allí Dios crea el mundo con su palabra y hace la luz; en Jesús, esa misma Palabra viene a hacer nueva la creación y a iluminar a todo hombre."
+  },
+  "ver": [
+   "¿Qué tinieblas veo hoy en mi familia, en mi trabajo o en Venezuela que necesitan la luz de Cristo?",
+   "¿Hay momentos en que, como los suyos del Evangelio, no reconozco a Jesús cuando llega a mi vida?",
+   "¿Vivo como hijo de Dios, con confianza y dignidad, o como alguien que se siente solo y sin rumbo?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quienes no lo reciben: los rechaza o sigue ofreciéndoles su luz?",
+   "¿Qué virtud está en juego al recibir a Jesús: la fe, la humildad, la apertura del corazón?",
+   "¿Qué me impide a mí dejar entrar del todo a Jesús en algún área concreta de mi vida?"
+  ],
+  "actuar": [
+   "Conversión: dedicar cada mañana de esta semana cinco minutos a leer un versículo del prólogo de Juan y ofrecerle a Jesús ese día.",
+   "Apostolado: compartir con un amigo o familiar que se ha alejado de la fe que Jesús es luz y no condena, y ofrecerme a acompañarlo a Misa."
+  ],
+  "compartir": "A mí me impresiona que Dios no se quedó lejos, sino que vino a vivir entre nosotros. Esta semana me di cuenta de que a veces celebro la Navidad pero no le abro de verdad la puerta a Jesús. Quiero recibirlo en lo concreto de mi día."
+ }
+}
