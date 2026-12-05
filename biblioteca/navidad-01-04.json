@@ -1,0 +1,95 @@
+{
+ "clave": "navidad-01-04",
+ "origen": "2027-01-04",
+ "celebracionOrigen": "Lunes del Tiempo de Navidad (antes de la Epifanía)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 3, 7-10",
+   "resumen": "San Juan pide a sus hijos que no se dejen engañar: quien practica la justicia es justo, y quien vive en el pecado se pone del lado del diablo. El Hijo de Dios se manifestó para deshacer las obras del diablo, y a los hijos de Dios se les reconoce porque obran el bien y aman a su hermano."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 97(98), 1bcde. 7-8. 9",
+   "resumen": "Se invita a cantar al Señor un cántico nuevo por sus maravillas y su victoria; el mar, los ríos y los montes se alegran porque el Señor viene a gobernar la tierra con justicia."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 35-42",
+   "resumen": "Juan el Bautista señala a Jesús como el Cordero de Dios, y dos de sus discípulos lo siguen. Jesús les pregunta qué buscan y los invita a ir a ver dónde vive; se quedan con él ese día. Andrés lleva luego a su hermano Simón, y Jesús le da un nombre nuevo: Cefas, que significa Pedro."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 35-42",
+  "resumen": [
+   "Juan el Bautista está de pie con dos de sus discípulos. Cuando ve pasar a Jesús, lo mira y dice: «Este es el Cordero de Dios». Los dos discípulos lo escuchan y, sin pensarlo mucho, empiezan a seguir a Jesús.",
+   "Jesús se da vuelta, ve que lo siguen y les hace una pregunta sencilla: qué buscan. Ellos le preguntan dónde vive, y Jesús responde con una invitación: «Vengan a ver». Van con él, ven dónde vive y se quedan con él aquel día. El evangelista recuerda hasta la hora: eran como las cuatro de la tarde.",
+   "Uno de los dos era Andrés, hermano de Simón Pedro. Lo primero que hace es buscar a su hermano y contarle que han encontrado al Mesías. Lo lleva a Jesús, y Jesús lo mira y le dice que se llamará Cefas, que quiere decir Pedro, es decir, piedra."
+  ],
+  "contexto": "Cefas es una palabra aramea que significa «roca» o «piedra»; en griego se traduce Petros, de donde viene el nombre Pedro. En la Biblia, cuando Dios cambia el nombre de alguien, como a Abrán o a Jacob, le está confiando una misión nueva. Muchos estudiosos piensan que el otro discípulo, que no se nombra, es el propio Juan, el autor del Evangelio, y por eso recuerda con tanto detalle la hora de aquel primer encuentro.",
+  "significado": "Seguimos en Navidad, contemplando a Dios que se hizo cercano para que pudiéramos encontrarlo. El Evangelio de hoy muestra cómo empieza ese encuentro: alguien señala a Jesús, uno se acerca con curiosidad, y Jesús no responde con una teoría sino con una invitación a estar con él. La fe cristiana nace así, de un encuentro personal que cambia la vida y que enseguida se comparte, como hizo Andrés con su hermano. La primera lectura completa la escena: quien ha conocido al Hijo de Dios se reconoce porque obra el bien y ama a su hermano. Y el Hijo de Dios vino precisamente para deshacer las obras del mal. Pedro recibe un nombre nuevo porque el encuentro con Jesús siempre trae una misión.",
+  "hoy": [
+   "Dedica hoy unos minutos de silencio a estar con Jesús, como los discípulos que se quedaron con él aquella tarde, sin pedirle nada, solo acompañándolo.",
+   "Como Andrés, comparte con alguien de tu familia algo bueno que Dios ha hecho en tu vida esta Navidad.",
+   "Antes de dormir, responde con sinceridad la pregunta de Jesús: ¿qué estoy buscando de verdad?"
+  ],
+  "pregunta": "Si Jesús me preguntara hoy «¿qué buscas?», ¿qué le respondería con honestidad?",
+  "oracion": "Señor Jesús, Cordero de Dios, quiero seguirte como Andrés y Juan, y quedarme contigo. Enséñame a buscarte cada día y a llevar a mis hermanos hasta ti, como Andrés llevó a Pedro. Amén.",
+  "sencillo": [
+   "Juan el Bautista ve pasar a Jesús y les dice a sus amigos que él es el enviado de Dios.",
+   "Dos de ellos siguen a Jesús, pasan la tarde con él y quedan tan contentos que van a contárselo a otros.",
+   "Jesús también nos invita a nosotros: Ven, pasa tiempo conmigo y conóceme."
+  ],
+  "preguntaSencilla": "¿Qué busco yo en mi vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 97(98), 1bcde. 7-8. 9",
+   "respuesta": "Los confines de la tierra han contemplado la salvación de nuestro Dios."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "Los primeros discípulos",
+   "resumen": "Hoy no hay parábola: Andrés y otro discípulo siguen a Jesús por indicación de Juan el Bautista, se quedan con él, y Andrés lleva a su hermano Simón, a quien Jesús llama Pedro.",
+   "ensenanza": "La fe empieza con un encuentro personal con Jesús, y quien lo encuentra no puede guardárselo: lo comparte."
+  },
+  "homilia": "Escucha cómo Jesús te invita a ir y ver, y piensa a quién podrías llevar tú hasta él, como Andrés llevó a su hermano.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Hemos encontrado al Mesías",
+   "cita": "Juan 1, 41"
+  },
+  "luces": [
+   "Jesús no da una lección: invita a estar con él, «Vengan a ver».",
+   "La pregunta de Jesús, «¿qué buscan?», sigue dirigida a cada uno de nosotros.",
+   "Quien encuentra a Jesús lo comparte enseguida, como Andrés con su hermano.",
+   "Jesús da a Simón un nombre nuevo y una misión: el encuentro con él cambia la vida."
+  ],
+  "conexion": {
+   "cita": "Mateo 16, 18",
+   "idea": "Lo que empieza hoy con un nombre nuevo se cumple cuando Jesús le dice a Pedro que sobre esa piedra edificará su Iglesia. Aquel primer encuentro era ya el comienzo de una misión para todos."
+  },
+  "ver": [
+   "¿Cuánto tiempo paso de verdad con Jesús durante la semana, en oración o en la Misa, sin prisas?",
+   "¿Hay alguien en mi familia o en mi trabajo a quien nunca le he hablado de mi fe?",
+   "¿Qué estoy buscando en estos días de vacaciones y fin de año: descanso, diversión, sentido?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quien se acerca a él con curiosidad o con dudas?",
+   "¿Qué virtud vivió Andrés al llevar a su hermano a Jesús: la caridad, la valentía, la alegría?",
+   "¿Me parezco más al discípulo que se queda con Jesús o al que solo pasa de largo?"
+  ],
+  "actuar": [
+   "Conversión: reservar cada día de esta semana diez minutos de oración tranquila con el Evangelio.",
+   "Apostolado: invitar a un familiar o amigo a la Misa de la Epifanía el miércoles.",
+   "Contarle a alguien, con sencillez, cómo conocí a Jesús o cómo me acerqué al Regnum Christi."
+  ],
+  "compartir": "A mí me llegó mucho la pregunta de Jesús: qué buscan. Me di cuenta de que a veces busco muchas cosas y me olvido de quedarme con él. Esta semana quiero hacer como Andrés y hablarle de Jesús a mi hermano."
+ }
+}
