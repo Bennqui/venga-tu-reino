@@ -1,0 +1,95 @@
+{
+ "clave": "navidad-01-05",
+ "origen": "2027-01-05",
+ "celebracionOrigen": "Martes del Tiempo de Navidad (antes de la Epifanía)",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 3, 11-21",
+   "resumen": "San Juan recuerda el mensaje oído desde el principio: que nos amemos unos a otros, no como Caín, que mató a su hermano. El amor verdadero no se queda en palabras: se demuestra con obras y en verdad, como Cristo, que dio su vida por nosotros."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 99(100), 1-2. 3. 4. 5",
+   "resumen": "Toda la tierra es invitada a aclamar al Señor y a servirlo con alegría, porque él nos hizo y somos su pueblo; su bondad y su misericordia son eternas."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 43-51",
+   "resumen": "Jesús llama a Felipe, y Felipe va a buscar a Natanael para decirle que ha encontrado a aquel de quien hablaron Moisés y los profetas. Natanael duda porque Jesús viene de Nazaret, pero acepta ir a ver; Jesús le muestra que lo conoce desde antes, y Natanael lo reconoce como Hijo de Dios y Rey de Israel."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 43-51",
+  "resumen": [
+   "Jesús decide ir a Galilea, encuentra a Felipe y le dice una sola palabra: «Sígueme». Felipe era de Betsaida, el mismo pueblo de Andrés y de Pedro. Enseguida busca a su amigo Natanael y le cuenta, emocionado, que han encontrado a aquel de quien escribieron Moisés y los profetas: Jesús, el hijo de José, de Nazaret.",
+   "Natanael no se convence fácilmente y responde con ironía: de Nazaret, un pueblito sin fama, ¿puede salir algo bueno? Felipe no discute; solo le dice: «Ven y verás». Cuando Jesús ve llegar a Natanael, lo elogia como un israelita de verdad, un hombre sin engaño. Natanael, sorprendido, le pregunta de dónde lo conoce, y Jesús le dice que lo vio cuando estaba debajo de la higuera, antes de que Felipe lo llamara.",
+   "Al sentirse conocido así, Natanael pasa de la duda a la fe y exclama que Jesús es el Hijo de Dios, el Rey de Israel. Jesús le responde que verá cosas mucho mayores: verán el cielo abierto y a los ángeles de Dios subir y bajar sobre el Hijo del hombre."
+  ],
+  "contexto": "Las palabras finales de Jesús recuerdan el sueño de Jacob en Betel (Génesis 28, 12), en el que una escalera unía la tierra con el cielo y los ángeles subían y bajaban por ella. Jesús se presenta como esa escalera: en él, Dios y los hombres vuelven a encontrarse. La tradición de la Iglesia suele identificar a Natanael con el apóstol Bartolomé, porque en las listas de los Doce aparece junto a Felipe. Nazaret era entonces una aldea pequeña que no aparece en el Antiguo Testamento, y por eso Natanael no esperaba de ella al Mesías.",
+  "significado": "En estos días de Navidad contemplamos a Dios que se hace cercano y sale a buscarnos. El Evangelio de hoy lo muestra: Jesús toma la iniciativa con Felipe, y Felipe a su vez lleva a su amigo. Natanael llega con sus prejuicios, pero descubre que Jesús ya lo conocía y lo amaba antes de que él se acercara. La fe nace cuando uno se sabe mirado y conocido por Dios. La primera lectura completa la escena: quien ha encontrado a Cristo se reconoce porque ama a sus hermanos con obras y no solo con palabras. Y mañana, en la Epifanía, celebraremos que ese Niño se manifiesta a todos los pueblos, como el cielo abierto que Jesús promete a Natanael.",
+  "hoy": [
+   "Si alguien cercano tiene dudas sobre la fe, no discutas: invítalo con sencillez a ver, por ejemplo a la Misa de la Epifanía de mañana.",
+   "Antes de juzgar a alguien por su origen, su barrio o su pasado, recuerda que de Nazaret salió el Salvador.",
+   "Haz hoy un gesto concreto de amor con obras, como pide san Juan: una ayuda, una visita, una llamada a quien lo necesita."
+  ],
+  "pregunta": "¿Qué prejuicio o duda me impide acercarme más a Jesús, y a quién podría yo decirle hoy: ven y verás?",
+  "oracion": "Señor Jesús, tú me conoces desde antes de que yo te buscara, como conociste a Natanael debajo de la higuera. Quita mis prejuicios y mis dudas, y dame la alegría de Felipe para llevar a otros hasta ti. Amén.",
+  "sencillo": [
+   "Jesús llama a Felipe, y Felipe corre a contarle a su amigo Natanael que encontró al Salvador.",
+   "Natanael duda, pero Felipe le dice: «Ven y verás»; al conocer a Jesús, Natanael descubre que Jesús ya lo conocía.",
+   "Jesús también te conoce y te quiere, y te invita a acercarte a él sin miedo."
+  ],
+  "preguntaSencilla": "¿A quién podrías invitar hoy a conocer a Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 99(100), 1-2. 3. 4. 5",
+   "respuesta": "Aclama al Señor, tierra entera."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "La vocación de Felipe y Natanael",
+   "resumen": "Hoy no hay parábola: Jesús llama a Felipe, que lleva a su amigo Natanael; este llega con dudas, pero al descubrir que Jesús lo conocía lo reconoce como Hijo de Dios.",
+   "ensenanza": "Dios nos conoce antes de que lo busquemos, y la mejor manera de anunciarlo es invitar a otros a encontrarse con él."
+  },
+  "homilia": "Piensa en las dudas o prejuicios que tú mismo has tenido sobre la fe, y en cómo Jesús te ha ido mostrando que te conoce y te quiere.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Ven y verás",
+   "cita": "Juan 1, 46"
+  },
+  "luces": [
+   "Jesús toma la iniciativa: busca a Felipe y le dice «Sígueme».",
+   "Felipe no discute con su amigo: lo invita a ver por sí mismo.",
+   "Jesús conoce a Natanael antes de que llegue; la fe nace al sentirse conocido y amado.",
+   "Jesús es la escalera entre el cielo y la tierra: en él Dios y los hombres se encuentran."
+  ],
+  "conexion": {
+   "cita": "Génesis 28, 12",
+   "idea": "Jacob soñó con una escalera que unía la tierra y el cielo, por la que subían y bajaban los ángeles. Jesús le dice a Natanael que esa escalera es él mismo: en Cristo el cielo queda abierto para nosotros."
+  },
+  "ver": [
+   "¿Tengo algún prejuicio con personas por su origen, su barrio o su manera de pensar, como Natanael con Nazaret?",
+   "¿A qué amigo, compañero de trabajo o familiar podría invitar a conocer a Jesús o a mi equipo del Regnum Christi?",
+   "¿Me siento conocido y querido por Dios, o lo veo lejano de mi vida diaria en Barquisimeto?"
+  ],
+  "juzgar": [
+   "¿Cómo trata Jesús a Natanael, que llegó con dudas y hasta con ironía?",
+   "¿Qué virtud vivió Felipe al invitar a su amigo: la caridad, la sencillez, la valentía?",
+   "¿Mi manera de hablar de la fe se parece a la de Felipe, que invita, o a una discusión que aleja?"
+  ],
+  "actuar": [
+   "Conversión: pedirle hoy a Jesús que me libre de un prejuicio concreto que tengo hacia alguien.",
+   "Apostolado: invitar personalmente a una persona a la Misa de la Epifanía de mañana, con un sencillo «ven y verás».",
+   "Hacer esta semana un gesto de amor con obras por alguien que lo necesite, como pide san Juan."
+  ],
+  "compartir": "Me tocó mucho que Felipe no discutió con Natanael, solo le dijo ven y verás. A veces yo quiero convencer con argumentos, y lo que hace falta es invitar. Esta semana quiero invitar a un amigo a la Misa de la Epifanía."
+ }
+}
