@@ -1,0 +1,100 @@
+{
+ "clave": "epifania-del-senor-ciclo-b",
+ "origen": "2027-01-06",
+ "celebracionOrigen": "Epifanía del Señor",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 60, 1-6",
+   "resumen": "El profeta invita a Jerusalén a levantarse y resplandecer, porque la gloria del Señor amanece sobre ella. Mientras las tinieblas cubren la tierra, los pueblos y los reyes caminarán hacia su luz, trayendo oro e incienso y proclamando las alabanzas del Señor."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 71(72), 1bc-2. 7-8. 10-11. 12-13",
+   "resumen": "El salmo canta al rey justo que Dios da a su pueblo: defenderá a los pobres, traerá la paz y todos los reyes de la tierra se postrarán ante él."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Efesios 3, 2-3a. 5-6",
+   "resumen": "San Pablo explica el misterio que Dios le reveló: que también los paganos, los que no eran del pueblo de Israel, comparten la misma herencia, forman un mismo cuerpo y participan de la promesa en Cristo Jesús por medio del Evangelio."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 2, 1-12",
+   "resumen": "Unos magos de Oriente llegan a Jerusalén siguiendo una estrella y preguntan por el rey de los judíos que acaba de nacer. Herodes se inquieta y, con engaño, les pide que le avisen; la estrella los guía hasta Belén, donde encuentran al Niño con María, lo adoran y le ofrecen oro, incienso y mirra, y regresan a su tierra por otro camino."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 2, 1-12",
+  "resumen": [
+   "Jesús nace en Belén de Judea en tiempos del rey Herodes. Unos magos venidos de Oriente llegan a Jerusalén y preguntan dónde está el rey de los judíos que acaba de nacer, porque han visto salir su estrella y vienen a adorarlo. La noticia inquieta a Herodes y a toda la ciudad.",
+   "Herodes reúne a los sumos sacerdotes y a los escribas, que le responden con el profeta Miqueas: el Mesías nacerá en Belén. Entonces llama en secreto a los magos, averigua cuándo apareció la estrella y los envía a Belén, pidiéndoles que le avisen cuando encuentren al niño, con el pretexto de ir también él a adorarlo.",
+   "Los magos se ponen en camino y la estrella va delante de ellos hasta detenerse sobre el lugar donde estaba el niño; al verla se llenan de una inmensa alegría. Entran en la casa, ven al niño con María, su madre, se postran y lo adoran, y le ofrecen oro, incienso y mirra. Avisados en sueños de que no volvieran a Herodes, regresan a su tierra por otro camino."
+  ],
+  "contexto": "La palabra epifanía viene del griego y significa manifestación: Dios se da a conocer a todos los pueblos en el Niño de Belén. Los magos eran, probablemente, sabios que estudiaban los astros en Persia o Babilonia; el Evangelio no dice que fueran reyes ni que fueran tres. La tradición pensó en tres por los tres regalos y los llamó reyes recordando el salmo de hoy y a Isaías, que hablan de reyes que traen dones. Los Padres de la Iglesia vieron en los regalos un anuncio de quién es Jesús: oro para el Rey, incienso para Dios y mirra, que se usaba para embalsamar, para el hombre que morirá por nosotros.",
+  "significado": "La Navidad nos mostró a Dios hecho niño; la Epifanía nos dice que ese niño no es solo para unos pocos, sino para todos los pueblos de la tierra. Isaías lo había anunciado: las naciones caminarán hacia la luz que amanece sobre Jerusalén. San Pablo lo explica como un misterio ya revelado: los que venían de lejos son ahora coherederos y miembros del mismo cuerpo. Los magos representan a toda la humanidad que busca la verdad: siguen la luz que tienen, preguntan, se dejan guiar por las Escrituras y, al encontrar a Jesús, se postran y le entregan lo mejor. Herodes, en cambio, tiene la información correcta pero no se mueve, porque teme perder su poder. Volver por otro camino significa que el encuentro con Cristo cambia la vida. Hoy la Iglesia también se reconoce misionera: la luz que recibimos es para llevarla a otros.",
+  "hoy": [
+   "Ofrécele hoy a Jesús un regalo concreto, como los magos: un tiempo de oración, una obra de caridad o algo que te cueste dejar.",
+   "Piensa en alguien que está lejos de la fe y reza por él por su nombre; si se da la ocasión, invítalo con sencillez a conocer a Jesús.",
+   "Si en tu casa se celebra la tradición de los Reyes, aprovéchala para contar a los niños quiénes fueron los magos y por qué adoraron a Jesús."
+  ],
+  "pregunta": "¿Qué estrella ha usado Dios en mi vida para llevarme hasta Jesús, y qué regalo le estoy ofreciendo yo ahora?",
+  "oracion": "Señor Jesús, luz de todos los pueblos, que guiaste a los magos con una estrella hasta tu presencia. Dame un corazón que te busque sin cansarse, que te adore con humildad y que vuelva a la vida por otro camino, llevando tu luz a los demás. Amén.",
+  "sencillo": [
+   "Unos sabios de un país lejano vieron una estrella especial y viajaron mucho para conocer al Rey que había nacido.",
+   "La estrella los llevó hasta Belén; allí encontraron a Jesús con María, lo adoraron y le dieron regalos.",
+   "Jesús vino para todos, también para los que están lejos, y nos invita a buscarlo y a darle lo mejor de nosotros."
+  ],
+  "preguntaSencilla": "¿Qué regalo le puedes dar hoy a Jesús?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 71(72), 1bc-2. 7-8. 10-11. 12-13",
+   "respuesta": "Se postrarán ante ti, Señor, todos los pueblos de la tierra."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La adoración de los magos",
+   "resumen": "Hoy no hay parábola: unos magos de Oriente siguen una estrella hasta Belén, encuentran al Niño con María, lo adoran y le ofrecen oro, incienso y mirra, mientras Herodes trama contra él.",
+   "ensenanza": "Jesús se manifiesta a todos los pueblos; quien lo busca con sinceridad lo encuentra, lo adora y vuelve a su vida por otro camino."
+  },
+  "homilia": "Escucha pensando en qué estrella te ha traído hasta aquí y qué regalo concreto quieres ofrecerle hoy a Jesús.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Vimos su estrella y hemos venido a adorarlo",
+   "cita": "Mateo 2, 2"
+  },
+  "luces": [
+   "Jesús se manifiesta a todos los pueblos: nadie queda fuera de su luz.",
+   "Los magos buscan, preguntan y se ponen en camino; la fe es un viaje.",
+   "Herodes sabe dónde nace el Mesías pero no va: tener información no es tener fe.",
+   "Quien encuentra a Jesús lo adora, le da lo mejor y vuelve por otro camino."
+  ],
+  "conexion": {
+   "cita": "Juan 8, 12",
+   "idea": "Jesús dirá un día que él es la luz del mundo y que quien lo sigue no camina en tinieblas. La estrella de los magos apuntaba a esa luz verdadera."
+  },
+  "ver": [
+   "¿Busco a Jesús de verdad, como los magos, o me conformo con saber cosas de él, como Herodes?",
+   "¿Qué estrellas, personas o momentos, me han acercado a Dios, quizá en mi familia, en el trabajo o en mi equipo del Regnum Christi?",
+   "¿Hay en Barquisimeto o en mi entorno personas que se sienten lejos de la Iglesia y a las que nadie ha invitado?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a los magos, que vienen de lejos y de otra cultura?",
+   "¿Qué virtud está en juego: la perseverancia en la búsqueda, la humildad para postrarse, la generosidad para ofrecer?",
+   "¿Mis miedos o comodidades se parecen a los de Herodes, que no quiso que nada cambiara?"
+  ],
+  "actuar": [
+   "Conversión: dedicar hoy un rato de adoración a Jesús, en el Santísimo o en casa, ofreciéndole algo concreto de mi vida.",
+   "Apostolado: rezar por una persona alejada de la fe e invitarla esta semana a la Misa o a una actividad de mi equipo.",
+   "Compartir la tradición de los Reyes con mi familia explicando el sentido de los tres regalos."
+  ],
+  "compartir": "Me impresionó que Herodes sabía todo, hasta el lugar exacto, y no se movió, mientras los magos viajaron desde lejos. Yo a veces sé mucho de la fe y me muevo poco. Quiero buscar a Jesús esta semana con más ganas y llevarle a alguien conmigo."
+ }
+}
