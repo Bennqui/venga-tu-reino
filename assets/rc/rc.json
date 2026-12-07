@@ -4,39 +4,39 @@
  "escudo": "assets/rc/escudo.png",
  "noticias": [
   {
+   "titulo": "Curso de espiritualidad del Regnum Christi 2027: profundizar el carisma para impulsar la misión",
+   "link": "https://regnumchristi.org/es/curso-espiritualidad-regnum-christi-2027/",
+   "fecha": "3 de diciembre de 2026",
+   "img": "assets/rc/n1.webp"
+  },
+  {
+   "titulo": "«Santos 2.0»: bajar a los santos de sus pedestales y redescubrir el poder transformador de la gracia",
+   "link": "https://regnumchristi.org/es/ser-santo-2-0/",
+   "fecha": "30 de noviembre de 2026",
+   "img": "assets/rc/n2.webp"
+  },
+  {
    "titulo": "«¡Fíense de Cristo!»: pasión, vocación y amistad en el mensaje de León XIV a los jóvenes en su viaje a Perú",
    "link": "https://regnumchristi.org/es/leon-xiv-jovenes-en-peru/",
    "fecha": "30 de noviembre de 2026",
-   "img": "assets/rc/n1.webp"
+   "img": "assets/rc/n3.webp"
   },
   {
    "titulo": "Claudia Festa: «Vivir la propia fe sin divisiones» desde la vocación matrimonial y familiar",
    "link": "https://regnumchristi.org/es/claudia-festa-fe-matrimonio-familia/",
    "fecha": "25 de noviembre de 2026",
-   "img": "assets/rc/n2.webp"
+   "img": "assets/rc/n4.webp"
   },
   {
    "titulo": "«Una misma misión»: la Red Internacional de Colegios aborda en Madrid sus desafíos educativos y elige nueva presidencia",
    "link": "https://regnumchristi.org/es/red-colegios-regnum-christi-asamblea-madrid/",
    "fecha": "25 de noviembre de 2026",
-   "img": "assets/rc/n3.webp"
+   "img": "assets/rc/n5.webp"
   },
   {
    "titulo": "«Detrás de cada acta hay personas y una misión»: Los secretarios territoriales se reúnen en Roma para fortalecer su servicio a la misión",
    "link": "https://regnumchristi.org/es/encuentro-secretarios-territoriales-roma/",
    "fecha": "25 de noviembre de 2026",
-   "img": "assets/rc/n4.webp"
-  },
-  {
-   "titulo": "Cristo Rey: ¿quién ocupa el trono de tu corazón?",
-   "link": "https://regnumchristi.org/es/cristo-rey-quien-ocupa-el-trono-de-tu-corazon/",
-   "fecha": "24 de noviembre de 2026",
-   "img": "assets/rc/n5.webp"
-  },
-  {
-   "titulo": "Gerardo González Estrada, laico consagrado: «Mi más grande ilusión: ser siempre fiel a Jesucristo»",
-   "link": "https://regnumchristi.org/es/gerardo-gonzalez-estrada-37-anos-vida-consagrada/",
-   "fecha": "22 de noviembre de 2026",
    "img": "assets/rc/n6.webp"
   }
  ],
