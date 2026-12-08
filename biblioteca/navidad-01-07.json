@@ -1,0 +1,95 @@
+{
+ "clave": "navidad-01-07",
+ "origen": "2027-01-07",
+ "celebracionOrigen": "Jueves después de la Epifanía",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 3, 22 – 4, 6",
+   "resumen": "San Juan enseña que el mandamiento de Dios es creer en Jesucristo y amarnos unos a otros. Advierte que no todo espíritu viene de Dios: el que confiesa que Jesucristo vino en la carne es de Dios, y el que es de Dios escucha a los apóstoles."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 2, 7-8. 10-12a",
+   "resumen": "Dios proclama a su Ungido como Hijo y le promete en herencia a todas las naciones; los reyes de la tierra son invitados a servir al Señor con temor y alegría."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Mateo 4, 12-17. 23-25",
+   "resumen": "Cuando arrestan a Juan, Jesús se va a Galilea, se establece en Cafarnaúm y comienza a predicar la conversión porque el Reino de los cielos está cerca; recorre la región enseñando y curando, y lo siguen multitudes."
+  }
+ ],
+ "evangelio": {
+  "cita": "Mateo 4, 12-17. 23-25",
+  "resumen": [
+   "Al enterarse de que Juan el Bautista había sido arrestado, Jesús se retira a Galilea. Deja Nazaret y se va a vivir a Cafarnaúm, junto al lago, en la región de Zabulón y Neftalí.",
+   "San Mateo ve en esto el cumplimiento de la profecía de Isaías: el pueblo que vivía en tinieblas vio una gran luz. Desde entonces Jesús empieza a predicar con un mensaje claro: conviértanse, porque el Reino de los cielos está cerca.",
+   "Jesús recorre toda Galilea enseñando en las sinagogas, anunciando la Buena Noticia y curando toda clase de enfermedades. Su fama se extiende por Siria, y le traen enfermos, endemoniados y paralíticos; grandes multitudes lo siguen desde Galilea, la Decápolis, Jerusalén, Judea y el otro lado del Jordán."
+  ],
+  "contexto": "Galilea, en el norte de Israel, era llamada «Galilea de los gentiles» porque allí vivían judíos mezclados con muchos paganos, y los judíos de Jerusalén la miraban con cierto desprecio. Las tierras de Zabulón y Neftalí habían sido las primeras en caer bajo los asirios, siglos antes. Que Jesús empiece justamente allí su predicación muestra que la luz llega primero a los que estaban más lejos.",
+  "significado": "Ayer celebramos la Epifanía: Jesús se manifestó a los Magos venidos de Oriente. Hoy San Mateo continúa la misma idea, pues Jesús es la luz que brilla para todos los pueblos, empezando por una tierra mezclada y despreciada. Su primera palabra es una invitación: conviértanse, porque el Reino está cerca. Convertirse no es solo dejar el pecado, sino girar la vida entera hacia Dios, que ya está actuando entre nosotros. Jesús no se queda en palabras: enseña, anuncia y cura, y así muestra que el Reino de Dios toca el cuerpo y el alma. La primera lectura completa el cuadro, porque el que cree en Jesucristo y ama a sus hermanos vive en esa luz. Cada vez que decimos «Venga tu Reino» pedimos que esta escena de Galilea se repita en nuestra vida y en nuestra ciudad.",
+  "hoy": [
+   "Identifica una zona de tu vida que todavía está «en tinieblas» (un rencor, un vicio, una tristeza) y preséntasela hoy a Jesús en oración.",
+   "Haz un acto concreto de conversión: confiésate si hace tiempo que no lo haces, o al menos haz un buen examen de conciencia esta noche.",
+   "Acércate a alguien que sufre (un enfermo, un vecino solo) con una visita, una llamada o una ayuda, como Jesús que recorría Galilea curando."
+  ],
+  "pregunta": "¿Qué tendría que cambiar en mi vida para que se note que el Reino de Dios está cerca de mí?",
+  "oracion": "Señor Jesús, luz del mundo, entra en las zonas oscuras de mi corazón y cámbialas con tu presencia. Dame la gracia de convertirme cada día y de llevar tu luz a los que sufren a mi alrededor. Amén.",
+  "sencillo": [
+   "Jesús se fue a vivir a una región que la gente miraba con desprecio, y allí empezó a predicar.",
+   "Su mensaje fue sencillo: cambien de vida, porque Dios está cerca de ustedes.",
+   "Recorría los pueblos enseñando y curando enfermos, y hoy también quiere traer luz a nuestra vida."
+  ],
+  "preguntaSencilla": "¿Qué cosa de mi vida quiero que Jesús ilumine hoy?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 2, 7-8. 10-12a",
+   "respuesta": "Te daré en herencia las naciones."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Mateo",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Jesús comienza a predicar en Galilea",
+   "resumen": "Hoy no hay parábola: tras el arresto de Juan, Jesús se establece en Cafarnaúm, empieza a predicar la conversión porque el Reino está cerca y recorre Galilea enseñando y curando, mientras lo siguen multitudes.",
+   "ensenanza": "La luz de Cristo llega primero a los que están lejos y en tinieblas, y nos pide una respuesta: convertirnos."
+  },
+  "homilia": "Escucha pensando en qué significa para ti hoy «conviértanse»: qué paso concreto te pide Jesús para acercarte más a su Reino.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Conviértanse, porque ya está cerca el Reino de los cielos.",
+   "cita": "Mateo 4, 17"
+  },
+  "luces": [
+   "Jesús empieza por los que estaban más lejos: nadie queda fuera de su luz.",
+   "Convertirse es girar toda la vida hacia Dios, no solo dejar algo malo.",
+   "El Reino se anuncia con palabras y con obras: Jesús enseña y cura.",
+   "Creer en Jesús y amar a los hermanos van juntos (1 Juan 3, 23)."
+  ],
+  "conexion": {
+   "cita": "Isaías 9, 1-2",
+   "idea": "Es la profecía que cita san Mateo: el pueblo que caminaba en tinieblas vio una gran luz. La misma luz que contemplamos en Navidad empieza ahora a recorrer los caminos de Galilea."
+  },
+  "ver": [
+   "¿Qué lugares o personas de Barquisimeto siento «lejos», como la Galilea de los gentiles, y cómo los miro?",
+   "¿Hay alguna oscuridad en mi trabajo o en mi familia que me cuesta presentarle a Dios?",
+   "¿Cuándo fue la última vez que di un paso real de conversión, y no solo un buen deseo?"
+  ],
+  "juzgar": [
+   "Jesús elige empezar en una tierra despreciada: ¿qué me dice eso de cómo ve él a los que la sociedad deja de lado?",
+   "¿Qué virtud está en juego: la humildad para reconocer mis tinieblas, o la caridad para acercarme a los que sufren?",
+   "Si Jesús pasara hoy por mi casa anunciando el Reino, ¿qué tendría que cambiar yo para recibirlo?"
+  ],
+  "actuar": [
+   "Conversión: esta semana me confesaré o haré cada noche un examen de conciencia de cinco minutos.",
+   "Apostolado: visitaré o llamaré a un enfermo o a alguien que está solo, y le ofreceré rezar por él.",
+   "Rezaré despacio un padrenuestro cada mañana, deteniéndome en «Venga tu Reino»."
+  ],
+  "compartir": "A mí me tocó que Jesús empezara a predicar en Galilea, una zona que muchos despreciaban. Me hizo pensar en las personas que yo mismo dejo de lado, y en que su luz es también para ellas. Quiero dar un paso concreto: llamar a un compañero enfermo que tengo olvidado."
+ }
+}
