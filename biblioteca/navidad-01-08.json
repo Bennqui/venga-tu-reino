@@ -1,0 +1,95 @@
+{
+ "clave": "navidad-01-08",
+ "origen": "2027-01-08",
+ "celebracionOrigen": "Viernes después de la Epifanía",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 4, 7-10",
+   "resumen": "San Juan nos invita a amarnos unos a otros, porque el amor viene de Dios y Dios es amor. El amor de Dios se manifestó en que envió a su Hijo único para que vivamos por medio de él y para el perdón de nuestros pecados."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 71(72), 1-2. 3-4ab. 7-8",
+   "resumen": "El salmo pide para el rey justicia y paz, que defienda a los pobres y que su reinado llegue de mar a mar: la Iglesia lo reza pensando en Cristo, Rey de todos los pueblos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 6, 34-44",
+   "resumen": "Jesús siente compasión de la multitud, que andaba como ovejas sin pastor; les enseña largamente y luego, con cinco panes y dos pescados, da de comer a cinco mil hombres, y sobran doce canastos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 6, 34-44",
+  "resumen": [
+   "Al bajar de la barca, Jesús ve una gran multitud que lo estaba esperando. Siente compasión de ellos, porque andaban como ovejas sin pastor, y se pone a enseñarles con calma muchas cosas.",
+   "Se hace tarde y el lugar está despoblado. Los discípulos le piden que despida a la gente para que vayan a comprar comida, pero Jesús les responde que ellos mismos les den de comer. Solo tienen cinco panes y dos pescados.",
+   "Jesús manda que la gente se siente en grupos sobre la hierba verde. Toma los panes y los pescados, levanta los ojos al cielo, pronuncia la bendición, parte los panes y se los da a los discípulos para que los repartan. Todos comen hasta quedar satisfechos, recogen doce canastos de sobras, y los que comieron eran cinco mil hombres."
+  ],
+  "contexto": "La imagen de las ovejas sin pastor viene del Antiguo Testamento: Moisés pidió a Dios un jefe para que el pueblo no quedara así (Números 27, 17), y el profeta Ezequiel anunció que Dios mismo pastorearía a su rebaño (Ezequiel 34). La multiplicación de los panes es el único milagro de Jesús que cuentan los cuatro evangelios, y los gestos de Jesús (tomar el pan, bendecir, partirlo y darlo) son los mismos que hará en la Última Cena.",
+  "significado": "Seguimos en los días que siguen a la Epifanía, y cada Evangelio muestra un nuevo rostro de Jesús que se manifiesta. Hoy se revela como el Buen Pastor que se conmueve ante la gente cansada y perdida. Antes de dar pan, Jesús da su palabra: primero enseña, luego alimenta. La primera lectura nos da la clave: Dios es amor, y ese amor se hizo visible en su Hijo. El milagro también nos compromete, porque Jesús no hace el milagro solo, sino que pide a sus discípulos que pongan lo poco que tienen y que repartan. Así anuncia la Eucaristía, donde él mismo se nos da como alimento, y nos enseña que el amor a Dios se demuestra compartiendo con los demás.",
+  "hoy": [
+   "Pon en manos de Jesús algo pequeño que tengas (tiempo, un talento, unos bolívares) y compártelo con alguien que lo necesite.",
+   "Antes de comer, haz una bendición con calma, dando gracias como Jesús levantó los ojos al cielo.",
+   "Mira con compasión, y no con fastidio, a alguien que hoy te busque o te pida ayuda."
+  ],
+  "pregunta": "¿Qué tengo yo, aunque me parezca poco, que Jesús me pide poner en sus manos para dar de comer a otros?",
+  "oracion": "Señor Jesús, Buen Pastor, que te compadeces de la multitud, enséñame con tu Palabra y aliméntame con tu Cuerpo. Toma lo poco que tengo, bendícelo y hazlo servir para los demás. Amén.",
+  "sencillo": [
+   "Mucha gente buscaba a Jesús y él sintió compasión, porque estaban como ovejas sin pastor.",
+   "Con solo cinco panes y dos pescados, Jesús dio de comer a miles de personas, y sobró.",
+   "Jesús hoy también cuida de ti y te pide compartir lo poco que tienes con los demás."
+  ],
+  "preguntaSencilla": "¿Qué puedo compartir hoy con alguien que lo necesita?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 71(72), 1-2. 3-4ab. 7-8",
+   "respuesta": "Se postrarán ante ti, Señor, todos los pueblos de la tierra."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "La multiplicación de los panes",
+   "resumen": "Hoy no hay parábola: Jesús se compadece de la multitud, les enseña y, con cinco panes y dos pescados que bendice y parte, da de comer a cinco mil hombres; sobran doce canastos.",
+   "ensenanza": "Jesús es el Buen Pastor que alimenta a su pueblo con su Palabra y con el pan, y nos pide poner lo poco que tenemos para que alcance para todos."
+  },
+  "homilia": "Escucha pensando en la Eucaristía: los mismos gestos de Jesús en el monte (tomar, bendecir, partir y dar) se repiten hoy en el altar para ti.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Denles ustedes de comer.",
+   "cita": "Marcos 6, 37"
+  },
+  "luces": [
+   "Jesús se conmueve ante la gente cansada y sin rumbo.",
+   "Primero da su Palabra, después el pan.",
+   "Jesús cuenta con lo poco que ponemos en sus manos.",
+   "El milagro anuncia la Eucaristía: él mismo es nuestro alimento."
+  ],
+  "conexion": {
+   "cita": "Juan 6, 35",
+   "idea": "Después de una multiplicación de los panes, Jesús explica que él es el pan de vida: quien va a él no tendrá hambre. El pan del monte apunta al Pan de la Eucaristía."
+  },
+  "ver": [
+   "¿A quién veo yo como oveja sin pastor en mi trabajo, en mi familia o en mi barrio?",
+   "¿Cuántas veces, como los discípulos, digo que despidan a la gente porque el problema no es mío?",
+   "En la Venezuela de hoy, con tantas necesidades, ¿qué tengo yo que podría compartir?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a la multitud, y cómo la miro yo?",
+   "¿Qué virtud está en juego aquí: la caridad, la confianza en Dios, la generosidad?",
+   "¿Creo de verdad que Jesús puede hacer mucho con lo poco que yo le doy?"
+  ],
+  "actuar": [
+   "Conversión: cada día de esta semana, dar gracias antes de comer con calma, pidiendo por los que no tienen pan.",
+   "Apostolado: compartir esta semana algo concreto (comida, tiempo o ayuda) con una persona necesitada que conozca.",
+   "Ir a Misa el domingo con la conciencia de que Jesús me alimenta con su Cuerpo."
+  ],
+  "compartir": "A mí me tocó mucho que Jesús les dijo a los discípulos que ellos mismos dieran de comer. A veces pienso que lo que tengo no alcanza para nada, pero Jesús multiplica lo poco cuando se lo entrego. Quiero empezar por compartir algo esta semana con un vecino."
+ }
+}
