@@ -1,0 +1,94 @@
+{
+ "clave": "navidad-01-09",
+ "origen": "2027-01-09",
+ "celebracionOrigen": "Sábado después de la Epifanía",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Juan 4, 11-18",
+   "resumen": "San Juan enseña que, si Dios nos ha amado tanto, también nosotros debemos amarnos unos a otros: así Dios permanece en nosotros. En el amor no hay temor, porque el amor perfecto echa fuera el miedo."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 71(72), 1-2. 10-11. 12-13",
+   "resumen": "El salmo canta al rey justo ante quien se postran los reyes de la tierra y que libra al pobre que clama: la Iglesia lo reza en estos días pensando en Cristo, a quien adoraron los Magos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 6, 45-52",
+   "resumen": "Después de dar de comer a la multitud, Jesús envía a sus discípulos en barca y se retira a orar. De madrugada, mientras ellos luchan contra el viento, va hacia ellos caminando sobre el agua y les dice que no tengan miedo."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 6, 45-52",
+  "resumen": [
+   "Justo después de multiplicar los panes, Jesús hace que sus discípulos suban a la barca y se adelanten hacia Betsaida, mientras él despide a la gente. Luego sube al monte a orar, solo.",
+   "Ya de noche, la barca está en medio del lago y los discípulos reman con mucho esfuerzo, porque el viento les es contrario. Jesús, desde tierra, los ve fatigados y, de madrugada, va hacia ellos caminando sobre el agua. Al verlo, creen que es un fantasma y gritan llenos de miedo.",
+   "Jesús les habla enseguida: «Ánimo, soy yo; no tengan miedo». Sube a la barca con ellos y el viento se calma. Ellos quedan asombrados, porque no habían entendido lo de los panes: su corazón seguía endurecido."
+  ],
+  "contexto": "La cuarta vigilia de la noche era, según la manera romana de contar las horas, el tramo final antes del amanecer, más o menos entre las tres y las seis. En el Antiguo Testamento solo Dios domina el mar y camina sobre sus olas (Job 9, 8), y su nombre es «Yo soy» (Éxodo 3, 14). Por eso el «soy yo» de Jesús sobre las aguas es una manera de revelar quién es él.",
+  "significado": "En estos días que siguen a la Epifanía, cada Evangelio nos muestra una nueva manifestación de Jesús. Ayer lo vimos dar pan a una multitud; hoy lo vemos dominar el mar y el viento, como solo Dios puede hacerlo. Antes de ir hacia sus amigos, Jesús ora: su fuerza nace de su unión con el Padre. Él ve a los discípulos cansados en medio de la noche, aunque ellos no lo vean a él, y llega justo cuando más lo necesitan. La primera lectura completa el mensaje: el amor perfecto echa fuera el temor. Quien sabe que Jesús está en su barca puede seguir remando sin miedo. Los discípulos no habían entendido el milagro de los panes; nosotros también necesitamos pedir un corazón abierto para reconocerlo en lo que vivimos.",
+  "hoy": [
+   "Si hoy enfrentas un problema que te cansa, dile a Jesús con sencillez: «Sube a mi barca».",
+   "Busca un momento de silencio para orar a solas, como hizo Jesús en el monte.",
+   "Repite varias veces durante el día las palabras de Jesús: «Ánimo, soy yo; no tengan miedo»."
+  ],
+  "pregunta": "¿Qué viento contrario está haciendo difícil mi camino, y en qué momento he dejado de ver que Jesús viene hacia mí?",
+  "oracion": "Señor Jesús, tú me ves cuando remo cansado y en medio de la noche. Sube a mi barca, calma mis vientos y quita de mi corazón todo miedo y toda dureza. Amén.",
+  "sencillo": [
+   "Los amigos de Jesús iban en una barca, de noche, y el viento no los dejaba avanzar.",
+   "Jesús llegó caminando sobre el agua y les dijo: Ánimo, soy yo, no tengan miedo.",
+   "Cuando subió con ellos, el viento se calmó: con Jesús cerca no tenemos que vivir con miedo."
+  ],
+  "preguntaSencilla": "¿Qué miedo quiero entregarle hoy a Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 71(72), 1-2. 10-11. 12-13",
+   "respuesta": "Se postrarán ante ti, Señor, todos los pueblos de la tierra."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús camina sobre el agua",
+   "resumen": "Hoy no hay parábola: se cuenta un milagro. Mientras los discípulos reman de noche contra el viento, Jesús va hacia ellos caminando sobre el lago, les dice que no tengan miedo, sube a la barca y el viento se calma.",
+   "ensenanza": "Jesús nunca deja de vernos, aun en la noche, y viene a nuestro encuentro: con él en la barca, el miedo deja paso a la confianza."
+  },
+  "homilia": "Piensa en qué tormenta de tu vida necesitas escuchar a Jesús decirte: Ánimo, soy yo.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Ánimo, soy yo; no tengan miedo",
+   "cita": "Marcos 6, 50"
+  },
+  "luces": [
+   "Jesús ora a solas antes de ir al encuentro de sus amigos.",
+   "Él nos ve cuando remamos cansados, aunque nosotros no lo veamos.",
+   "Su presencia calma el viento y quita el miedo.",
+   "Un corazón endurecido no reconoce lo que Dios ya ha hecho."
+  ],
+  "conexion": {
+   "cita": "1 Juan 4, 18",
+   "idea": "En el amor no hay temor: el amor perfecto echa fuera el miedo. La primera lectura de hoy explica por qué la presencia de Jesús calma a los discípulos."
+  },
+  "ver": [
+   "¿Qué situación de mi trabajo o de mi familia siento hoy como un viento en contra?",
+   "¿Cuándo he visto a gente de Barquisimeto seguir remando con fe en medio de las dificultades?",
+   "¿Qué miedos veo en mis amigos o en los jóvenes de Venezuela?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quien rema cansado en la noche?",
+   "¿Qué virtud está en juego: la confianza, la fortaleza, la fe?",
+   "¿En qué tengo yo el corazón endurecido y no reconozco lo que Dios ha hecho por mí?"
+  ],
+  "actuar": [
+   "Conversión: dedicar diez minutos de oración en silencio antes de una decisión importante de esta semana.",
+   "Apostolado: escribirle a un amigo que está pasando un mal momento y decirle que rezo por él."
+  ],
+  "compartir": "A mí me tocó mucho que Jesús ve a sus amigos remando cansados. Esta semana me sentí así en el trabajo, como si nada avanzara. Hoy entendí que él me ve y viene hacia mí, y quiero dejarlo subir a mi barca."
+ }
+}
