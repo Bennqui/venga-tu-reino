@@ -1,0 +1,100 @@
+{
+ "clave": "bautismo-del-senor-ciclo-b",
+ "origen": "2027-01-10",
+ "celebracionOrigen": "Fiesta del Bautismo del Señor",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Isaías 42, 1-4. 6-7",
+   "resumen": "Dios presenta a su siervo, su elegido, sobre quien ha puesto su espíritu. No gritará ni romperá la caña quebrada; será luz de las naciones, abrirá los ojos de los ciegos y librará a los cautivos."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 28(29), 1a. 2. 3ac-4. 3b. 9b-10",
+   "resumen": "El salmista invita a dar gloria al Señor, cuya voz poderosa resuena sobre las aguas. El Señor reina para siempre y bendice a su pueblo con la paz."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "Hechos 10, 34-38",
+   "resumen": "En casa del centurión Cornelio, Pedro reconoce que Dios no hace distinción de personas. Anuncia a Jesús de Nazaret, ungido por Dios con el Espíritu Santo y con poder, que pasó haciendo el bien y sanando a todos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 7-11",
+   "resumen": "Juan el Bautista anuncia que viene uno más poderoso que él, que bautizará con el Espíritu Santo. Jesús llega de Nazaret y es bautizado en el Jordán; al salir del agua, el Espíritu baja sobre él como una paloma y la voz del Padre lo llama su Hijo amado."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 7-11",
+  "resumen": [
+   "Juan el Bautista predicaba en el desierto y anunciaba que detrás de él venía alguien más poderoso, alguien tan grande que él no se sentía digno ni de agacharse para desatarle las sandalias. Juan bautizaba con agua, pero el que venía bautizaría con el Espíritu Santo.",
+   "Por aquellos días llegó Jesús desde Nazaret de Galilea y se hizo bautizar por Juan en el río Jordán. Él, que no tenía pecado, se puso en la fila con los pecadores que buscaban convertirse.",
+   "En cuanto salió del agua, Jesús vio que los cielos se rasgaban y que el Espíritu bajaba sobre él como una paloma. Entonces se oyó una voz desde el cielo: «Tú eres mi Hijo amado; en ti me complazco»."
+  ],
+  "contexto": "El bautismo de Juan era un gesto de penitencia: quien bajaba al Jordán reconocía sus pecados y pedía a Dios un corazón nuevo. Marcos, el Evangelio más breve, no cuenta la infancia de Jesús: empieza su relato justo aquí, en el Jordán. La imagen de los cielos que se rasgan recuerda la súplica de Isaías para que Dios rasgara el cielo y bajara (Isaías 63, 19), y la voz del Padre hace eco de la primera lectura, donde Dios presenta a su siervo elegido.",
+  "significado": "Con esta fiesta termina el tiempo de Navidad: el Niño de Belén aparece ahora adulto, a punto de empezar su misión. Jesús no necesitaba ser bautizado, pero quiso meterse en el agua junto a los pecadores para mostrar que viene a cargar con lo nuestro. En el Jordán se revela la Santísima Trinidad: el Hijo en el agua, el Espíritu como paloma y la voz del Padre. Isaías anunciaba un siervo humilde y lleno del Espíritu, y Pedro, en la segunda lectura, dice que Jesús fue ungido con el Espíritu para pasar haciendo el bien. En nuestro bautismo el Padre nos dijo también a cada uno: tú eres mi hijo amado. Esa es nuestra identidad más profunda, antes de cualquier éxito o fracaso, y de ella nace la misión de hacer el bien como él.",
+  "hoy": [
+   "Busca la fecha de tu bautismo (pregunta a tu familia o mira la fe de bautismo) y da gracias a Dios por ese día.",
+   "Al persignarte con agua bendita al entrar a la iglesia, recuerda despacio que eres hijo amado del Padre.",
+   "Haz hoy un bien concreto y discreto a alguien, como Jesús, que pasó haciendo el bien."
+  ],
+  "pregunta": "¿Vivo como alguien que sabe que el Padre lo mira y le dice «hijo amado», o busco mi valor en lo que los demás piensan de mí?",
+  "oracion": "Padre bueno, gracias porque en mi bautismo me hiciste tu hijo y me diste tu Espíritu. Ayúdame a vivir con la humildad de Jesús, que se puso en la fila con los pecadores, y a pasar por la vida haciendo el bien. Amén.",
+  "sencillo": [
+   "Jesús fue al río Jordán y pidió que Juan lo bautizara, aunque él no tenía pecado.",
+   "Al salir del agua, el Espíritu de Dios bajó sobre él y el Padre dijo: «Tú eres mi Hijo amado».",
+   "Por el bautismo, Dios también nos dice a nosotros que somos sus hijos queridos."
+  ],
+  "preguntaSencilla": "¿Qué cambia en mi día si creo que Dios me quiere como hijo?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 28(29), 1a. 2. 3ac-4. 3b. 9b-10",
+   "respuesta": "El Señor bendice a su pueblo con la paz."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "El bautismo de Jesús en el Jordán",
+   "resumen": "Hoy no hay parábola: Marcos cuenta cómo Jesús es bautizado por Juan, el cielo se abre, el Espíritu baja como paloma y el Padre lo proclama su Hijo amado.",
+   "ensenanza": "Jesús se hace solidario con los pecadores, y en él descubrimos lo que el bautismo hizo en nosotros: somos hijos amados del Padre."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre tu propio bautismo y piensa en una forma concreta de vivir esta semana como hijo de Dios.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Tú eres mi Hijo amado; en ti me complazco.",
+   "cita": "Marcos 1, 11"
+  },
+  "luces": [
+   "Jesús se pone en la fila de los pecadores: Dios no nos mira desde lejos.",
+   "En el Jordán se revela la Trinidad: Padre, Hijo y Espíritu Santo.",
+   "Por el bautismo somos hijos amados del Padre.",
+   "El Espíritu nos unge, como a Jesús, para pasar haciendo el bien."
+  ],
+  "conexion": {
+   "cita": "Romanos 6, 3-4",
+   "idea": "San Pablo explica que por el bautismo fuimos sumergidos en la muerte de Cristo para resucitar con él a una vida nueva. El Jordán de Jesús anuncia nuestro propio bautismo."
+  },
+  "ver": [
+   "¿Recuerdo que soy bautizado en mi trabajo, en mi casa y con mis amigos, o lo vivo como algo del pasado?",
+   "¿A quién de mi entorno en Barquisimeto le cuesta creer que Dios lo quiere?",
+   "¿Busco mi valor en el reconocimiento de los demás más que en el amor de Dios?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a los que se acercan a él con sus pecados?",
+   "¿Qué virtud está en juego: la humildad de ponerse en la fila con los demás?",
+   "¿Qué me diría hoy el Padre a mí, si escuchara su voz como Jesús en el Jordán?"
+  ],
+  "actuar": [
+   "Conversión: rezar cada mañana esta semana «Padre, soy tu hijo amado» y vivir el día desde esa confianza.",
+   "Apostolado: ayudar a alguien de mi familia o del equipo a conocer la fecha de su bautismo y celebrarla.",
+   "Hacer una obra de caridad concreta y escondida esta semana."
+  ],
+  "compartir": "Me tocó mucho ver a Jesús haciendo fila con los pecadores en el Jordán. A veces me siento lejos de Dios por mis fallas, pero hoy entendí que él se acerca justo ahí. Quiero vivir esta semana recordando que soy su hijo amado."
+ }
+}
