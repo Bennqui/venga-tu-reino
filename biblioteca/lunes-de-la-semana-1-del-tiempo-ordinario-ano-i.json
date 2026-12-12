@@ -1,0 +1,94 @@
+{
+ "clave": "lunes-de-la-semana-1-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-11",
+ "celebracionOrigen": "Lunes de la I semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 1, 1-6",
+   "resumen": "Dios, que en otro tiempo habló muchas veces por medio de los profetas, ahora nos ha hablado por medio de su Hijo. El Hijo es reflejo de la gloria del Padre, sostiene el universo con su palabra y está por encima de los ángeles."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 96(97), 1. 2b. 6. 7c. 9",
+   "resumen": "El Señor reina y la tierra entera se alegra; la justicia y el derecho sostienen su trono. Los cielos anuncian su justicia, todos los pueblos contemplan su gloria y hasta los ángeles se postran ante él."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 14-20",
+   "resumen": "Después del arresto de Juan, Jesús va a Galilea y anuncia que el tiempo se ha cumplido y que el Reino de Dios está cerca: hay que convertirse y creer en el Evangelio. Junto al lago llama a Simón, Andrés, Santiago y Juan, que dejan sus redes y lo siguen."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 14-20",
+  "resumen": [
+   "Cuando Juan el Bautista ya estaba en la cárcel, Jesús se fue a Galilea a anunciar la Buena Noticia de Dios. Su mensaje era breve y fuerte: el tiempo se ha cumplido, el Reino de Dios ya está cerca; conviértanse y crean en el Evangelio.",
+   "Caminando a la orilla del lago de Galilea, Jesús vio a dos hermanos pescadores, Simón y Andrés, que echaban la red. Les dijo: «Vengan conmigo y los haré pescadores de hombres». Ellos dejaron las redes en ese mismo momento y lo siguieron.",
+   "Un poco más adelante vio a otros dos hermanos, Santiago y Juan, hijos de Zebedeo, que arreglaban las redes en su barca. Jesús los llamó también, y ellos dejaron a su padre Zebedeo en la barca con los trabajadores y se fueron detrás de él."
+  ],
+  "contexto": "Galilea era una región del norte de Israel, alrededor de un gran lago de agua dulce donde la pesca era el trabajo de muchas familias. Zebedeo tenía su propia barca y trabajadores a sueldo, así que Santiago y Juan dejaban un negocio familiar que funcionaba. En tiempos de Jesús los discípulos solían buscar ellos mismos a un maestro; aquí es al revés: Jesús toma la iniciativa y llama. El Evangelio de Marcos coloca estas llamadas justo al comienzo de la misión pública de Jesús.",
+  "significado": "Ayer terminó la Navidad con el Bautismo del Señor, y hoy empieza el Tiempo Ordinario con las primeras palabras de Jesús en Marcos: el Reino de Dios está cerca. La carta a los Hebreos nos dice lo mismo desde otro ángulo: Dios ya no habla solo por profetas, sino por su propio Hijo. Por eso la respuesta tiene que ser personal: convertirse y creer. Los primeros discípulos no reciben una lista de ideas, sino una invitación a caminar con alguien. Dejan las redes, es decir, lo que les daba seguridad, porque descubren que Jesús vale más. Este Tiempo Ordinario es la escuela donde, día a día, aprendemos a seguirlo en lo de todos los días.",
+  "hoy": [
+   "Piensa cuál es tu «red»: algo que te ata y que hoy podrías soltar un poco para tener más espacio para Dios.",
+   "Dedica cinco minutos a leer despacio Marcos 1, 14-20 y escucha que Jesús te llama por tu nombre.",
+   "Haz un acto concreto de «pescador de hombres»: invita a alguien a rezar contigo, a Misa o a tu equipo del Regnum Christi."
+  ],
+  "pregunta": "¿Qué me está pidiendo Jesús que deje hoy para seguirlo más de cerca?",
+  "oracion": "Señor Jesús, tú pasas también por la orilla de mi vida y me llamas a seguirte. Dame un corazón libre para soltar mis redes y la valentía de ir detrás de ti sin demora. Hazme pescador de hombres en mi casa, en mi trabajo y en Barquisimeto. Amén.",
+  "sencillo": [
+   "Jesús empezó a anunciar que Dios está cerca y nos invita a cambiar de vida.",
+   "Llamó a cuatro pescadores, y ellos dejaron sus redes para irse con él.",
+   "Hoy Jesús también te invita a seguirlo y a ayudar a otros a conocerlo."
+  ],
+  "preguntaSencilla": "¿Qué podrías dejar hoy para estar más cerca de Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 96(97), 1. 2b. 6. 7c. 9",
+   "respuesta": "Adoren a Dios todos sus ángeles."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "Jesús llama a los primeros discípulos",
+   "resumen": "Hoy no hay parábola: Jesús anuncia que el Reino de Dios está cerca y, a orillas del lago de Galilea, llama a Simón, Andrés, Santiago y Juan, que dejan sus redes y lo siguen.",
+   "ensenanza": "Seguir a Jesús empieza por una llamada suya y una respuesta nuestra, pronta y generosa."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre la conversión y pregúntate qué «red» te cuesta soltar para seguir a Jesús.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Vengan conmigo y los haré pescadores de hombres",
+   "cita": "Marcos 1, 17"
+  },
+  "luces": [
+   "El Reino de Dios ya está cerca: Jesús lo trae.",
+   "Convertirse es dar media vuelta y creer en el Evangelio.",
+   "Jesús llama en medio del trabajo de todos los días.",
+   "Seguirlo pide soltar las redes, y él nos hace pescadores de hombres."
+  ],
+  "conexion": {
+   "cita": "Lucas 5, 10-11",
+   "idea": "Lucas cuenta la misma llamada después de una pesca milagrosa: Jesús le dice a Simón que no tenga miedo, que desde ahora será pescador de hombres, y ellos lo dejan todo para seguirlo."
+  },
+  "ver": [
+   "¿Qué «redes» ocupan hoy mi tiempo y mi corazón: trabajo, celular, preocupaciones?",
+   "¿Dónde me he sentido llamado por Dios en mi familia, mi trabajo o mi parroquia?",
+   "¿Qué personas en Barquisimeto o en Venezuela necesitan oír que Dios está cerca?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a estos pescadores comunes y corrientes, y cómo me mira a mí?",
+   "¿Qué virtud está en juego: la prontitud, la confianza, el desprendimiento?",
+   "¿Respondo a Dios «enseguida», como ellos, o lo dejo siempre para después?"
+  ],
+  "actuar": [
+   "Conversión: identificar una «red» concreta (un hábito, una distracción) y soltarla esta semana.",
+   "Apostolado: invitar a una persona concreta a acompañarme a Misa, a rezar o al Encuentro del martes."
+  ],
+  "compartir": "Me impresionó que los discípulos dejaron las redes enseguida. Yo muchas veces le digo a Dios «después». Esta semana quiero responderle más rápido, empezando por rezar apenas me levanto."
+ }
+}
