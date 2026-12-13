@@ -1,0 +1,101 @@
+{
+ "clave": "martes-de-la-semana-1-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-12",
+ "celebracionOrigen": "Martes de la I semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 2, 5-12",
+   "resumen": "Dios no sometió el mundo futuro a los ángeles, sino a Jesús, que por un poco de tiempo se hizo menor que ellos y gustó la muerte por todos. Por su pasión fue coronado de gloria, y no se avergüenza de llamarnos hermanos."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 8, 2a. 5. 6-7. 8-9",
+   "resumen": "El salmista se asombra de que Dios se acuerde del ser humano, tan pequeño, y le dé dignidad y dominio sobre la creación. La Iglesia lo reza pensando en Cristo, a quien el Padre le dio el mando sobre todas las cosas."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 21-28",
+   "resumen": "En la sinagoga de Cafarnaún, Jesús enseña con una autoridad que asombra a todos. Un hombre poseído por un espíritu inmundo grita, y Jesús le ordena callar y salir de él; el espíritu obedece y la fama de Jesús se extiende por toda Galilea."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 21-28",
+  "resumen": [
+   "Jesús llegó con sus primeros discípulos a Cafarnaún, un pueblo junto al lago de Galilea. El sábado entró en la sinagoga y se puso a enseñar. La gente quedó asombrada, porque no hablaba como los escribas, que repetían lo que otros habían dicho: Jesús enseñaba con autoridad propia.",
+   "De pronto, un hombre que tenía un espíritu inmundo empezó a gritar. Reconocía quién era Jesús: el Santo de Dios, y le preguntaba si había venido a acabar con ellos. Jesús no discutió con él: le mandó callar y salir de aquel hombre. El espíritu lo sacudió con violencia, dio un grito y salió.",
+   "Todos quedaron llenos de asombro y se preguntaban unos a otros qué era aquello: una enseñanza nueva, con autoridad, a la que hasta los espíritus inmundos obedecen. Desde ese día, la fama de Jesús se extendió rápidamente por toda la región de Galilea."
+  ],
+  "contexto": "Cafarnaún era un pueblo de pescadores en la orilla norte del lago de Galilea, y en el Evangelio de Marcos se convierte en la base de la misión de Jesús en esa región. En la sinagoga, cada sábado se leían la Ley y los Profetas, y luego alguien comentaba el texto. Los escribas, maestros de la Ley, apoyaban su enseñanza en lo que habían dicho los rabinos anteriores. Jesús, en cambio, habla en nombre propio. Este es el primer milagro que narra Marcos, y lo presenta como una sola escena junto con la enseñanza: la palabra de Jesús enseña y libera.",
+  "significado": "Ayer Jesús llamó a sus primeros discípulos; hoy los lleva a ver quién es Aquel a quien siguen. Su autoridad no es la de quien grita más fuerte, sino la de quien dice lo que es verdad y hace lo que dice. La carta a los Hebreos nos recuerda que este mismo Jesús se hizo pequeño, compartió nuestra muerte y ahora reina sobre todo; por eso el mal no puede resistirse a su palabra. El demonio sabe quién es Jesús, pero saberlo no basta: lo que salva es acogerlo y obedecerlo. En este comienzo del Tiempo Ordinario, el Evangelio nos invita a dejar que la palabra de Jesús tenga la última palabra en nuestra vida, y a no darle espacio a lo que nos esclaviza.",
+  "hoy": [
+   "Lee hoy despacio Marcos 1, 21-28 y pregúntate qué voz manda de verdad en tus decisiones.",
+   "Si hay algo que te tiene atado, una costumbre o un rencor, llévalo hoy a Jesús en la oración o en la Confesión.",
+   "Cuando hables de tu fe, hazlo con sencillez y coherencia: la autoridad de un cristiano viene de vivir lo que dice."
+  ],
+  "pregunta": "¿Dejo que la palabra de Jesús tenga autoridad real en mi vida, o solo la escucho con admiración?",
+  "oracion": "Señor Jesús, tu palabra tiene poder para enseñar y para liberar. Manda callar en mí todo lo que me aleja de ti, y dame un corazón dócil que obedezca tu voz. Que mi vida hable de ti con la autoridad de la coherencia. Amén.",
+  "sencillo": [
+   "Jesús enseñaba en la sinagoga y la gente se asombraba, porque hablaba con una autoridad que nadie tenía.",
+   "Un hombre atormentado por un espíritu malo gritó, y Jesús lo liberó solo con su palabra.",
+   "Hoy Jesús también puede liberarnos de lo que nos hace daño, si lo dejamos actuar."
+  ],
+  "preguntaSencilla": "¿Qué te gustaría que Jesús sanara hoy en tu vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 8, 2a. 5. 6-7. 8-9",
+   "respuesta": "Diste a tu Hijo el mando sobre las obras de tus manos."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús enseña con autoridad y libera a un endemoniado",
+   "resumen": "Hoy no hay parábola: en la sinagoga de Cafarnaún, Jesús enseña con una autoridad que asombra a todos y, con una sola orden, libera a un hombre poseído por un espíritu inmundo.",
+   "ensenanza": "La palabra de Jesús no es solo una enseñanza bonita: tiene poder para vencer el mal y liberarnos."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre la autoridad de Jesús y piensa qué área de tu vida todavía no le has entregado.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Les enseñaba como quien tiene autoridad y no como los escribas",
+   "cita": "Marcos 1, 22"
+  },
+  "luces": [
+   "Jesús enseña con autoridad propia: su palabra es verdad.",
+   "Su palabra no solo enseña: también libera del mal.",
+   "Saber quién es Jesús no basta; hay que acogerlo y obedecerlo.",
+   "El que se hizo pequeño por nosotros tiene poder sobre todo."
+  ],
+  "conexion": {
+   "cita": "Mateo 7, 28-29",
+   "idea": "Al terminar el Sermón de la Montaña, Mateo cuenta el mismo asombro de la gente: Jesús enseñaba como quien tiene autoridad. Su palabra pide ser puesta en práctica, como la casa construida sobre roca."
+  },
+  "voz": {
+   "autor": "Papa Francisco",
+   "texto": "Jesús es nuestro Maestro, poderoso en palabras y obras.",
+   "obra": "Ángelus, 28 de enero de 2018",
+   "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/01/13.html"
+  },
+  "ver": [
+   "¿Qué voces tienen más autoridad en mi vida diaria: las redes, las opiniones de otros, mis miedos o la palabra de Jesús?",
+   "¿Hay algo en mi casa o en mi trabajo que me tiene atado y me quita la paz?",
+   "¿Dónde veo en Barquisimeto y en Venezuela personas que necesitan ser liberadas de la desesperanza o de un vicio?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús al hombre atormentado: con miedo, con desprecio o con poder que libera?",
+   "¿Qué virtud está en juego: la docilidad, que deja que la palabra de Dios mande en mí?",
+   "¿Mi fe es solo saber cosas de Jesús, como el espíritu que lo reconocía, o es obedecerle de verdad?"
+  ],
+  "actuar": [
+   "Conversión: esta semana me confesaré o, al menos, entregaré en la oración algo concreto que me esclaviza.",
+   "Apostolado: compartiré con alguien que pasa un mal momento una frase del Evangelio de hoy y le diré que Jesús puede liberarlo.",
+   "Leeré cada noche de esta semana unos versículos del Evangelio de Marcos para dejar que su palabra me enseñe."
+  ],
+  "compartir": "A mí me tocó ver que la gente se asombraba de Jesús porque hablaba con autoridad. Me pregunté a quién le hago caso de verdad, y descubrí que a veces mi celular manda más que el Evangelio. Quiero darle a Jesús la última palabra en mis decisiones."
+ }
+}
