@@ -1,0 +1,95 @@
+{
+ "clave": "miercoles-de-la-semana-1-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-13",
+ "celebracionOrigen": "Miércoles de la I semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 2, 14-18",
+   "resumen": "Como nosotros somos de carne y sangre, también Jesús quiso compartir nuestra condición, para vencer con su muerte al que tenía el poder de la muerte y librarnos del miedo. Por eso se hizo en todo semejante a sus hermanos: un sumo sacerdote compasivo que, por haber sido probado, puede ayudar a los que son probados."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 104(105), 1-2. 3-4. 6-7. 8-9",
+   "resumen": "El salmo invita a dar gracias al Señor, a contar sus maravillas y a buscar siempre su rostro, porque Él es fiel y no olvida la alianza que hizo con su pueblo."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 29-39",
+   "resumen": "Jesús sana a la suegra de Simón, que se levanta y se pone a servir. Al anochecer le traen a muchos enfermos y endemoniados, y los cura. De madrugada se retira a orar a un lugar solitario y luego decide ir a predicar a otros pueblos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 29-39",
+  "resumen": [
+   "Al salir de la sinagoga de Cafarnaún, Jesús fue con Santiago y Juan a la casa de Simón y Andrés. La suegra de Simón estaba en cama con fiebre, y enseguida se lo contaron. Jesús se acercó, la tomó de la mano y la levantó. La fiebre se le quitó y ella se puso a servirles.",
+   "Al caer la tarde, cuando terminó el sábado, le llevaron todos los enfermos y los poseídos, y el pueblo entero se juntó a la puerta. Jesús curó a muchos de diversas enfermedades y expulsó muchos demonios, pero no les permitía hablar, porque sabían quién era.",
+   "Muy de madrugada, cuando todavía estaba oscuro, Jesús se levantó, salió a un lugar solitario y allí se puso a orar. Simón y sus compañeros lo buscaron y le dijeron que todos lo buscaban. Él les respondió que fueran a los pueblos cercanos para predicar también allí, porque para eso había venido. Y recorrió toda Galilea predicando y expulsando demonios."
+  ],
+  "contexto": "Este pasaje continúa la escena de ayer y completa lo que los estudiosos llaman «la jornada de Cafarnaún»: un día completo de Jesús, desde la sinagoga hasta la noche y la madrugada siguiente. La casa de Pedro en Cafarnaún se convirtió en un lugar de encuentro de los primeros cristianos; los arqueólogos han encontrado allí restos de una vivienda del siglo I transformada después en lugar de culto. La gente espera a la puesta del sol para traer a los enfermos porque el sábado judío terminaba al anochecer, y antes no se podía cargar peso ni hacer trabajos.",
+  "significado": "En una sola jornada, Marcos nos muestra cómo vive Jesús: enseña, sana, se acerca a los que sufren y, al final, se retira a orar. La suegra de Pedro, apenas sanada, se pone a servir: la gracia de Jesús no nos deja quietos, nos levanta para darnos a los demás. La carta a los Hebreos explica por qué Jesús se acerca así a nuestro dolor: se hizo en todo semejante a nosotros, pasó por la prueba y por eso nos comprende y nos puede ayudar. Llama la atención que, cuando todos lo buscan, Jesús se va a orar y luego sigue adelante: su misión no es quedarse donde lo aplauden, sino llevar la Buena Noticia a todos. En este comienzo del Tiempo Ordinario, el Evangelio nos enseña el ritmo de una vida cristiana: oración, servicio y misión.",
+  "hoy": [
+   "Busca hoy un rato de silencio, aunque sea corto y temprano, para orar como Jesús antes de empezar el día.",
+   "Visita, llama o escribe a alguien que esté enfermo o pasando una prueba, y llévale tu cercanía.",
+   "Cuando recibas un favor de Dios o de alguien, responde como la suegra de Pedro: poniéndote a servir."
+  ],
+  "pregunta": "¿Mi oración me levanta para servir y salir a los demás, o la vivo encerrado en mí mismo?",
+  "oracion": "Señor Jesús, tú tomaste de la mano a la suegra de Pedro y la levantaste. Tómame también a mí de la mano, sana lo que en mí está enfermo y enséñame a orar como tú, para servir a mis hermanos y llevar tu Palabra a otros. Amén.",
+  "sencillo": [
+   "Jesús entró en la casa de Pedro, tomó de la mano a su suegra enferma y la sanó; ella se levantó a servir.",
+   "Esa noche curó a muchos enfermos, y de madrugada se fue solo a rezar a su Padre.",
+   "Hoy Jesús también se acerca a lo que nos duele, y nos levanta para ayudar a otros."
+  ],
+  "preguntaSencilla": "¿A quién puedes ayudar hoy como agradecimiento a Dios?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 104(105), 1-2. 3-4. 6-7. 8-9",
+   "respuesta": "El Señor se acuerda de su alianza eternamente."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús sana a la suegra de Pedro y a muchos enfermos",
+   "resumen": "Hoy no hay parábola: Jesús toma de la mano a la suegra de Simón y la sana; al anochecer cura a muchos enfermos, y de madrugada se retira a orar antes de salir a predicar a otros pueblos.",
+   "ensenanza": "Jesús se acerca a nuestro dolor y nos levanta; la respuesta a su gracia es servir, y la fuerza para la misión nace de la oración."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre la oración de Jesús de madrugada y piensa en qué momento de tu día puedes encontrarte a solas con Dios.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Se levantó, salió y se fue a un lugar solitario, donde se puso a orar",
+   "cita": "Marcos 1, 35"
+  },
+  "luces": [
+   "Jesús toma de la mano y levanta: se acerca a nuestro dolor.",
+   "Quien es sanado por Jesús se pone a servir.",
+   "La misión de Jesús nace de la oración a solas con el Padre.",
+   "Jesús no se queda donde lo aplauden: sale a buscar a otros."
+  ],
+  "conexion": {
+   "cita": "Lucas 10, 38-42",
+   "idea": "En casa de Marta y María, Jesús enseña que el servicio necesita nacer de escucharlo a Él. Como en Cafarnaún, la oración y el servicio no se oponen: la primera da sentido y fuerza al segundo."
+  },
+  "ver": [
+   "¿Quién en mi familia, mi trabajo o mi barrio está «en cama con fiebre» y necesita que alguien se acerque?",
+   "¿Tengo un momento fijo de oración en mi día, o la dejo para cuando sobra tiempo?",
+   "¿Dónde veo en Barquisimeto y en Venezuela personas enfermas o solas que nadie visita?"
+  ],
+  "juzgar": [
+   "¿Cómo se acerca Jesús a los enfermos: con prisa o tomándolos de la mano?",
+   "¿Qué virtud está en juego: la caridad que sirve, sostenida por la piedad que ora?",
+   "Cuando Dios me ayuda, ¿respondo sirviendo, o sigo igual que antes?"
+  ],
+  "actuar": [
+   "Conversión: esta semana me levantaré quince minutos más temprano para orar antes de empezar el día.",
+   "Apostolado: visitaré o llamaré a una persona enferma o sola, y le ofreceré rezar por ella.",
+   "Le preguntaré a alguien de mi casa en qué lo puedo ayudar hoy, y lo haré sin quejarme."
+  ],
+  "compartir": "Me tocó ver que la suegra de Pedro, apenas sanada, se puso a servir. Me di cuenta de que Dios me ha ayudado mucho, pero a veces no respondo con servicio. Y me impresionó que Jesús, con tanta gente buscándolo, se fuera a orar de madrugada: quiero hacer de mi oración de la mañana algo fijo."
+ }
+}
