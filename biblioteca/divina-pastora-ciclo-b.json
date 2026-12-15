@@ -1,0 +1,102 @@
+{
+ "clave": "divina-pastora-ciclo-b",
+ "origen": "2027-01-14",
+ "celebracionOrigen": "Divina Pastora, patrona de Barquisimeto",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 3, 7-14",
+   "resumen": "El autor recuerda a los israelitas que en el desierto oyeron a Dios y endurecieron el corazón. Nos pide no repetir esa historia y animarnos unos a otros cada día, mientras dura el «hoy», para seguir unidos a Cristo hasta el final."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 94(95), 6-7. 8-9. 10-11",
+   "resumen": "El salmo invita a postrarse ante el Señor que nos hizo, porque somos su pueblo, el rebaño que Él guía. Y advierte: hoy es el día de escucharlo, sin cerrar el corazón como en el desierto."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 40-45",
+   "resumen": "Un leproso se acerca a Jesús y le suplica de rodillas. Jesús se compadece, lo toca y lo deja limpio. Le pide que no lo cuente y que se presente al sacerdote, pero el hombre lo divulga por todas partes."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 40-45",
+  "resumen": [
+   "Un hombre enfermo de lepra se acercó a Jesús, se puso de rodillas y le hizo una súplica muy humilde: si Él quería, podía limpiarlo. No exigió nada. Reconoció el poder de Jesús y se puso en sus manos.",
+   "Jesús se compadeció, extendió la mano y lo tocó, algo que nadie hacía con un leproso. Le dijo: «Quiero, queda limpio». Al instante la lepra desapareció y el hombre quedó sano.",
+   "Jesús lo despidió con una orden firme: no contárselo a nadie, presentarse al sacerdote y ofrecer lo que mandaba la Ley de Moisés. Pero el hombre empezó a divulgarlo por todos lados. Jesús ya no podía entrar abiertamente en los pueblos y se quedaba en lugares solitarios; aun así, acudían a Él de todas partes."
+  ],
+  "contexto": "En tiempos de Jesús, la lepra no era solo una enfermedad: separaba a la persona de los demás. El libro del Levítico (capítulos 13 y 14) encargaba a los sacerdotes declarar impuro al enfermo y también comprobar su curación para que volviera a la vida normal. Los leprosos debían vivir fuera de los lugares habitados y no podían entrar en la sinagoga ni en el Templo. Por eso Jesús manda al hombre sanado a presentarse ante el sacerdote: así podía regresar a su familia y a su pueblo.",
+  "significado": "El leproso hace una oración perfecta en su sencillez: confía en el poder de Jesús y respeta su voluntad. Jesús pudo curarlo con una palabra desde lejos, pero quiso tocarlo, porque aquel hombre necesitaba la salud y también el cariño que hacía tiempo nadie le daba. Al final los dos cambian de lugar: el enfermo vuelve al pueblo y Jesús se queda afuera, en lugares solitarios. Es un anuncio de la cruz, donde Él cargará con lo nuestro para devolvernos la vida. La carta a los Hebreos y el salmo nos dicen que la lepra más peligrosa es un corazón endurecido que ya no escucha a Dios, y que el momento de abrirlo es hoy. El salmo nos llama también el rebaño que Dios guía, y eso suena muy fuerte en Barquisimeto el día de la Divina Pastora. María sale al encuentro de su pueblo para llevarlo a Jesús, el Buen Pastor que no teme tocar nuestras heridas.",
+  "hoy": [
+   "Repite durante el día la oración del leproso con tus palabras: «Señor, si quieres, puedes limpiarme», y dile qué necesitas que sane.",
+   "Si participas en la procesión o la sigues desde casa, pon en manos de la Virgen el nombre de una persona enferma o alejada.",
+   "Acércate a alguien a quien otros evitan: salúdalo por su nombre, escúchalo, dale un rato de tu tiempo."
+  ],
+  "pregunta": "¿Qué herida o pecado escondo por vergüenza, en lugar de ponerlo de rodillas delante de Jesús?",
+  "oracion": "Señor Jesús, si quieres, puedes limpiarme. Toca lo que en mí está herido y no dejes que se endurezca mi corazón. Que María, Divina Pastora, me lleve siempre hacia ti y me enseñe a acercarme a los que nadie toca. Amén.",
+  "sencillo": [
+   "Un hombre con una enfermedad que todos temían se arrodilló ante Jesús y le pidió ayuda.",
+   "Jesús no se alejó: sintió compasión, lo tocó con la mano y lo sanó.",
+   "Hoy Jesús tampoco se aleja de ti; puedes contarle lo que más te duele o te avergüenza."
+  ],
+  "preguntaSencilla": "¿Qué quieres pedirle hoy a Jesús con toda confianza?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 94(95), 6-7. 8-9. 10-11",
+   "respuesta": "Ojalá escuchen hoy la voz del Señor: «No endurezcan su corazón»."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "Jesús toca y sana a un leproso",
+   "resumen": "Hoy no hay parábola: un leproso se arrodilla ante Jesús y le dice que, si quiere, puede limpiarlo. Jesús se compadece, lo toca, lo sana y lo envía al sacerdote para que pueda volver a su comunidad.",
+   "ensenanza": "Jesús no se aleja de nuestras miserias: se acerca, las toca y nos devuelve a la comunión con Dios y con los demás."
+  },
+  "homilia": "Piensa en qué parte de tu vida necesitas que Jesús toque, y en cómo María, como buena pastora, te está llevando hacia Él.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Quiero, queda limpio",
+   "cita": "Marcos 1, 41"
+  },
+  "luces": [
+   "El leproso no exige: confía y se pone en manos de Jesús.",
+   "Jesús se compadece y toca a quien nadie tocaba.",
+   "Sanar es también volver a casa, a la familia y a la comunidad.",
+   "El día para escuchar a Dios es hoy, no mañana."
+  ],
+  "conexion": {
+   "cita": "Lucas 17, 11-19",
+   "idea": "Jesús cura a diez leprosos y solo uno vuelve para darle gracias. Nos recuerda que la curación se completa cuando regresamos a Jesús con un corazón agradecido."
+  },
+  "voz": {
+   "autor": "Papa Francisco",
+   "texto": "Jesús, en cambio, deja que se le acerque aquel hombre, se conmueve, incluso extiende la mano y lo toca.",
+   "obra": "Ángelus, 14 de febrero de 2021",
+   "url": "https://www.vatican.va/content/francesco/es/angelus/2021/documents/papa-francesco_angelus_20210214.html",
+   "nota": "El Papa explica este mismo Evangelio: el estilo de Dios es cercanía, compasión y ternura."
+  },
+  "ver": [
+   "¿A quién se evita en mi trabajo, en mi familia o en mi barrio, y por qué?",
+   "¿Qué cosas de mi vida escondo y no me atrevo a llevar a la confesión?",
+   "¿Qué veo en la gente que camina con la Divina Pastora: qué dolores y qué esperanzas lleva?"
+  ],
+  "juzgar": [
+   "¿Qué hace Jesús cuando alguien rechazado se le acerca?",
+   "¿Qué virtud está en juego: la humildad para pedir ayuda y la compasión para darla?",
+   "¿Me parezco más a Jesús, que toca, o a quienes miran desde lejos?"
+  ],
+  "actuar": [
+   "Conversión: pondré fecha a mi próxima confesión y llevaré allí lo que me da vergüenza.",
+   "Apostolado: visitaré o llamaré esta semana a una persona enferma, sola o apartada.",
+   "Rezaré un misterio del Rosario a la Divina Pastora por las familias de Barquisimeto y de Venezuela."
+  ],
+  "compartir": "Me impresionó que Jesús tocara al leproso antes de que estuviera limpio. Yo a veces pienso que primero tengo que arreglarme para acercarme a Dios, y es al revés. Quiero confesarme pronto, y también acercarme a una persona a la que he estado evitando."
+ }
+}
