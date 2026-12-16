@@ -1,0 +1,101 @@
+{
+ "clave": "viernes-de-la-semana-1-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-15",
+ "celebracionOrigen": "Viernes de la I semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 4, 1-5. 11",
+   "resumen": "La promesa de entrar en el descanso de Dios sigue abierta para nosotros. Israel oyó la Buena Noticia, pero no le sirvió porque no la recibió con fe; por eso el autor nos anima a esforzarnos por entrar en ese descanso."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 77(78), 3 y 4bc. 6c-7. 8",
+   "resumen": "Lo que oímos de nuestros padres sobre el poder de Dios debemos contarlo a nuestros hijos, para que pongan en Él su confianza y no repitan la rebeldía de otros tiempos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 2, 1-12",
+   "resumen": "En Cafarnaúm, cuatro hombres bajan a un paralítico por el techo para ponerlo delante de Jesús. Él ve la fe de ellos, perdona los pecados del enfermo y después lo levanta de la camilla."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 2, 1-12",
+  "resumen": [
+   "Jesús volvió a Cafarnaúm y se corrió la voz de que estaba en casa. Se juntó tanta gente que no cabía nadie más, ni siquiera frente a la puerta, y Él les anunciaba la Palabra.",
+   "Llegaron cuatro hombres cargando a un paralítico. Como no podían pasar entre la multitud, subieron al techo, abrieron un hueco encima de donde estaba Jesús y bajaron la camilla. Jesús vio la fe de todos ellos y le dijo al enfermo: «Hijo, tus pecados te son perdonados».",
+   "Unos escribas pensaron por dentro que eso era una blasfemia, porque solo Dios puede perdonar los pecados. Jesús conoció lo que pensaban y, para mostrar que el Hijo del hombre tiene ese poder en la tierra, mandó al paralítico levantarse, tomar su camilla e irse a su casa. El hombre salió caminando a la vista de todos, y la gente, asombrada, daba gloria a Dios."
+  ],
+  "contexto": "Las casas de Cafarnaúm eran de piedra negra de basalto, y sus techos se hacían con tierra sobre cañas o ramas, sin tejas. Por eso era posible abrir un hueco desde arriba. Una tradición muy antigua, recogida por la peregrina Egeria a finales del siglo IV, sitúa esta curación en la casa de san Pedro, convertida después en iglesia; hoy los peregrinos pueden ver sus ruinas.",
+  "significado": "Todos esperaban una curación del cuerpo, y Jesús empieza por el corazón. No desprecia el sufrimiento del enfermo, pero sabe que el pecado es la parálisis más honda, la que no deja caminar hacia Dios. Los escribas tienen razón en una cosa: solo Dios puede perdonar los pecados. Lo que no ven es que Dios está delante de ellos, y la curación visible confirma el perdón que no se ve. También es hermoso que Jesús se fije en la fe de los que cargan la camilla: nadie llega solo a Él, y nuestra oración puede llevar a otros. La carta a los Hebreos nos recuerda que no basta con oír la Palabra, hay que recibirla con fe; esos cuatro amigos la convirtieron en manos, esfuerzo y hasta un techo abierto. Ese mismo perdón lo recibimos hoy en la confesión.",
+  "hoy": [
+   "Piensa en una persona que esté «paralizada» por el dolor, el pecado o el desánimo, y reza por ella con su nombre.",
+   "Haz un examen de conciencia breve esta noche y pon fecha a tu próxima confesión.",
+   "Ofrece una ayuda concreta a alguien que no puede solo: llevarlo a una consulta, hacerle una compra o acompañarlo un rato."
+  ],
+  "pregunta": "¿Qué me tiene hoy en la camilla, y quiénes me han cargado hasta Jesús cuando yo no podía?",
+  "oracion": "Señor Jesús, tú conoces lo que me paraliza por dentro. Dime también a mí que mis pecados están perdonados y dame fuerza para levantarme. Gracias por los que me han llevado hasta ti; hazme un amigo así para los demás. Amén.",
+  "sencillo": [
+   "Cuatro amigos llevaron a un hombre que no podía caminar y lo bajaron por el techo hasta Jesús.",
+   "Jesús primero le perdonó sus pecados y luego lo hizo levantarse y caminar.",
+   "Hoy Jesús también quiere sanar tu corazón y ayudarte a empezar de nuevo."
+  ],
+  "preguntaSencilla": "¿A quién puedes ayudar hoy a acercarse a Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 77(78), 3 y 4bc. 6c-7. 8",
+   "respuesta": "No olvidemos las hazañas del Señor."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "El paralítico que bajaron por el techo",
+   "resumen": "Hoy no hay parábola: cuatro hombres abren el techo de una casa para poner a un paralítico delante de Jesús. Él le perdona los pecados y, como señal de ese poder, lo hace levantarse y caminar.",
+   "ensenanza": "Jesús sana primero el corazón, y la fe de los amigos puede llevarnos hasta Él."
+  },
+  "homilia": "Piensa en qué necesitas que Jesús te perdone y en quién necesita que tú lo cargues hasta Él.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Hijo, tus pecados te son perdonados",
+   "cita": "Marcos 2, 5"
+  },
+  "luces": [
+   "Los amigos no se rinden: si no hay puerta, abren el techo.",
+   "Jesús ve la fe de todos, no solo la del enfermo.",
+   "El perdón es el milagro más grande; la curación es su señal.",
+   "Quien se encuentra con Jesús se levanta y vuelve a casa distinto."
+  ],
+  "conexion": {
+   "cita": "Santiago 5, 14-16",
+   "idea": "Santiago pide que los presbíteros oren por el enfermo y que nos ayudemos con la oración. Une, como Jesús en este Evangelio, la salud, el perdón y la comunidad que sostiene."
+  },
+  "voz": {
+   "autor": "Benedicto XVI",
+   "texto": "El paralítico es imagen de todo ser humano al que el pecado impide moverse libremente",
+   "obra": "Ángelus, 19 de febrero de 2006",
+   "url": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060219.html",
+   "nota": "El Papa comenta este mismo Evangelio: solo el amor de Dios renueva el corazón y nos pone a caminar."
+  },
+  "ver": [
+   "¿Quién en mi familia, mi trabajo o mi barrio está pasando por algo que no puede cargar solo?",
+   "¿Qué costumbre o pecado me tiene quieto y me impide avanzar?",
+   "¿Qué obstáculos me han hecho desistir de acercar a alguien a Jesús?"
+  ],
+  "juzgar": [
+   "¿Por qué Jesús le habla al paralítico de perdón antes de sanarle las piernas?",
+   "¿Qué virtud muestran los cuatro amigos: la fe, la caridad, la constancia?",
+   "¿Me parezco más a los que cargan la camilla, a los que tapan la puerta o a los que critican sentados?"
+  ],
+  "actuar": [
+   "Conversión: me confesaré en los próximos días y llevaré allí lo que más me paraliza.",
+   "Apostolado: invitaré a un amigo alejado a Misa o al Encuentro, y lo acompañaré para que no vaya solo."
+  ],
+  "compartir": "Me llegó que Jesús se fijara en la fe de los amigos. Yo estoy aquí porque alguien me cargó con su oración y su paciencia. Quiero confesarme pronto y hacer lo mismo por un amigo que está desanimado."
+ }
+}
