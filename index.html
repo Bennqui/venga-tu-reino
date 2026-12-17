@@ -1086,6 +1086,9 @@ html[data-theme=dark] .seg button,html[data-theme=dark] .uprof>summary .mut{colo
 .seg button[aria-pressed=true]{color:#fff!important}
 html[data-theme=dark] .btn:not(.ghost){color:#fff}
 .ev{color:#5C6065!important}
+#tabs button{font-size:min(.74rem,12.5px)}
+.ph.big{height:auto!important;min-height:min(34vh,290px)}
+.ph.big .pt{position:relative;padding-top:92px}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
@@ -4085,7 +4088,7 @@ const BASES=['misa','orar','apr','enc'];
 NAV.splice(0,NAV.length,{id:'hoy'},{id:'misa'},{id:'orar',g:['orar','dia']},{id:'apr'},{id:'enc',g:['enc','apo']});
 FE_TIT.apo='Regnum Christi';
 BASES.forEach(t=>{state.sub[t]='ini'});
-if(state.tab==='apo')state.tab='enc';if(state.tab==='dia')state.tab='orar';
+state.tab='hoy'; /* siempre se empieza por Hoy */
 
 /* --- Piezas --- */
 U.row=(i,n,s,at)=>'<button class="aph" '+at+'>'+ic(i)+'<span><b>'+esc(n)+'</b>'+(s?'<br><span class="small mut">'+esc(s)+'</span>':'')+'</span><span class="aparr" aria-hidden="true">›</span></button>';
