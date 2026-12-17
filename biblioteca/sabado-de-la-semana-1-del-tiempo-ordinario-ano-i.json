@@ -1,0 +1,101 @@
+{
+ "clave": "sabado-de-la-semana-1-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-16",
+ "celebracionOrigen": "Sábado de la I semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 4, 12-16",
+   "resumen": "La palabra de Dios está viva y llega hasta lo más hondo del corazón; nada se le esconde. Pero no hay que tener miedo: Jesús, nuestro Sumo Sacerdote, conoce nuestras debilidades, y podemos acercarnos con confianza para recibir misericordia."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 18(19), 8. 9. 10. 15",
+   "resumen": "La ley del Señor es perfecta: da descanso al alma, alegra el corazón y da luz a los ojos. El salmista termina pidiendo que sus palabras y pensamientos le agraden a Dios."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 2, 13-17",
+   "resumen": "Jesús llama a Leví, un cobrador de impuestos, y después se sienta a la mesa con publicanos y pecadores. A quienes lo critican les responde que el médico es para los enfermos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 2, 13-17",
+  "resumen": [
+   "Jesús salió otra vez a la orilla del lago. La gente acudía a Él, y Él les enseñaba.",
+   "Al pasar vio a Leví, hijo de Alfeo, sentado en el puesto donde se cobraban los impuestos. Le dijo una sola palabra: «Sígueme». Leví se levantó y lo siguió.",
+   "Luego, en casa de Leví, muchos publicanos y pecadores se sentaron a la mesa con Jesús y sus discípulos. Unos escribas del grupo de los fariseos preguntaron por qué comía con esa gente. Jesús los oyó y contestó que no son los sanos quienes necesitan al médico, sino los enfermos: Él no vino a llamar a los justos, sino a los pecadores."
+  ],
+  "contexto": "Los publicanos cobraban impuestos para el poder de turno, y en la Palestina de entonces eso los ligaba a Roma. La gente los veía como traidores a su pueblo y pecadores públicos. El Evangelio de san Mateo cuenta esta misma escena y llama Mateo a este cobrador (Mateo 9, 9); la tradición de la Iglesia reconoce en él al apóstol y evangelista.",
+  "significado": "Leví estaba sentado en el lugar que todos despreciaban, y allí mismo lo encontró Jesús. No le pidió que arreglara primero su vida: lo llamó, y la llamada empezó a cambiarlo. Después viene la mesa, que en aquel tiempo era señal de amistad y confianza. Jesús no aprueba el pecado; se acerca al pecador como el médico se acerca al enfermo, para sanarlo. Los escribas, en cambio, se creen sanos y por eso no buscan remedio. La carta a los Hebreos une las dos cosas: la Palabra descubre lo que hay en el corazón, y Jesús, que conoce nuestras debilidades, nos espera con misericordia. En cada Misa Él vuelve a sentarnos a su mesa.",
+  "hoy": [
+   "Dile a Jesús en la oración, con nombre propio, qué necesitas que Él sane en ti.",
+   "Trata con respeto a alguien de quien todos hablan mal, y no te sumes a la crítica.",
+   "Prepara la Misa del domingo: piensa que Jesús te invita a su mesa y, si lo necesitas, confiésate antes."
+  ],
+  "pregunta": "¿En qué «puesto de impuestos» estoy sentado hoy, y qué me costaría dejar si Jesús me dijera «Sígueme»?",
+  "oracion": "Señor Jesús, tú pasas también por mi lugar de trabajo y me miras sin desprecio. Soy un enfermo que necesita a su médico: sáname y enséñame a levantarme enseguida. Que en mi mesa haya sitio para todos los que tú amas. Amén.",
+  "sencillo": [
+   "Leví cobraba impuestos y casi todos lo despreciaban, pero Jesús lo miró y le dijo: «Sígueme».",
+   "Leví se levantó, lo siguió, y Jesús comió en su casa con gente de mala fama.",
+   "Jesús también te llama a ti tal como estás, porque quiere sanarte."
+  ],
+  "preguntaSencilla": "¿Qué le dirías a Jesús si hoy se sentara a tu mesa?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 18(19), 8. 9. 10. 15",
+   "respuesta": "Tus palabras, Señor, son espíritu y vida."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "La llamada de Leví",
+   "resumen": "Hoy no hay parábola: Jesús llama a Leví, un cobrador de impuestos mal visto por todos, y se sienta a comer en su casa con publicanos y pecadores.",
+   "ensenanza": "Jesús no espera a que estemos sanos para llamarnos: viene como médico a sanarnos."
+  },
+  "homilia": "Piensa en qué parte de tu vida necesitas al médico, y a quién miras tú como los escribas miraban a Leví.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "No he venido a llamar a los justos, sino a los pecadores",
+   "cita": "Marcos 2, 17"
+  },
+  "luces": [
+   "Jesús ve a una persona donde los demás solo ven a un pecador.",
+   "Leví no pone condiciones: se levanta y lo sigue.",
+   "Quien se encuentra con Jesús abre su casa y le presenta a sus amigos.",
+   "El que se cree sano no busca al médico."
+  ],
+  "conexion": {
+   "cita": "Lucas 19, 1-10",
+   "idea": "También Zaqueo era publicano, y Jesús quiso hospedarse en su casa. La cercanía de Jesús vino primero, y de ella nació la conversión: devolver lo robado y compartir con los pobres."
+  },
+  "voz": {
+   "autor": "Papa Francisco",
+   "texto": "Llamando a Mateo, Jesús muestra a los pecadores que no mira su pasado, la condición social",
+   "obra": "Audiencia general, 13 de abril de 2016",
+   "url": "https://www.vatican.va/content/francesco/es/audiences/2016/documents/papa-francesco_20160413_udienza-generale.html",
+   "nota": "El Papa explica la misma llamada según san Mateo: Jesús abre un futuro nuevo a quien lo sigue."
+  },
+  "ver": [
+   "¿A quién en mi trabajo, mi familia o mi barrio tengo ya etiquetado como «caso perdido»?",
+   "¿Qué me tiene sentado y cómodo, aunque sé que no me hace bien?",
+   "¿Con quiénes comparto mi mesa, y a quién nunca invito?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a esa persona que yo evito?",
+   "¿Qué virtud necesito más aquí: la humildad para verme enfermo o la misericordia para acercarme?",
+   "¿Me parezco hoy a Leví, que se levanta, o a los escribas, que critican desde afuera?"
+  ],
+  "actuar": [
+   "Conversión: cada noche de esta semana le diré a Jesús con sinceridad una cosa que necesito que sane.",
+   "Apostolado: invitaré a un café o a comer a alguien alejado de la Iglesia, para escucharlo sin sermones."
+  ],
+  "compartir": "Me llegó que Jesús llamó a Leví en pleno trabajo, sin esperar a que fuera bueno. Yo a veces pienso que primero tengo que arreglarme para acercarme a Dios. Hoy quiero levantarme como él, y también dejar de juzgar a un compañero al que todos critican."
+ }
+}
