@@ -1038,12 +1038,60 @@ html.vyv .seg button{min-height:48px;font-size:1rem}
 .mvp.omite{opacity:.6}
 .mvs{margin-top:22px}
 .lcr{margin:-4px 2px 10px;font-size:.74rem}
+/* ===== Diseño 15: una sola app ===== */
+html{font-size:calc(16.6px*var(--fz,1))}
+.btn{min-height:48px}
+.ph.big{height:min(34vh,290px);min-height:230px}
+.ph.big h1{font-size:1.3rem;line-height:1.28}
+.ph:not(.big){height:min(26vh,210px);min-height:170px}
+.ph .pt{padding-bottom:18px}
+.ucr{position:absolute;right:12px;bottom:10px;z-index:3;min-height:44px;padding:0 10px;border:0;background:transparent;color:#fff;font:600 .78rem var(--fb);text-decoration:underline;text-underline-offset:3px;text-shadow:0 1px 6px rgba(0,0,0,.9);cursor:pointer}
+.ph .pt{padding-right:max(22px,calc(50vw - 300px))}
+.ph.big .pt{padding-bottom:46px}
+.ph:not(.big) .sub{padding-right:130px}
+.umin{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.umin .btn{flex:1 1 130px;background:var(--bg)}
+.vvmain .usem{margin:12px 0 0}
+.vvmain .btn.big{margin:0;width:100%}
+.uprof{border:1px solid var(--line);border-radius:18px;margin:22px 0 10px;background:var(--soft);padding:0}
+.uprof>summary{padding:14px 16px;min-height:60px;cursor:pointer}
+.uprof>summary b{display:block;font-size:1.08rem}
+.uprof>.in{padding:2px 14px 14px}
+.uprof .aph,.uprof .card{background:var(--bg)}
+.umh b{font-family:var(--fd);font-weight:400;font-size:1.2rem;line-height:1.3;display:block;margin:2px 0}
+.umh .dot{vertical-align:middle}
+.ueti{display:inline-block;font-size:.76rem;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.ubus{margin:12px 0 4px;min-height:52px}
+.apback{margin:8px 0 0}
+.lk{min-height:44px}
+.uig{margin:8px 0 0}
+.ulb{display:block;margin:12px 0 4px}.ulb:first-child{margin-top:0}
+.upriv{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 10px}
+.utool.oculto textarea,.utool.oculto .ficha,.utool.oculto details .in p{filter:blur(7px)}
+.utool.oculto textarea:focus{filter:none}
+html.misal #hd{display:none}
+.uvb{position:sticky;top:0;z-index:6;display:flex;gap:8px;align-items:center;background:var(--bg);padding:calc(8px + env(safe-area-inset-top,0px)) 0 8px}
+.uvb .gsel{flex:1;margin:0;min-width:0}
+.uvh{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.uvh svg{width:46px;height:68px;flex:none}
+.uvh h3{margin:0}
+.upos{font-weight:700;color:var(--gold);font-size:1rem}
+.uv .mvp{scroll-margin-top:76px;padding:16px}
+html.misal .uv .guia{min-height:0}
+html.misal #tabs{display:none}
+.corona .kk{font-size:.68rem;letter-spacing:.1em}
+.umin .btn{padding-left:8px;padding-right:8px}
+html:not([data-theme=dark]):not(.noche) .mut,.seg button,.uprof>summary .mut{color:#5C6065}
+html[data-theme=dark] .seg button,html[data-theme=dark] .uprof>summary .mut{color:var(--mut)}
+.seg button[aria-pressed=true]{color:#fff!important}
+html[data-theme=dark] .btn:not(.ghost){color:#fff}
+.ev{color:#5C6065!important}
 </style>
 <div id="prog" aria-hidden="true"></div>
 <div id="app"><div id="hd"></div><main id="main"></main></div>
 <nav class="tabs" id="tabs" aria-label="Secciones principales"></nav>
 <script src="hoy.js"></script>
-<script src="datos.js?v=48722501"></script>
+<script src="datos.js?v=56e87156"></script>
 <script>/* Días preparados por adelantado: si hoy.js no es de hoy, se usa dias/AAAA-MM-DD.js. Así la app cambia de día sola a medianoche. */
 (function(){try{var t=new Date(),p=function(n){return(n<10?'0':'')+n},d=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());if(!(window.HOY&&window.HOY.fecha===d))document.write('<script src="dias/'+d+'.js"><\/script>')}catch(e){}})();</script>
 <script>
@@ -1394,10 +1442,10 @@ function viewMisa(){
       h+='<details><summary><span class="num">'+n+'</span>'+esc(p.n)+'</summary><div class="in"><p>'+esc(p.que)+'</p>';
       if(p.dice.length)h+='<div class="lbl">Qué se dice</div>'+p.dice.map(d=>'<div class="say"><b>'+esc(d[0])+'</b>'+esc(d[1])+'</div>').join('');
       if(FULL[p.n])h+='<details style="margin:8px 0"><summary>Texto completo para decirlo</summary><div class="in"><p class="prayer">'+esc(oraT(FULL[p.n]))+'</p></div></details>';
-      h+='<div class="lbl">Qué significa</div><p>'+esc(p.sig)+'</p><div class="lbl">Postura</div><p>'+esc(p.pos)+'</p><div class="lbl">Para participar más</div><p>'+esc(p.tip)+'</p></div></details>';
+      h+='<div class="lbl">Qué significa</div><p>'+esc(p.sig)+'</p><div class="lbl">Postura</div><p>'+esc(p.pos)+'</p><div class="lbl">Para participar más</div><p>'+esc(p.tip)+'</p>'+U.igHtml(p.n)+'</div></details>';
     });
   });
-  h+='<p class="note">Las respuestas pueden variar un poco según el país y la traducción del Misal; las posturas, según la costumbre local. Usa la «Guía en vivo» durante la Misa para ver en cada momento lo que te toca decir.</p>';
+  h+='<p class="note">Las respuestas pueden variar un poco según el país y la traducción del Misal; las posturas, según la costumbre local. Usa «Estoy en Misa ahora» durante la Misa para ver en cada momento lo que te toca decir.</p>';
   return h;
 }
 
@@ -1985,7 +2033,7 @@ function viewDia(){
   }
   const done=rutDone(),n=streak(),ob=OBRAS[(Math.floor((t-new Date(t.getFullYear(),0,0))/864e5))%OBRAS.length];
   return segHtml('dia')+'<div class="card tint"><p style="margin:0">Empieza con dos o tres prácticas y crece despacio: <b>la constancia importa más que la cantidad</b>. No es una lista para sentirse culpable, sino una ayuda para estar cerca de Dios.</p></div>'+
-  '<div class="card"><div class="small mut"><span id="rp">'+done.length+'</span> de '+RUTINA.length+' hoy · Racha: <b id="rs">'+n+'</b> '+(n===1?'día':'días')+' (cuenta el día con 3 o más)</div><div class="bar"><i id="rbar" style="width:'+Math.round(done.length/RUTINA.length*100)+'%"></i></div>'+
+  '<div class="card"><div class="small mut"><span id="rp">'+done.length+'</span> de '+RUTINA.length+' hoy<span id="rs" hidden>'+n+'</span></div><div class="bar"><i id="rbar" style="width:'+Math.round(done.length/RUTINA.length*100)+'%"></i></div>'+
   RUTINA.map(r=>'<label class="chk"><input type="checkbox" data-act="rut" data-id="'+r.id+'"'+(done.includes(r.id)?' checked':'')+'><span><span class="t">'+esc(r.h)+'</span><br>'+esc(r.t)+'</span></label>').join('')+'</div>'+
   '<div class="card"><div class="lbl">Obra de misericordia de hoy ('+esc(ob[0].toLowerCase())+')</div><p style="margin:0"><b>'+esc(ob[1])+'.</b></p></div>'+
   '<details><summary>Ritmo de la semana y del mes</summary><div class="in"><ul class="tight"><li><b>Domingo:</b> Misa, descanso y familia.</li><li><b>Martes:</b> Encuentro con Cristo con tu equipo del Regnum Christi.</li><li><b>Jueves</b> (u otro día): Hora eucarística o un rato de adoración.</li><li><b>Viernes:</b> penitencia (en Cuaresma, abstinencia de carne).</li><li><b>Sábado:</b> día dedicado a María; Rosario.</li><li><b>Cada mes:</b> confesión, y si puedes un rato de adoración ante el Santísimo.</li></ul></div></details>';
@@ -2086,7 +2134,7 @@ function viewEncPaso(){
   let h=state.zen?'<div class="zenbar"><span class="small mut">Modo oración</span><button class="btn ghost" data-act="zen" data-v="0">Salir</button></div>':'<div class="row" style="justify-content:flex-end;margin:2px 0 0"><button class="lk" data-act="zen" data-v="1">Modo oración ›</button></div>';
   {const L=store.get('olen','completa');h+='<div class="seg" role="group" aria-label="¿Cuánto tiempo tienes?" style="justify-content:center">'+[['breve','Breve · 5 min'],['completa','Completa · 15 min']].map(([k,n])=>'<button data-act="olen" data-v="'+k+'" aria-pressed="'+(L===k)+'">'+n+'</button>').join('')+'</div>'+(L==='breve'?'<p class="small mut" style="text-align:center;margin:0 0 6px">Lo esencial: presencia de Dios, Evangelio, propósito y oración final.</p>':'')}
   h+='<div class="pasos">'+P.map((p,i)=>'<section class="paso"><div class="pk"><span class="num">'+(i+1)+'</span><span class="small mut">de '+tot+'</span></div><h2>'+esc(p.t)+'</h2>'+p.b+'</section>').join('')+'</div>';
-  if(done){const n=rachaN();h+='<div class="fin">'+ic('check')+'<h2>Que venga su Reino a tu día</h2><p>Terminaste tu oración con el Evangelio de hoy.</p><p class="mut">'+(n===1?'Primer día de tu racha.':n+' días seguidos orando.')+'</p>'+semanaHtml().replace('class="week"','class="week" style="justify-content:center;margin:12px 0"')+'<div class="row" style="justify-content:center"><button class="btn" data-act="go" data-v="enc" data-s="martes">Preparar el martes</button></div></div>'}
+  if(done){const n=rachaN();h+='<div class="fin">'+ic('check')+'<h2>Que venga su Reino a tu día</h2><p>Terminaste tu oración con el Evangelio de hoy.</p><p class="mut">'+U.semTxt()+'</p>'+semanaHtml().replace('class="week"','class="week" style="justify-content:center;margin:12px 0"')+'<div class="row" style="justify-content:center"><button class="btn" data-act="go" data-v="enc" data-s="martes">Preparar el martes</button></div></div>'}
   else h+='<div class="row"><button class="btn big" data-act="oredone">Amén. Terminé mi oración</button></div>';
   h+='<p class="note">Lo que escribes se guarda solo en este dispositivo. Las frases de santos y Papas llevan enlace a su fuente.</p>';
   return h;
@@ -2193,7 +2241,7 @@ function viewEncVivo(){
   if(X.conexion)C.push('<b>'+esc(X.conexion.cita)+':</b> '+esc(X.conexion.idea));
   if(X.voz)C.push('<b>'+esc(X.voz.autor)+':</b> «'+esc(X.voz.texto)+'»');
   prev.forEach(f=>C.push('<b>'+esc(hist[f].cita)+'</b> <span class="mut small">('+esc(fmtCorto(new Date(f+'T12:00:00')))+')</span>: «'+esc(hist[f].frase)+'»'));
-  jb+=C.length?'<div class="card" style="margin:6px 0">'+C.map(x=>'<p style="margin:6px 0">'+x+'</p>').join('')+'</div>':'<p class="note">Cuando uses «Paso a paso de hoy» durante la semana, aquí aparecerán las frases de los Evangelios anteriores.</p>';
+  jb+=C.length?'<div class="card" style="margin:6px 0">'+C.map(x=>'<p style="margin:6px 0">'+x+'</p>').join('')+'</div>':'<p class="note">Cuando uses «Orar con el Evangelio» durante la semana, aquí aparecerán las frases de los Evangelios anteriores.</p>';
   jb+='<div class="lbl">Lo que juzgamos (y la cita que se usó)</div>'+vta('juzgar','Ej.: Jesús nos pide… como dice…',V.juzgar);
   P.push({t:'Juzgar',b:jb});
   /* 8. Actuar */
@@ -2215,7 +2263,7 @@ function viewEncMartes(){
   let h='<div class="card tint"><div class="lbl">Próximo Encuentro</div><h2 style="margin:2px 0 4px">'+(hoyEs?'¡Hoy martes!':esc(cap(fmt(nt))))+'</h2><p class="small mut" style="margin:0">'+(hoyEs?'Repasa tus luces de la semana y lleva tu caso pensado.':'Faltan '+diff(nt,t)+' '+(diff(nt,t)===1?'día':'días')+'. Aquí se reúne lo que vas escribiendo cada día.')+'</p></div>';
   const dias=[];for(let d=new Date(start);d<=t;d=addDays(d,1)){const k=ymd(d);if(hist[k]||notes[k])dias.push(k)}
   h+='<div class="row" style="margin:8px 0 0"><button class="btn" data-act="sub" data-v="vivo">Abrir el Encuentro en vivo</button></div>';h+='<div class="row" style="margin:8px 0 0"><button class="btn ghost" data-act="sub" data-v="otros">Ver el Evangelio de otro día (p. ej., el domingo)</button></div>';h+='<h2 class="sec">Mis luces de la semana</h2>';
-  if(!dias.length)h+='<p class="note">Todavía no hay notas desde el último martes. Usa «Paso a paso de hoy» cada día.</p>';
+  if(!dias.length)h+='<p class="note">Todavía no hay notas desde el último martes. Usa «Orar con el Evangelio» cada día.</p>';
   dias.reverse().forEach(k=>{const n=notes[k]||{},c=(hist[k]||{}).cita||'';const d=new Date(k+'T12:00:00');
     h+='<details><summary>'+esc(cap(fmt(d)))+(c?' · '+esc(c):'')+'</summary><div class="in">'+(n.palabra?'<p><b>Me tocó:</b> '+esc(n.palabra)+'</p>':'')+(n.luz?'<p><b>Mi luz:</b> '+esc(n.luz)+'</p>':'')+(n.ver?'<p><b>Hecho:</b> '+esc(n.ver)+'</p>':'')+(n.proposito?'<p><b>Propósito:</b> '+esc(n.proposito)+'</p>':'')+(!n.palabra&&!n.luz&&!n.ver&&!n.proposito?'<p class="mut">Leíste el Evangelio, sin notas.</p>':'')+'</div></details>'});
   const kc='caso_'+ymd(hoyEs?t:nt),C=store.get(kc,{});
@@ -2236,7 +2284,7 @@ function viewEncGuia(){
   h+='<h2 class="sec">Tu primera vez</h2><div class="card"><ul class="tight" style="margin:0">'+ENC_TIPS.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
   h+='<h2 class="sec">Frases que te ayudan a participar</h2><div class="card">'+ENC_FRASES.map(f=>'<p><b>'+esc(f[0])+':</b> '+esc(f[1])+'</p>').join('')+'</div>';
   h+='<h2 class="sec">Palabras que vas a escuchar</h2><div class="card">'+ENC_GLOS.map(g=>'<p><b>'+esc(g[0])+'.</b> '+esc(g[1])+'</p>').join('')+'</div>';
-  h+='<h2 class="sec">La semana del Regnum Christi</h2><div class="card"><ul class="tight" style="margin:0"><li><b>Cada día:</b> encuentro personal con Cristo en la oración (el «Paso a paso de hoy»).</li><li><b>Martes:</b> Encuentro con Cristo con tu equipo.</li><li><b>Una vez por semana</b> (muchos, el jueves): Hora eucarística o adoración, como propone «Señor, enséñanos a orar».</li><li><b>Viernes:</b> un pequeño sacrificio.</li><li><b>Domingo:</b> Misa.</li></ul></div>';
+  h+='<h2 class="sec">La semana del Regnum Christi</h2><div class="card"><ul class="tight" style="margin:0"><li><b>Cada día:</b> encuentro personal con Cristo en la oración (el «Orar con el Evangelio»).</li><li><b>Martes:</b> Encuentro con Cristo con tu equipo.</li><li><b>Una vez por semana</b> (muchos, el jueves): Hora eucarística o adoración, como propone «Señor, enséñanos a orar».</li><li><b>Viernes:</b> un pequeño sacrificio.</li><li><b>Domingo:</b> Misa.</li></ul></div>';
   h+='<p class="note">Cada equipo adapta el orden y los tiempos; tu responsable de equipo te irá guiando. Fuente: <a href="https://www.regnumchristi.com/en/wp-content/uploads/2023/05/Ensayo-Encuentro-con-CRISTO-2022.pdf" target="_blank" rel="noopener noreferrer">«El Encuentro con Cristo en la vida del Regnum Christi»</a> (2022).</p>';
   return h;
 }
@@ -2434,7 +2482,7 @@ function viewChuleta(){
   if(D.relato)h+='<div class="hoyb par"><b>'+esc(D.relato.tipo||'El relato')+': '+esc(D.relato.titulo||'')+'</b><p>'+esc(D.relato.resumen||'')+'</p>'+(D.relato.ensenanza?'<p><b style="color:var(--ink)">Lo que enseña:</b> '+esc(D.relato.ensenanza)+'</p>':'')+'</div>';
   if(D.homilia)h+='<div class="hoyb"><b>En la homilía, escucha</b><p>'+esc(D.homilia)+'</p></div>';
   h+='</div><div class="row"><button class="btn big" data-act="gto" data-v="0">Seguir la Misa paso a paso</button></div>';
-  h+='<h2 class="sec">Lo que tú dices</h2><p class="note" style="margin-top:0">Solo los momentos en que respondes o rezas, en orden. En gris lo que dice el sacerdote; en dorado, lo tuyo.</p>';
+  h+='<h2 class="sec">Lo que tú dices</h2><p class="note" style="margin-top:0">Solo los momentos en que respondes o rezas, en orden. En gris, lo que dice el sacerdote; junto a la línea roja, lo tuyo.</p>';
   let sec='',n=0;
   G.slice(1).forEach((g,j)=>{
     const r=lecBox(g.p,D)+respHtml(g.p,D);if(!r)return;
@@ -3234,7 +3282,7 @@ D3.bienv=i=>{i=i||0;let e=$('#bienv');if(!e){document.body.insertAdjacentHTML('b
   D5.bvI=i;requestAnimationFrame(()=>e.querySelector('.bvin').classList.add('vis'))};
 const bienvFin0=D3.bienvFin;D3.bienvFin=()=>{store.set('bienv2',1);bienvFin0()};
 /* Quien ya vio la bienvenida anterior ve la nueva una sola vez */
-if(store.get('bienv',0)&&!store.get('bienv2',0))setTimeout(()=>{if(!ajAbierto())D3.bienv(0)},900);
+
 
 /* --- 2. Hoy: «Empieza aquí» y tarjetas que llevan a cada sección --- */
 D5.CARDS=[
@@ -3342,7 +3390,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')D5.popX()});
    Se elige al final de la bienvenida y se cambia con el interruptor de arriba en Hoy o en Ajustes.
    Versión anterior: rama `antes-ven-y-veras`. */
 const VV={};
-const vyv=()=>store.get('modo','')==='vyv';
+const vyv=()=>false; /* desde el diseño 15 hay una sola app */
 VV.TABS=['hoy','misa','orar','apr'];
 VV.N={hoy:'Hoy',misa:'Misa',orar:'Orar',apr:'Aprender'};
 VV.sw=()=>'<div class="vvsw" role="group" aria-label="Elige tu camino"><button data-d6="modo" data-v="vyv" aria-pressed="'+vyv()+'"><b>Ven y verás</b><span>Estoy empezando</span></button><button data-d6="modo" data-v="apo" aria-pressed="'+!vyv()+'"><b>Apóstol</b><span>Regnum Christi</span></button></div>';
@@ -3494,7 +3542,6 @@ viewAjustes=function(){return '<div class="card"><h3>Tu camino</h3>'+VV.sw()+'<p
 D3.BV=[D3.BV[0],D3.BV[3],{a:CIERRES.enc.a,t:'¿Cómo quieres empezar?',h:()=>'<p>Puedes cambiar cuando quieras desde Hoy.</p><div class="vvch"><button data-d6="elige" data-v="vyv"><b>Estoy empezando en la fe</b><span>Ven y verás: lo básico, paso a paso y con imágenes.</span></button><button data-d6="elige" data-v="apo"><b>Ya camino en el Regnum Christi</b><span>Apóstol: Encuentro, dirección espiritual, apostolado y más.</span></button></div>'}];
 const bienv6=D3.bienv;D3.bienv=i=>{bienv6(i);if((i||0)===D3.BV.length-1){const r=document.querySelector('#bienv .row');if(r)r.innerHTML='<button class="btn ghost" data-d3="bvn" data-v="'+(D3.BV.length-2)+'">‹ Atrás</button>'}};
 /* Quien ya usaba la app (y aún no eligió) ve solo la pregunta, una vez */
-if(store.get('bienv2',0)&&!store.get('modo',''))setTimeout(()=>{if(!ajAbierto()&&!(document.getElementById('bienv')&&!document.getElementById('bienv').hidden))D3.bienv(D3.BV.length-1)},1000);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-d6]');if(!b)return;const a=b.dataset.d6,v=b.dataset.v;
   if(a==='modo'){VV.set(v);if(ajAbierto())$('#shc').innerHTML=viewAjustes();window.scrollTo(0,0)}
   else if(a==='elige'){store.set('modo',v);D3.bienvFin();VV.set(v)}
@@ -3784,7 +3831,7 @@ RT.advHtml=t=>{const A=advHoy(t);if(!A)return '';const H=store.get('advh',{}),to
   if(RT.copiaToca())L.push('<div class="aprow">'+ic('check','sm')+'<span><b>Guarda una copia de tus notas</b><br><span class="small mut">'+esc(RT.copiaTxt())+'</span></span><button class="btn ghost" data-act="bk">Guardar</button></div>');return L}}
 {const f=VIEWS.apo;VIEWS.apo=function(){let h=f.apply(this,arguments);if(vyv()||state.sub.apo!=='med')return h;const t=new Date();
   const r='<h2 class="sec">Retos</h2><p class="d5s">Un pequeño paso cada día durante los tiempos fuertes.</p>'+(RT.advHtml(t)||'')+(RT.cuarHtml(t)||'<div class="card"><div class="lbl">Reto de Cuaresma</div><b>44 días, un gesto concreto cada día</b><p class="small mut" style="margin:4px 0 0">Empieza el Miércoles de Ceniza: '+esc(cap(fmt(RT.cuarIni(t))))+'. Aparecerá solo en «Te toca hoy».</p></div>')+
-   '<div class="card"><div class="lbl">Para compartir</div><b>Reto de 7 días para empezar a rezar</b><p class="small" style="margin:4px 0 8px">Está en Ven y verás. Ideal para alguien que se está acercando a la fe.</p><button class="btn ghost" data-d8="comp7">Invitar a alguien</button></div>';
+   '<div class="card"><div class="lbl">Para compartir</div><b>Reto de 7 días para empezar a rezar</b><p class="small" style="margin:4px 0 8px">Está en Aprender, en «Profundizar». Ideal para alguien que se está acercando a la fe.</p><button class="btn ghost" data-d8="comp7">Invitar a alguien</button></div>';
   const k=h.indexOf('<h2 class="sec">Para seguir formándote</h2>');return k<0?h+r:h.slice(0,k)+r+h.slice(k)}}
 
 /* --- 3. Recordatorio mensual de copia de seguridad --- */
@@ -3801,7 +3848,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-d8]');if(!
   else if(a==='r7'){const R=RT.r7();R.h[v]=dHoy();store.set('reto7',R);const o=oreDays();if(!o[dHoy()]){o[dHoy()]=true;store.set('ore',o)}celebrar();render(true)}
   else if(a==='cuar'){const C=store.get('cuar',{});C[dHoy()]=1;store.set('cuar',C);celebrar();render(true)}
   else if(a==='bkpos'){store.set('bkpos',dHoy());render(true)}
-  else if(a==='comp7'){AP.compartir('Te invito a un reto de 7 días para empezar a rezar, con la app Venga tu Reino (modo «Ven y verás»): '+location.origin+location.pathname)}
+  else if(a==='comp7'){AP.compartir('Te invito a un reto de 7 días para empezar a rezar, con la app Venga tu Reino: '+location.origin+location.pathname)}
 });
 /* ===== Diseño 9 (dic 2026): escenas animadas de cada tiempo y fiesta =====
    Arriba de Hoy (en los dos caminos) aparece una escena que cambia con el año litúrgico:
@@ -4026,6 +4073,304 @@ LECK.forEach((k,i)=>{if(VV.LEC[i])VV.LEC[i].k=k});
 {const f=thImg;thImg=k=>LECI[k]?'<img src="assets/lec/'+k+'-t.webp" alt="" decoding="async" loading="lazy" style="object-position:50% 50%" onerror="this.onerror=null;this.src=\'assets/img/basilica-t.webp\'">':f(k)}
 artCard=function(k,kick,title,sub,attrs){k=(FE[k]||LECI[k])?k:'basilica';return '<button class="art" '+attrs+' aria-label="'+esc(title)+'">'+thImg(k)+'<span class="at">'+(kick?'<span class="kk">'+esc(kick)+'</span>':'')+'<b>'+esc(title)+'</b>'+(sub?'<span>'+esc(sub)+'</span>':'')+'</span></button>'};
 {const f=VV.leccion;VV.leccion=i=>{const k=VV.LEC[i].k,c=LECI[k]||(FE[k]&&FE[k][3])||'';return f(i).replace('</div><div class="lbl">','</div>'+(c?'<p class="small mut lcr">'+esc(c)+'</p>':'')+'<div class="lbl">')}}
+/* ===== Diseño 15 (dic 2026): una sola app =====
+   Ya no hay caminos «Ven y verás» y «Apóstol»: todos ven lo mismo. Cada pestaña empieza con una acción principal y lo sencillo;
+   «Profundizar» abre lo completo en el mismo lugar. Tocar una pestaña siempre vuelve a su inicio; «‹ Volver» regresa un paso.
+   Encuentro reúne lo del Regnum Christi en las cinco dimensiones del Reglamento de los fieles asociados (n. 4-15).
+   La Misa sigue la Instrucción General del Misal Romano (IGMR); el número va al pie de cada parte.
+   Versión anterior: rama `antes-una-app`. */
+const U={h:[]};
+const OLD=Object.assign({},VIEWS);
+const BASES=['misa','orar','apr','enc'];
+NAV.splice(0,NAV.length,{id:'hoy'},{id:'misa'},{id:'orar',g:['orar','dia']},{id:'apr'},{id:'enc',g:['enc','apo']});
+FE_TIT.apo='Regnum Christi';
+BASES.forEach(t=>{state.sub[t]='ini'});
+if(state.tab==='apo')state.tab='enc';if(state.tab==='dia')state.tab='orar';
+
+/* --- Piezas --- */
+U.row=(i,n,s,at)=>'<button class="aph" '+at+'>'+ic(i)+'<span><b>'+esc(n)+'</b>'+(s?'<br><span class="small mut">'+esc(s)+'</span>':'')+'</span><span class="aparr" aria-hidden="true">›</span></button>';
+U.go=(i,n,s,tab,sub)=>U.row(i,n,s,'data-act="go" data-v="'+tab+'" data-s="'+sub+'"');
+U.tool=(i,n,s,t)=>U.row(i,n,s,'data-d7="tool" data-v="'+t+'"');
+U.filas=a=>'<div class="aphub">'+a.join('')+'</div>';
+U.prof=(id,sub,inn)=>'<details class="uprof" data-uprof="'+id+'"'+((store.get('prof',{})||{})[id]?' open':'')+'><summary><span><b>Profundizar</b><span class="small mut">'+esc(sub)+'</span></span></summary><div class="in">'+inn+'</div></details>';
+U.volver=()=>'<button class="btn ghost apback" data-d15="back">‹ Volver</button>';
+U.deep=(tit,h)=>U.volver()+(tit?'<h2 class="aptt">'+esc(tit)+'</h2>':'')+VV.sinSeg(h);
+U.main=(k,t,p,b,at,ex,ok)=>'<div class="vvmain'+(ok?' ok':'')+'">'+(k?'<div class="kk">'+k+'</div>':'')+'<h2>'+t+'</h2><p>'+p+'</p><button class="btn big" '+at+'>'+b+'</button>'+(ex||'')+'</div>';
+U.eti=t=>'<span class="ueti">'+esc(t)+'</span>';
+/* Esta semana (desde el domingo), en lugar de «días seguidos» */
+U.semana=()=>{const o=oreDays(),t=new Date();let n=0;for(let i=0;i<=t.getDay();i++)if(o[ymd(addDays(t,-i))])n++;return n};
+U.semTxt=()=>{const n=U.semana(),o=oreDays(),hubo=Object.keys(o).length;
+  return n?'Esta semana rezaste '+n+(n===1?' día':' días')+'.':hubo?'Qué bueno que estás aquí. Dios siempre te espera.':''};
+
+/* Las páginas de inicio van sin la pintura intermedia, para que todo quede cerca */
+{const f=decorate;decorate=function(){f.apply(this,arguments);const s=state.sub[state.tab]||'';if(s==='ini'||s==='conoce'||s.startsWith('p-')||s==='prep'||state.tab==='apo')document.querySelectorAll('#main>figure.fe').forEach(x=>x.remove())}}
+
+/* --- Historial para «‹ Volver» --- */
+U.foto=()=>({tab:state.tab,sub:Object.assign({},state.sub),apt:Object.assign({},state.apt),vvo:state.vvo,vvL:state.vvL,y:window.scrollY});
+U.limpia=()=>{state.vvL=null;state.vvR=null;state.u1=null};
+document.addEventListener('click',e=>{
+  const tb=e.target.closest('[data-act="tab"]');
+  if(tb){U.h=[];U.limpia();const v=tb.dataset.v,n=navDe(v);store.set('g_'+n.id,n.id);if(BASES.includes(v))state.sub[v]='ini';if(v==='orar')state.vvo='bas';return}
+  const b=e.target.closest('[data-act="go"],[data-act="sub"],[data-act="pray"],[data-d7="tool"],[data-d6="lec"],[data-d3="bqgo"]');
+  if(b){U.h.push(U.foto());if(U.h.length>30)U.h.shift();
+    if(b.dataset.act==='go'||b.dataset.d7||b.dataset.d3)U.limpia();
+    if(b.dataset.vvo){state.vvo=b.dataset.vvo;b.dataset.s=b.dataset.vvo==='ros'?'ros':'ini'}
+    else if(b.dataset.act==='go'&&BASES.includes(b.dataset.v)&&!b.dataset.s)state.sub[b.dataset.v]='ini'}
+  const o=e.target.closest('[data-d6="vvo"]');if(o)state.sub.orar=o.dataset.v==='ros'?'ros':'ini';
+},true);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d15]');if(!b)return;const a=b.dataset.d15,v=b.dataset.v;
+  if(a==='back'){const f=U.h.pop();U.limpia();
+    if(f){state.tab=f.tab;Object.assign(state.sub,f.sub);Object.assign(state.apt,f.apt);state.vvo=f.vvo;state.vvL=f.vvL}
+    else{const n=navDe(state.tab).id;state.tab=n;if(BASES.includes(n))state.sub[n]='ini'}
+    store.set('tab',state.tab);store.set('sub',state.sub);render();if(f)window.scrollTo(0,f.y)}
+  else if(a==='ir'){const [t,s]=v.split(':');if(ajAbierto())cerrarAjustes();U.h.push(U.foto());U.limpia();state.tab=t;state.sub[t]=s;store.set('tab',t);render()}
+  else if(a==='min'){state.u1=1;render()}
+  else if(a==='minx'){state.u1=null;if(v){const o=oreDays();if(!o[dHoy()]){o[dHoy()]=true;store.set('ore',o)}celebrar()}render()}
+  else if(a==='nov'){store.set('una',1);render(true)}
+  else if(a==='ver')U.pintura(v);
+  else if(a==='priv'){store.set('priv',store.get('priv',0)?0:1);if(ajAbierto())$('#shc').innerHTML=viewAjustes();render(true)}
+});
+document.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.uprof){const P=store.get('prof',{})||{};P[d.dataset.uprof]=d.open?1:0;store.set('prof',P)}},true);
+
+/* --- Qué estás viendo: la pintura explicada en pocas líneas --- */
+U.PINT={
+ corazon:'Es uno de los iconos de Cristo más antiguos que se conservan. Jesús bendice con una mano y sostiene el Evangelio con la otra. Los dos lados de su rostro son distintos: muchos ven ahí al Dios que juzga y al hombre que perdona.',
+ getsemani:'Jesús reza en el huerto la noche antes de morir. Un ángel lo consuela, como cuenta san Lucas (22, 43). Míralo cuando a ti también te cueste decir: «Hágase tu voluntad».',
+ resurreccion:'Cristo se levanta sobre el sepulcro abierto con el estandarte de la victoria. Los guardias se asustan; los ángeles adoran. La muerte no tuvo la última palabra.',
+ virgen:'María reza con los ojos bajos y las manos juntas. Su manto es azul porque ese pigmento, hecho con lapislázuli, era uno de los más caros: los pintores lo reservaban para ella. También recuerda el cielo.',
+ inmaculada:'María aparece rodeada de ángeles, con la luna a sus pies, como la mujer del Apocalipsis (12, 1). El blanco habla de su pureza: fue preservada del pecado desde el primer instante de su vida.',
+ pieta:'María sostiene en brazos a Jesús, recién bajado de la cruz. Miguel Ángel la esculpió joven y serena. Su mano abierta parece ofrecernos a su Hijo.',
+ cena:'Jesús acaba de decir: «Uno de ustedes me va a entregar» (Juan 13, 21), y los apóstoles reaccionan. Él está en el centro, en paz, con las manos hacia el pan y el vino.',
+ basilica:'La Basílica de San Pedro, en el Vaticano, se levanta donde la tradición venera la tumba del apóstol Pedro, el primer Papa.',
+ plaza:'La Plaza de San Pedro. Bernini diseñó sus columnas como dos brazos abiertos: la Iglesia que, como madre, recibe a todos.'
+};
+U.pintura=k=>{const f=FE[k];if(!f)return;let e=$('#d5pop');if(!e){document.body.insertAdjacentHTML('beforeend','<div id="d5pop" role="dialog" aria-live="polite"></div>');e=$('#d5pop')}
+  e.innerHTML='<b>Qué estás viendo</b><p>'+esc(U.PINT[k]||'')+'</p><p class="small mut">'+esc(f[3])+'</p><div class="row"><button class="btn" data-d5="px">Entendido</button></div>';setTimeout(()=>{e.hidden=false;e.querySelector('.btn').focus({preventScroll:true})},0)};
+{const f=phHtml;phHtml=function(k,kick,...z){
+  /* «17 de diciembre (Feria de Adviento) · Jueves 17 de diciembre»: la fecha, una sola vez */
+  kick=String(kick||'').replace(/(\d+ de [a-z]+) \(([^)]+)\)(?= ·)/,'$2');
+  return f.call(this,k,kick,...z)
+  .replace(/<button class="aa modo"[\s\S]*?<\/button>/,'<button class="aa modo" data-d11="bq" aria-label="Buscar en la app">'+ic('search')+'<span>Buscar</span></button>')
+  .replace(/<small class="fe-cr">[\s\S]*?<\/small><\/header>/,'<button class="ucr" data-d15="ver" data-v="'+k+'">Qué estás viendo</button></header>')}}
+
+/* --- Días especiales: lo propio de hoy, con su etiqueta --- */
+U.ANT={17:['Sapientia','Oh Sabiduría','Isaías 11, 2','Jesús es la Sabiduría de Dios, que ordena todo con fuerza y con suavidad.','Ven a enseñarnos el camino de la prudencia.'],
+ 18:['Adonai','Oh Señor','Éxodo 3, 2','Jesús es el Señor que habló a Moisés en la zarza y le dio la Ley.','Ven a rescatarnos con tu brazo poderoso.'],
+ 19:['Radix Jesse','Oh Raíz de Jesé','Isaías 11, 10','Jesús nace de la familia de Jesé, el padre del rey David.','Ven a liberarnos, no tardes más.'],
+ 20:['Clavis David','Oh Llave de David','Isaías 22, 22','Jesús abre lo que nadie puede cerrar: las puertas del cielo y de nuestras cárceles.','Ven y sácanos de la oscuridad.'],
+ 21:['Oriens','Oh Sol que nace de lo alto','Lucas 1, 78','Jesús es la luz que amanece para quienes viven en tinieblas.','Ven e ilumina nuestra noche.'],
+ 22:['Rex gentium','Oh Rey de las naciones','Efesios 2, 14','Jesús es el Rey que todos los pueblos desean y la piedra que une a los que estaban separados.','Ven y salva al ser humano que formaste de la tierra.'],
+ 23:['Emmanuel','Oh Emmanuel','Isaías 7, 14','Emmanuel quiere decir «Dios con nosotros». Es el último nombre antes de Navidad.','Ven a salvarnos, Señor, Dios nuestro.']};
+U.MESA='Señor Jesús, esta noche celebramos que naciste para estar con nosotros. Bendice esta mesa, a quienes prepararon los alimentos y a los que hoy nos faltan. Danos un corazón que comparta con quien no tiene. Que en esta casa siempre haya lugar para ti, para María y para José. Amén.';
+U.temp=t=>{const m=t.getMonth(),d=t.getDate();
+  if(m===11&&U.ANT[d]){const A=U.ANT[d];return '<div class="card utemp">'+U.eti('Liturgia de la Iglesia')+'<h3>La antífona de hoy: '+esc(A[1])+'</h3><p class="small mut">«O '+esc(A[0])+'» · '+esc(A[2])+' · día '+(d-16)+' de 7</p><p>'+esc(A[3])+'</p><p class="prayer">'+esc(A[4])+'</p><p class="small mut">Del 17 al 23 de diciembre, la Iglesia llama a Jesús con siete nombres en la oración de la tarde. La explicación es de la app.'+(d===23?' Leídas al revés, las iniciales en latín forman «ero cras»: «mañana estaré».':'')+'</p></div>'}
+  if(m===11&&d===24)return '<div class="card utemp">'+U.eti('Oración de la app')+'<h3>Bendición de la mesa de Nochebuena</h3><p class="prayer">'+esc(U.MESA)+'</p><div class="row">'+sayBtn('mesa',U.MESA)+'</div></div><div class="card utemp">'+U.eti('Tradición')+'<h3>Una vela en la ventana</h3><p>En Irlanda, las familias católicas encienden una vela en la ventana en Nochebuena. Quiere decir: «Aquí sí hay lugar para María y José». Si hay niños en casa, que la enciendan con un adulto.</p></div>';
+  if(m===0&&d===6)return '<div class="card utemp">'+U.eti('Tradición')+'<h3>¿Dónde están los Reyes Magos?</h3><p>La Biblia habla de unos magos de Oriente, sin decir cuántos eran ni cómo se llamaban (Mateo 2, 1-12). Según la tradición, sus reliquias llegaron a Colonia, en Alemania, en 1164, y allí se veneran en su catedral.</p></div>';
+  return ''};
+
+/* ===== HOY ===== */
+U.minuto=()=>{const E=VV.ev();const fr=E&&E.S&&E.S[0]||'Dios te ama y está contigo ahora mismo.';
+  const tx='Jesús, gracias por este momento. Te entrego lo que estoy viviendo hoy. Quédate conmigo y ayúdame a amar como tú. Amén.';
+  return '<div class="vvrato"><div class="row" style="justify-content:space-between;align-items:center;margin:0 0 6px"><span class="small mut">Un minuto con Dios</span><button class="btn ghost" data-d15="minx">Salir</button></div>'+
+   '<section class="vvpaso"><h2 class="vvrt">'+ic('cross')+'Haz la Señal de la Cruz</h2><p class="small mut">Respira despacio. Dios está aquí.</p></section>'+
+   '<section class="vvpaso"><h2 class="vvrt">'+ic('book')+'Del Evangelio de hoy'+(E?' <span class="small mut">('+esc(E.cita)+')</span>':'')+'</h2><p class="vvbig">'+esc(fr)+'</p></section>'+
+   '<section class="vvpaso"><h2 class="vvrt">'+ic('chat')+'Díselo a Jesús</h2><p class="prayer vvbig">'+esc(tx)+'</p><div class="row">'+sayBtn('min1',fr+' '+tx)+'</div></section>'+
+   '<button class="btn big" data-d15="minx" data-v="1">Amén</button></div>'};
+U.hoy=()=>{
+  const t=new Date(),hecho=!!oreDays()[ymd(t)],W=document.createElement('div');W.innerHTML=OLD.hoy();
+  const head=W.querySelector('header.ph');let o=head?head.outerHTML:'';
+  if(state.vvR!=null)return o+VV.rato();
+  if(state.u1)return o+U.minuto();
+  const E=VV.ev(),st=U.semTxt(),i=VV.sig();
+  /* 0. Novedad, una sola vez, para quien ya usaba la app */
+  if((store.get('modo','')||store.get('bienv2',0))&&!store.get('una',0)&&Object.keys(oreDays()).length)o+='<div class="card tint unov"><b>Ahora es una sola app</b><p class="small">Todo lo tuyo sigue aquí. Lo del Regnum Christi está en <b>Encuentro</b>; lo más completo, al tocar <b>Profundizar</b>.</p><button class="btn ghost" data-d15="nov">Entendido</button></div>';
+  /* 1. La acción principal */
+  if(!hecho)o+=U.main('Empieza aquí','Tu rato con Dios','El Evangelio de hoy en 3 pasos: escucha, piensa y habla con Dios.','Rezar hoy · 5 minutos','data-d10="r" data-v="0"',
+    '<div class="umin"><button class="btn ghost" data-d15="min">1 minuto</button><button class="btn ghost" data-act="pray">15 minutos</button></div>'+(st?'<p class="small usem">'+esc(st)+'</p>':''));
+  else o+=i<VV.LEC.length?U.main('Ya rezaste hoy','Tu siguiente paso','Una lección corta: «'+esc(VV.LEC[i].t)+'».','Aprender algo · 2 minutos','data-d6="lec" data-v="'+i+'"','<div class="umin"><button class="btn ghost" data-d10="r" data-v="0">Volver a rezar</button></div><p class="small usem">'+esc(st)+'</p>',1)
+    :U.main('Ya rezaste hoy','Tu siguiente paso','Termina el día con Dios, con calma.','Oración de la noche','data-act="go" data-v="orar" data-vvo="noche"','<div class="umin"><button class="btn ghost" data-d10="r" data-v="0">Volver a rezar</button></div><p class="small usem">'+esc(st)+'</p>',1);
+  /* 2. La escena del tiempo y lo propio de hoy */
+  o+=(ES.html(t)||'')+U.temp(t);
+  /* 3. Un solo aviso; el resto plegado */
+  const T=W.querySelector('.aptoca');if(T){const L=[];[...T.children].forEach(x=>{if(x.classList.contains('aptodo'))L.push(...x.querySelector('.in').children);else L.push(x)});
+    if(L.length)o+='<h2 class="sec">Para ti, hoy</h2><div class="aptoca">'+L[0].outerHTML+(L.length>1?'<details class="mini aptodo"><summary>Ver todo ('+(L.length-1)+' más)</summary><div class="in">'+L.slice(1).map(x=>x.outerHTML).join('')+'</div></details>':'')+'</div>'}
+  {const R=RT.r7(),d=Object.keys(R.h).length;if(d&&d<7)o+=RT.html7()}
+  /* 4. Evangelio sencillo */
+  if(E)o+='<h2 class="sec">El Evangelio de hoy</h2><div class="card"><div class="small mut">'+esc(E.cita)+'</div>'+E.S.map(x=>'<p>'+esc(x)+'</p>').join('')+'<div class="say"><b>Para pensar hoy</b>'+esc(E.P)+'</div><div class="row">'+sayBtn('uev',E.S.join(' '))+'<a class="btn ghost" href="'+esc(E.url)+'" target="_blank" rel="noopener noreferrer">Leerlo completo ↗</a></div></div>';
+  else o+='<div class="card"><p style="margin-top:0">El Evangelio de hoy se prepara pasada la medianoche. Mientras tanto, puedes leerlo en Vatican News.</p><a class="btn ghost" href="'+esc(misaURL(t))+'" target="_blank" rel="noopener noreferrer">Leer el Evangelio ↗</a></div>';
+  /* 5. Persona y hecho del día */
+  o+=AP.cono(k=>'data-act="go" data-v="apr" data-s="con"');
+  /* 6. Profundizar: el Evangelio comentado, las lecturas, el santo, el Papa… */
+  let m='';const H=[...W.querySelectorAll('h2.sec')].find(x=>x.textContent==='El Evangelio de hoy');
+  if(H){let n=H.nextElementSibling,tx='';while(n&&!(n.matches('h2.sec')&&n.textContent==='Conoce tu Iglesia')&&!n.matches('details.mashoy')){tx+=n.outerHTML;n=n.nextElementSibling}m+='<h2 class="sec">El Evangelio, comentado</h2>'+tx}
+  const mas=W.querySelector('details.mashoy');if(mas){const q=mas.querySelector('.in');q.querySelectorAll('.d5g,.d5h,.corona').forEach(x=>{const s=x.nextElementSibling;if(x.matches('.d5h')&&s&&s.matches('.d5s'))s.remove();x.remove()});m+=q.innerHTML}
+  o+=U.prof('hoy','Evangelio comentado, lecturas, santo del día, Catecismo, Papa',m);
+  if(mas){let n=mas.nextElementSibling;while(n){o+=n.outerHTML;n=n.nextElementSibling}}
+  return o};
+
+/* ===== MISA ===== */
+/* [número de la IGMR, quién canta o responde] */
+U.IG={'Canto y procesión de entrada':['47-49','Lo canta el coro con el pueblo.'],'Saludo y Señal de la Cruz':['50',''],'Acto penitencial':['51',''],'Señor, ten piedad (Kyrie)':['52','Lo cantan o dicen todos, alternando con el coro o un cantor.'],'Gloria':['53','Lo cantan todos juntos, o el pueblo alternando con el coro.'],'Oración colecta':['54',''],
+ 'Primera lectura':['57-59',''],'Salmo responsorial':['61','El salmista canta las estrofas y el pueblo, la respuesta.'],'Segunda lectura':['57-59',''],'Aleluya':['62-64','Lo cantan todos de pie. Si no se canta, puede omitirse.'],'Evangelio':['60, 134',''],'Homilía':['65-66',''],'Credo':['67-68, 137','Lo cantan o lo dicen todos con el sacerdote.'],'Oración de los fieles':['69-71',''],
+ 'Presentación de los dones':['73-76, 142','Canto del ofertorio: el coro con el pueblo.'],'Oración sobre las ofrendas':['77, 146',''],'Prefacio':['78-79',''],'Santo (Sanctus)':['79','Lo cantan todos con el sacerdote.'],'Plegaria Eucarística':['43, 78-79, 151','La dice solo el sacerdote; el pueblo se une con las aclamaciones.'],
+ 'Padre Nuestro':['81','Lo cantan o lo dicen todos con el sacerdote.'],'Rito de la paz':['82',''],'Fracción del pan y Cordero de Dios':['83','Lo canta el coro o un cantor y responde el pueblo.'],'Comunión':['84-87, 160-161','Canto de comunión: empieza cuando comulga el sacerdote.'],'Silencio y oración después de la comunión':['88-89','Puede cantarse un salmo o un himno de alabanza.'],
+ 'Avisos':['90',''],'Bendición':['90, 167',''],'Despedida':['90, 168','']};
+U.igHtml=n=>{const x=U.IG[n];return x?(x[1]?'<p class="small"><b>Quién canta:</b> '+esc(x[1])+'</p>':'')+'<p class="small mut uig">IGMR, n. '+esc(x[0])+'</p>':''};
+U.IGURL='https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html';
+U.pos=p=>/^De rodillas/.test(p)?['rod','De rodillas']:/^Sentad/.test(p)?['sent','Sentados']:/^En procesión/.test(p)?['pie','En procesión']:['pie','De pie'];
+/* «Estoy en Misa ahora»: pantalla oscura, sin enlaces; a la vista, solo la postura y lo que respondes */
+U.vivo=()=>{const {D}=guiaPasos(),G=[null];
+  MISA.forEach(s=>s.partes.forEach(p=>{if((p.n==='Gloria'&&!D.gloria)||(p.n==='Segunda lectura'&&!D.segunda)||(p.n==='Credo'&&!D.credo))return;G.push({s:s.n,p})}));
+  let h='<div class="uvb"><button class="btn ghost" data-d15="back">‹ Salir</button><select class="gsel" data-d13="ir" aria-label="Ir a una parte de la Misa">'+G.map((g,j)=>j?'<option value="'+j+'">'+j+'. '+esc(g.p.n)+'</option>':'<option value="0">Ir a una parte…</option>').join('')+'</select></div>';
+  h+='<p class="small mut">Pon el teléfono en silencio y baja con el dedo. En gris habla el sacerdote. Lo que está junto a la línea roja lo respondes tú.</p>';
+  let sec='';G.forEach((s,j)=>{if(!j)return;const p=s.p,P=U.pos(p.pos),B=document.createElement('div');B.innerHTML=hoyBox(p,D);B.querySelectorAll('a').forEach(a=>a.remove());
+    const say=[...B.querySelectorAll('.say')].map(x=>{x.remove();return x.outerHTML}).join('');
+    if(s.s!==sec){sec=s.s;h+='<h2 class="sec mvs">'+esc(sec)+'</h2>'}
+    h+='<section class="card guia mvp" id="mv'+j+'"><div class="uvh">'+VV.POS[P[0]]+'<div><span class="upos">'+P[1]+'</span><h3>'+esc(p.n.replace(/ \(.*\)/,''))+'</h3></div></div>'+say+dialogo(p,D,false)+
+     '<details class="mini"><summary>Qué pasa y qué significa</summary><div class="in">'+B.innerHTML+'<p>'+esc(p.que)+'</p><p>'+esc(p.sig)+'</p><p class="small"><b>Postura:</b> '+esc(p.pos)+'.</p>'+U.igHtml(p.n)+'</div></details></section>'});
+  return '<div class="mvw uv">'+h+'<div class="fin">'+ic('check')+'<h2>Pueden ir en paz</h2><p>Demos gracias a Dios.</p><button class="btn" data-d15="back">Terminar</button></div></div>'};
+U.prep=()=>{const s=state.sub.misa,v=state.vvm;state.vvm='';let h;try{h=VV.misa()}finally{state.sub.misa=s;state.vvm=v}
+  return h.replace(/<div class="vvcta">[\s\S]*?<\/button><\/div>$/,'').replace('<h2 class="sec">¿Puedo comulgar?</h2>','<h2 class="sec" id="ucom">¿Puedo comulgar?</h2>')+
+   '<h2 class="sec">Antes de salir de casa</h2><div class="card"><ul class="tight" style="margin:0">'+PART[0][1].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>'};
+U.gestos=()=>'<p class="d5s">El cuerpo también reza. Estos son los gestos de los fieles en la Misa.</p>'+GESTOS.map(([a,b])=>'<div class="card"><b>'+esc(a)+'</b><p style="margin-bottom:0">'+esc(b)+'</p></div>').join('')+'<p class="note">Según la IGMR, n. 42-45, 134, 137, 274 y 275. Los obispos de cada país pueden adaptar algunos gestos: si dudas, sigue a tu comunidad o pregunta a tu párroco.</p>';
+U.misa=()=>{const D=misaHoy(),si=(b,t)=>'<span class="'+(b?'':'mut')+'">'+(b?t:'Sin '+t)+'</span>';
+  let h='<div class="card umh"><div class="small mut">La Misa de hoy</div><b>'+esc(D.titulo)+'</b><p class="small"><i class="dot" style="background:'+esc(litColor(D.color))+'"></i> Color '+esc((D.color||'').toLowerCase())+' · '+si(D.gloria,'Gloria')+' · '+si(D.credo,'Credo')+'</p>'+(D.aviso?'<p class="small" style="margin-bottom:0">'+esc(D.aviso)+'</p>':'')+'</div>';
+  h+=U.main('','Estoy en Misa ahora','Te muestro tu postura y lo que respondes, parte por parte.','Seguir la Misa','data-act="sub" data-v="vivo"');
+  h+=U.filas([U.row('path','Prepararme para la Misa','Las 4 partes, cuándo sentarse y si puedo comulgar','data-act="sub" data-v="prep"')]);
+  if(D.ev)h+='<h2 class="sec">Para escuchar hoy</h2><div class="card"><div class="small mut">Evangelio: '+esc(D.ev.cita)+'</div>'+(D.relato?'<b>'+esc(D.relato.titulo||'')+'</b>':'')+(D.homilia?'<p style="margin-bottom:0">'+esc(D.homilia)+'</p>':'')+'</div>';
+  h+=U.prof('misa','Significado de cada parte, gestos, práctica, IGMR',U.filas([
+   U.row('book','La Misa, parte por parte','Qué se dice, qué significa y su número en la IGMR','data-act="sub" data-v="partes"'),
+   U.row('quote','Lecturas y respuestas de hoy','Todo lo que tú dices, en orden','data-act="sub" data-v="chu"'),
+   U.row('eye','Gestos y silencios','Inclinación, genuflexión, de rodillas…','data-act="sub" data-v="gestos"'),
+   U.row('tick','Practicar las respuestas','Preguntas cortas para aprenderlas','data-act="sub" data-v="prac"'),
+   U.go('flame','La Eucaristía','Qué es, de dónde viene y cómo prepararte','apr','euc')])+
+   '<p class="note">La fuente de esta sección es la <a href="'+U.IGURL+'" target="_blank" rel="noopener noreferrer">Instrucción General del Misal Romano</a> (IGMR), el documento de la Iglesia que explica cómo se celebra la Misa.</p>');
+  return h};
+VIEWS.misa=()=>{const s=state.sub.misa;
+  if(s==='vivo')return U.vivo();
+  if(s==='prep')return U.deep('Prepararme para la Misa',U.prep());
+  if(s==='gestos')return U.deep('Gestos y silencios',U.gestos());
+  if(s==='partes'||s==='chu'||s==='prac')return U.deep({partes:'La Misa, parte por parte',chu:'Lecturas y respuestas de hoy',prac:'Practicar'}[s],OLD.misa());
+  return U.misa()};
+/* La Misa en vivo: oscura, para no molestar; al salir vuelve el tema elegido */
+{const f=misaLuz;misaLuz=function(){f();const on=document.documentElement.classList.contains('misal');if(on)document.documentElement.setAttribute('data-theme','dark');else if(U.osc)aplicarPrefs();U.osc=on}}
+
+/* ===== ORAR ===== */
+U.orar=()=>{if(state.sub.orar==='ros')state.vvo='ros';else if(state.vvo==='ros')state.vvo='bas';
+  const k=state.sub.orar,v=VV.orar();state.sub.orar=k;
+  return '<button class="aph ubus" data-d11="bq">'+ic('search')+'<span>Buscar una oración</span></button>'+v+
+   U.prof('orar','Adoración, novenas, silencio, intenciones y más',U.filas([
+    U.go('flame','Adoración y Hora Santa','Guía paso a paso ante el Santísimo','orar','ado'),
+    U.go('dove','Silencio con Dios','Oración en silencio, con temporizador','orar','sil'),
+    U.go('path','Novenas y fiestas','Las de la Iglesia, Venezuela y el Regnum Christi','orar','fie'),
+    U.go('heart','Mis intenciones','Las personas y causas por las que rezas','orar','int'),
+    U.go('book','Todas las oraciones','Por grupos: del día, a la Virgen, de la Misa…','orar','ora'),
+    U.go('scale','Examen y confesión','Cómo prepararte para confesarte','dia','conf'),
+    U.go('quote','Liturgia de las Horas','La oración oficial de la Iglesia','orar','hor'),
+    U.go('cross','Libro de oración del Regnum Christi','«Señor, enséñanos a orar»','orar','seo')]))};
+U.TO={ado:'',sil:'',fie:'Novenas y fiestas',int:'Mis intenciones',ora:'Todas las oraciones',hor:'',seo:''};
+VIEWS.orar=()=>{const s=state.sub.orar;if(!(s in U.TO))return U.orar();let h=U.deep(U.TO[s],OLD.orar());
+  if(s==='sil')h+='<h2 class="sec">Con san José</h2><div class="card"><p style="margin-top:0">El Evangelio no recoge ni una palabra de san José. Cuenta lo que hizo: «Cuando José despertó, hizo lo que el ángel del Señor le había mandado» (Mateo 1, 24).</p><p>Quédate un rato junto a él y pregúntate: ¿qué me pide Dios hoy que pueda hacer sin anunciarlo?</p><p class="small mut" style="margin-bottom:0">Meditación de la app.</p></div>';
+  return h};
+
+/* ===== APRENDER ===== */
+U.apr=()=>{const L=store.get('vvl',{}),n=Object.keys(L).length,i=VV.sig(),R=RT.r7(),d=Object.keys(R.h).length;
+  let h='<h2 class="sec">Conoce la fe, una lección a la vez</h2><div class="vvprog"><div class="small mut">'+n+' de '+VV.LEC.length+' lecciones</div><div class="bar"><i style="width:'+Math.round(n/VV.LEC.length*100)+'%"></i></div></div>';
+  h+=i<VV.LEC.length?artCard(VV.LEC[i].k,'Lección '+(i+1),VV.LEC[i].t,VV.LEC[i].s,'data-d6="lec" data-v="'+i+'"')+'<button class="btn big" data-d6="lec" data-v="'+i+'">'+(n?'Seguir aprendiendo':'Empezar la primera lección')+'</button>':'<div class="card tint"><b>¡Terminaste las 12 lecciones!</b><p class="small" style="margin:4px 0 0">Puedes repasarlas o abrir «Profundizar».</p></div>';
+  h+='<details class="mini ulec"><summary>Ver las 12 lecciones</summary><div class="in"><div class="vvlist">'+VV.LEC.map((x,j)=>'<button class="vvli'+(L[j]?' ok':'')+'" data-d6="lec" data-v="'+j+'"><span class="vimg">'+thImg(x.k)+'</span><span><span class="small mut">Lección '+(j+1)+(L[j]?' · hecha':'')+'</span><br><b>'+esc(x.t)+'</b><br><span class="small mut">'+esc(x.s)+'</span></span>'+(L[j]?ic('check','sm'):'')+'</button>').join('')+'</div></div></details>';
+  h+=AP.cono(k=>'data-act="go" data-v="apr" data-s="con"');
+  h+=U.filas([U.go('search','Palabras de la fe','Busca una palabra y mira qué significa','apr','glos')]);
+  h+=U.prof('apr','Catecismo, año litúrgico, historia, ensayos',U.filas([
+    U.go('book','El Catecismo en un año','Unos minutos cada día','apr','cat'),
+    U.go('path','El año litúrgico','Tiempos, colores y fechas','apr','anio'),
+    U.go('flame','La Eucaristía','El centro de nuestra fe','apr','euc'),
+    U.go('eye','Personas y hechos de la Iglesia','Las de hoy y la línea del tiempo','apr','con'),
+    U.go('quote','Ensayos del Regnum Christi','Textos de formación','apr','ens')])+(d<7?RT.html7():''));
+  return h};
+U.TA={con:'',cat:'El Catecismo en un año',anio:'El año litúrgico',euc:'La Eucaristía',glos:'Palabras de la fe',ens:''};
+VIEWS.apr=()=>{if(state.vvL!=null)return VV.leccion(state.vvL);const s=state.sub.apr;return s in U.TA?U.deep(U.TA[s],OLD.apr()):U.apr()};
+
+/* ===== ENCUENTRO Y REGNUM CHRISTI ===== */
+/* Las cinco dimensiones del Reglamento: cada puerta, con sus herramientas */
+U.REG='https://usa.regnumchristi.es/wp-content/uploads/2023/03/Reglamento-Fieles-Asociados-a-la-Federacion-RC-2019.pdf';
+U.PU={
+ equipo:['link','Vida de equipo','El Encuentro con Cristo es el centro de la vida de equipo.','14-15',()=>[U.go('path','Preparar mi Encuentro','Tus luces de la semana y tu caso','enc','martes'),U.go('flame','Estoy en el Encuentro','Guía en vivo, paso a paso','enc','vivo'),U.go('book','El Evangelio de otro día','Por ejemplo, el del domingo','enc','otros'),U.go('quote','Mis Encuentros','Lo que guardaste de cada reunión','enc','diario'),U.go('eye','Cómo es un Encuentro','Las partes, una por una','enc','guia'),U.go('heart','Datos de mi equipo','Día, hora, lugar e integrantes','enc','equipo')]],
+ vida:['path','Vida espiritual','Crecer en la amistad con Cristo, paso a paso.','5',()=>[U.row('dove','Orar con el Evangelio','Meditación de 5 o 15 minutos','data-act="pray"'),U.tool('path','Mi plan de vida',AP.estado('plan'),'vida:plan'),U.tool('flame','Retiros y ejercicios espirituales',AP.estado('ret'),'vida:ret'),U.tool('book','Lectura espiritual',AP.estado('lec'),'vida:lec'),U.go('tick','Mi rutina del día','Lo de cada día con Dios','dia','rutina'),U.go('quote','Mi cuaderno','Lo que quieras recordar','dia','cua')]],
+ form:['book','Formación','Conocer la fe para vivirla y explicarla.','6-8',()=>[U.tool('book','Qué estoy estudiando','Tu itinerario, a tu ritmo','vida:est'),U.go('quote','Ensayos del Regnum Christi','Textos de formación','apr','ens'),U.go('book','El Catecismo en un año','Unos minutos cada día','apr','cat'),U.go('cross','Libro de oración','«Señor, enséñanos a orar»','orar','seo'),U.go('flame','Lectio divina y retos','Para meditar, y los retos de Adviento y Cuaresma','apo','med')]],
+ apos:['heart','Apostolado','Primero tu familia y tus deberes; desde ahí, a los demás.','9-10',()=>[U.tool('heart','Mi familia y mis deberes','La primera prioridad del laico','apos:fam'),U.tool('cross','Propuesta de hoy y hablar de fe','','apos:apo'),U.tool('quote','Charlas y anuncio','','apos:charla'),U.tool('path','Misiones y actividades',AP.estado('acts'),'apos:acts'),U.tool('dove','Oraciones para el apostolado','','apos:oapo')]],
+ acom:['chat','Acompañamiento','Dejarte acompañar y acompañar a otros.','11-13',()=>[U.tool('chat','Mi dirección espiritual',AP.estado('dirp'),'vida:dirp'),U.tool('link','Diálogo con mi responsable','Lo que quieres conversar','vida:resp'),U.tool('heart','A quienes acompaño',AP.estado('fichas'),'apos:fichas'),U.tool('eye','Cómo acompañar a otros','','apos:dir')]]
+};
+U.puerta=k=>{const P=U.PU[k];return U.deep(P[1],'<p class="d5s">'+esc(P[2])+'</p>'+U.filas(P[4]())+'<p class="note">Según el <a href="'+U.REG+'" target="_blank" rel="noopener noreferrer">Reglamento de los fieles asociados</a> al Regnum Christi, n. '+P[3]+'.</p>')};
+U.enc=()=>{const eq=store.get('equipo',{})||{},p=proximoEncuentro(eq),D=store.get('diario',[])||[],u=D[0]&&(D[0].mio||D[0].proposito),nuevo=!eq.nombre&&!D.length;
+  const cu=p.n===0?'Hoy':p.n===1?'Mañana':cap(fmt(p.f));
+  let h='<div class="card umh"><div class="small mut">Próximo Encuentro'+(eq.nombre?' · '+esc(eq.nombre):'')+'</div><b>'+esc(cu)+', '+esc(horaBonita(eq.hora||'19:00')).replace(/ /g,'\u00a0')+'</b>'+(eq.lugar?'<p class="small" style="margin-bottom:0">'+esc(eq.lugar)+'</p>':'')+(eq.nombre?'':'<p class="small" style="margin:6px 0 0">¿Es otro día u otra hora? <button class="lk" data-act="go" data-v="enc" data-s="equipo">Poner los datos de mi equipo</button></p>')+'</div>';
+  h+=p.n===0?U.main('Hoy es tu Encuentro','Estoy en el Encuentro','Te guío en vivo: Evangelio, luces, caso y propósito.','Abrir la guía','data-act="sub" data-v="vivo"','<div class="umin"><button class="btn ghost" data-act="sub" data-v="martes">Preparar lo que llevo</button></div>')
+    :U.main('','Preparar mi Encuentro','Reúne tus luces de la semana y piensa tu caso.','Preparar','data-act="sub" data-v="martes"','<div class="umin"><button class="btn ghost" data-act="sub" data-v="vivo">Estoy en el Encuentro</button></div>');
+  if(u)h+='<div class="card tint"><div class="lbl">Mi propósito de la semana</div><p style="margin:2px 0 0"><b>'+esc(u)+'</b></p></div>';
+  const con=U.row('eye','Estoy conociendo el Regnum Christi','Qué es, qué se vive y cómo se entra','data-act="sub" data-v="conoce"');
+  if(nuevo)h+=U.filas([con]);
+  h+='<h2 class="sec">Mi vida en el Regnum Christi</h2>'+U.filas(Object.keys(U.PU).map(k=>U.row(U.PU[k][0],U.PU[k][1],U.PU[k][2],'data-act="sub" data-v="p-'+k+'"')));
+  h+=U.prof('enc','Qué es el Regnum Christi, noticias y novenas',U.filas((nuevo?[]:[con]).concat([U.go('book','Señor, enséñanos a orar','El libro de oración del laico','orar','seo'),U.go('path','Novenas y fiestas','También las del Regnum Christi','orar','fie')]))+(rcNoticia(0)||'')+(rcPie()||''));
+  return h};
+U.conoce=()=>'<div class="card"><p style="margin-top:0">El <b>Regnum Christi</b> («Reino de Cristo») es una familia de la Iglesia católica formada por laicos, consagradas, laicos consagrados y los sacerdotes Legionarios de Cristo. Su lema es «¡Venga tu Reino!».</p><p style="margin-bottom:0">El laico vive en medio del mundo: en su familia, su trabajo y sus amistades quiere que Cristo reine.</p></div>'+
+  '<h2 class="sec">Qué se vive</h2><div class="card"><ul class="tight" style="margin:0">'+Object.keys(U.PU).map(k=>'<li><b>'+esc(U.PU[k][1])+'.</b> '+esc(U.PU[k][2])+'</li>').join('')+'</ul></div>'+
+  '<h2 class="sec">Cómo se entra</h2><ol class="vvst">'+[['Ven y conoce','Participa un tiempo en la vida del Regnum Christi: un Encuentro, un retiro, un apostolado. No te comprometes a nada.'],['Reza y pregúntale a Dios','Asociarse es una decisión libre. Ayuda conversarlo con un director espiritual.'],['Pídelo','Haces una solicitud por escrito, con la recomendación de tu responsable de equipo o de otro miembro. Se pide ser católico y tener al menos 16 años.'],['Celébralo','De ordinario, la asociación se hace en una ceremonia, después de unos días de oración. Cada año se renueva.']].map(([a,b],i)=>'<li><span class="vnum">'+(i+1)+'</span><div><b>'+a+'</b><p class="small" style="margin:2px 0 6px">'+b+'</p></div></li>').join('')+'</ol>'+
+  U.filas([U.go('eye','Cómo es un Encuentro','Para tu primera vez','enc','guia')])+
+  '<p class="note">Resumen de la app a partir del <a href="'+U.REG+'" target="_blank" rel="noopener noreferrer">Reglamento de los fieles asociados</a>, n. 17-20. Tu sección te dirá cómo se hace allí.</p>';
+U.TE={martes:'Preparar mi Encuentro',vivo:'En el Encuentro',otros:'El Evangelio de otro día',diario:'Mis Encuentros',guia:'Cómo es un Encuentro',paso:'Orar con el Evangelio'};
+VIEWS.enc=()=>{const s=state.sub.enc||'ini';if(state.zen)return OLD.enc();
+  if(s.startsWith('p-')&&U.PU[s.slice(2)])return U.puerta(s.slice(2));
+  if(s==='conoce')return U.deep('Estoy conociendo el Regnum Christi',U.conoce());
+  if(s==='equipo')return U.deep('Datos de mi equipo',equipoHtml().replace('<details class="equipo">','<details class="equipo" open>'));
+  if(s in U.TE){let h=OLD.enc();if(s!=='guia'&&s!=='paso')h=h.replace(/<details class="equipo"[\s\S]*?<\/p><\/div><\/details>/,'');if(s==='paso')h=h.replace(/<details class="equipo"[\s\S]*?<\/p><\/div><\/details>/,'');return U.deep(U.TE[s],h)}
+  return U.enc()};
+
+/* --- Herramientas: las de antes y tres nuevas --- */
+AP.HUB.vida.t.push(['resp','Diálogo con mi responsable','link'],['est','Qué estoy estudiando','book']);
+AP.HUB.apos.t.unshift(['fam','Mi familia y mis deberes','heart']);
+const campo=(l,x)=>'<label class="small mut ulb">'+esc(l)+'</label>'+x;
+AP.T.fam=()=>{const F=AP.obj('fam',{});return '<p class="d5s">Tu primer apostolado está en casa y en tus deberes de cada día (Reglamento, n. 9).</p><div class="card">'+
+  campo('¿Por quién de mi familia rezo esta semana?',inp('fam.quien',F.quien,'Un nombre'))+campo('Un gesto concreto con los míos',txa('fam.gesto',F.gesto,'Por ejemplo: cenar juntos sin teléfonos el jueves',2))+campo('Mi trabajo, mi estudio o mi hogar: ¿qué puedo hacer mejor, por amor a Dios?',txa('fam.deber',F.deber,'Una sola cosa, que puedas revisar el domingo',3))+'</div>'};
+AP.T.resp=()=>{const R=AP.obj('resp',{});return '<p class="d5s">El responsable de equipo te ayuda a caminar. Hablen con frecuencia (Reglamento, n. 13).</p><div class="card">'+
+  campo('Mi responsable',inp('resp.quien',R.quien,'Nombre'))+campo('Próxima conversación',inp('resp.prox',R.prox,'','date'))+campo('Lo que quiero contarle o preguntarle',txa('resp.notas',R.notas,'Cómo va mi vida de equipo, mi apostolado, una duda…',4))+campo('Lo que acordamos',txa('resp.acuerdo',R.acuerdo,'',3))+'</div>'};
+AP.T.est=()=>{const S=AP.obj('est',{});return '<p class="d5s">Eres responsable de tu propia formación (Reglamento, n. 7). Elige un solo tema y avanza con calma.</p><div class="card">'+
+  campo('Este mes estudio',inp('est.tema',S.tema,'Por ejemplo: la Misa'))+campo('Con qué libro, curso o texto',inp('est.fuente',S.fuente,''))+campo('Lo que voy aprendiendo',txa('est.notas',S.notas,'',5))+'</div>'+U.filas([U.go('quote','Ensayos del Regnum Christi','Para elegir un tema','apr','ens'),U.go('book','El Catecismo en un año','','apr','cat')])};
+/* Plan de vida: ejercicios anuales, renovación y aviso de que las frecuencias son orientativas */
+AP.PLAN.push(['ejer','Ejercicios espirituales o triduo',365]);AP.FREQ.push([365,'cada año']);
+{const f=AP.T.plan;AP.T.plan=()=>{const R=AP.obj('renov',{});return f().replace('Semana y mes','Semana, mes y año')+'<p class="note"><b>Son sugerencias.</b> Ajusta cada frecuencia con tu director espiritual. Los ejercicios espirituales o el triduo de cada año sí los recomienda el Reglamento (n. 5).</p><div class="card">'+campo('Renovación anual de mis compromisos (n. 20)',inp('renov.f',R.f,'','date'))+'<p class="note" style="margin:6px 0 0">Si ya eres miembro, pon la fecha que te indicó tu sección y te avisaré una semana antes.</p></div>'}}
+{const f=AP.toca;AP.toca=t=>{const L=f(t),R=AP.obj('renov',{}),S=AP.obj('resp',{});
+  if(R.f){const d=new Date(t.getFullYear()+R.f.slice(4)+'T12:00'),n=-dias(ymd(d));if(n>=0&&n<=7)L.unshift('<div class="aprow">'+ic('flame','sm')+'<span><b>'+(n===0?'Hoy':n===1?'Mañana':'En '+n+' días')+': renovación en el Regnum Christi</b><br><span class="small mut">Prepárala con un rato de oración.</span></span><button class="btn ghost" data-act="go" data-v="orar" data-s="ora">Oraciones</button></div>')}
+  if(S.prox){const n=-dias(S.prox);if(n===0||n===1)L.unshift('<div class="aprow">'+ic('link','sm')+'<span><b>'+(n?'Mañana':'Hoy')+' hablas con tu responsable</b></span><button class="btn ghost" data-d7="tool" data-v="vida:resp">Preparar</button></div>')}
+  return L.map(x=>x.replace('data-act="go" data-v="enc" data-s="martes"','data-act="go" data-v="enc" data-s="martes"'))}}
+U.privBar=()=>{const on=store.get('priv',0);return '<div class="upriv"><span class="small mut">Solo se guarda en este teléfono.</span><button class="btn ghost" data-d15="priv" aria-pressed="'+!!on+'">'+(on?'Mostrar notas':'Ocultar notas')+'</button></div>'};
+VIEWS.apo=()=>{let s=state.sub.apo;
+  if(s==='med')return U.deep('Lectio divina y retos',OLD.apo());
+  if(['dir','apo','fichas'].includes(s)){state.apt.apos=s;s=state.sub.apo='apos'}
+  const tool=state.apt[s],H=AP.HUB[s],n=H&&H.t.find(x=>x[0]===tool);
+  if(!n)return U.enc();
+  const sens=['dirp','resp','fichas'].includes(tool);
+  return U.volver()+'<h2 class="aptt">'+ic(n[2])+esc(n[1])+'</h2>'+(sens?U.privBar():'')+'<div class="utool'+(sens&&store.get('priv',0)?' oculto':'')+'">'+(AP.T[tool]?AP.T[tool]():AP.viejo(tool))+'</div>'};
+U.TD={rutina:'Mi rutina del día',exa:'Oración de la noche',conf:'Examen y confesión',cua:'Mi cuaderno'};
+VIEWS.dia=()=>U.deep(U.TD[state.sub.dia]||'',OLD.dia());
+VIEWS.hoy=U.hoy;
+
+/* --- Buscador: también las herramientas y las páginas nuevas --- */
+{const f=D3.indice;D3.indice=()=>{if(D3.idx)return D3.idx;f();const A=(t,d,go)=>D3.idx.push({t,d,go,k:sinT(t+' '+d)});
+  D3.idx=D3.idx.filter(x=>!(x.go.tab==='apo'&&x.go.sub!=='med')&&!(x.d==='Sección'&&['apo','dia'].includes(x.go.tab)));
+  A('Estoy en Misa ahora','Misa',{tab:'misa',sub:'vivo'});A('Prepararme para la Misa','Misa · comulgar, posturas',{tab:'misa',sub:'prep'});A('Gestos y silencios','Misa · genuflexión, inclinación, de rodillas',{tab:'misa',sub:'gestos'});
+  A('Estoy conociendo el Regnum Christi','Encuentro',{tab:'enc',sub:'conoce'});A('Datos de mi equipo','Encuentro',{tab:'enc',sub:'equipo'});
+  Object.keys(U.PU).forEach(k=>A(U.PU[k][1],'Regnum Christi',{tab:'enc',sub:'p-'+k}));
+  ['vida','apos'].forEach(s=>AP.HUB[s].t.forEach(([id,n])=>A(n,'Regnum Christi',{tab:'apo',sub:s,tool:id})));
+  return D3.idx}}
+{const f=D3.ir;D3.ir=g=>{if(g.tool)state.apt[g.sub]=g.tool;if(BASES.includes(g.tab)&&!g.sub)state.sub[g.tab]='ini';f(g)}}
+
+/* --- Ajustes y bienvenida --- */
+{const f=viewAjustes;viewAjustes=function(){const on=store.get('priv',0);return f.apply(this,arguments).replace(/<div class="card"><h3>Tu camino<\/h3>[\s\S]*?<\/p><\/div>/,'')
+  .replace('<div class="card"><h3>Apariencia</h3>','<div class="card"><h3>Mi equipo</h3><p class="small" style="margin-top:0">Día, hora, lugar e integrantes de tu equipo del Regnum Christi.</p><button class="btn ghost" data-d15="ir" data-v="enc:equipo">Abrir los datos de mi equipo</button></div><div class="card"><h3>Privacidad</h3><p class="small" style="margin-top:0">Lo que escribes se guarda solo en este teléfono. Puedes ocultar tus notas de dirección y acompañamiento para que nadie las lea al pasar.</p><button class="btn ghost" data-d15="priv" aria-pressed="'+!!on+'">'+(on?'Mostrar notas':'Ocultar notas')+'</button></div><div class="card"><h3>Apariencia</h3>')}}
+D3.bienv=bienv6;
+D3.BV=[D3.BV[0],{a:CIERRES.apr.a,t:'Cinco pestañas, abajo',h:()=>'<ul class="d5l"><li><b>Hoy</b><span>Reza cinco minutos. Empieza siempre aquí.</span></li><li><b>Misa</b><span>Qué hacer y qué responder.</span></li><li><b>Orar</b><span>Oraciones, Rosario y la noche.</span></li><li><b>Aprender</b><span>Lecciones cortas sobre la fe.</span></li><li><b>Encuentro</b><span>Tu equipo y el Regnum Christi.</span></li></ul><p class="small">Cuando quieras más, toca <b>Profundizar</b>.</p>'},
+ {a:D3.BV[1].a,t:'A tu medida',h:()=>'<p>Elige el tamaño de letra que te sea cómodo. Puedes cambiarlo después en Ajustes, arriba a la derecha.</p>'+D5.fzRow()}];
+{const f=D3.bienvFin;D3.bienvFin=()=>{if(!Object.keys(oreDays()).length)store.set('una',1);f()}}
 document.documentElement.classList.add('boot');
 aplicarPrefs();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',aplicarPrefs)}catch(e){}
