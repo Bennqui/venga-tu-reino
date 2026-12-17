@@ -1,7 +1,7 @@
 /* Venga tu Reino: funciona sin conexión. La app y sus textos se guardan en el teléfono.
    hoy.js (el Evangelio del día) se busca primero en internet y, si no hay, se usa el último guardado.
    dias/AAAA-MM-DD.js (los días preparados por adelantado) y dias/linea.json (línea del tiempo) también se guardan, para que la app cambie de día sin internet. */
-const V='vtr-v58';
+const V='vtr-v59';
 /* Las pinturas en versión para teléfono se guardan en segundo plano, para que después abran al instante. */
 const IMGS=['basilica','cena','corazon','getsemani','inmaculada','pieta','plaza','resurreccion','virgen'].flatMap(k=>['assets/img/'+k+'-m.webp','assets/img/'+k+'-t.webp']);
 /* (nov 2026) La Biblia ya no se guarda: las lecturas se abren en Vatican News. */
@@ -12,6 +12,7 @@ self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.a
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);
+  if(u.pathname.includes('/prueba/'))return; /* la copia de prueba no se mezcla con la app */
   /* Día preparado: primero internet (por si hubo una corrección); si no hay señal, o tarda más de 4 s, la copia guardada. */
   if(u.origin===location.origin&&/\/dias\/(\d{4}-\d\d-\d\d\.js|linea\.json)$/.test(u.pathname)){
     const key=u.pathname;

@@ -56,6 +56,7 @@ Parafrasea con tus palabras. No copies el texto bíblico: como máximo una frase
 - `homilia`: 1 o 2 frases: en qué pensar mientras escucha la homilía.
 - `fieles`: "Te rogamos, óyenos."
 - `aviso` (opcional): 1 frase si el día tiene algo especial (color distinto, memoria libre, novena, fiesta local). Si no aplica, omítelo.
+- **Norma para todo lo que digas de la Misa: la Instrucción General del Misal Romano (IGMR)**, en vatican.va. Lo que más se confunde: de rodillas en la consagración es la norma general, no «donde se acostumbre» (43); al altar, inclinación profunda (275); en el Credo, todos se arrodillan en Navidad y en la Anunciación (137); secuencia obligatoria en Pascua y Pentecostés (64); la paz, con sobriedad y solo a los cercanos (82); san Juan Evangelista, blanco (346). No pongas como norma lo que es propio de EE. UU.
 
 ## 4b. Santo del día (`santo`)
 

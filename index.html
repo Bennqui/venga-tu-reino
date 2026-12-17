@@ -1043,7 +1043,7 @@ html.vyv .seg button{min-height:48px;font-size:1rem}
 <div id="app"><div id="hd"></div><main id="main"></main></div>
 <nav class="tabs" id="tabs" aria-label="Secciones principales"></nav>
 <script src="hoy.js"></script>
-<script src="datos.js?v=ed72f7b2"></script>
+<script src="datos.js?v=48722501"></script>
 <script>/* Días preparados por adelantado: si hoy.js no es de hoy, se usa dias/AAAA-MM-DD.js. Así la app cambia de día sola a medianoche. */
 (function(){try{var t=new Date(),p=function(n){return(n<10?'0':'')+n},d=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());if(!(window.HOY&&window.HOY.fecha===d))document.write('<script src="dias/'+d+'.js"><\/script>')}catch(e){}})();</script>
 <script>
@@ -3421,10 +3421,10 @@ VV.sinSeg=h=>h.replace(/<p class="d5d">[\s\S]*?<\/p>/,'').replace(/<div class="s
 VV.PARTES=[
  ['basilica','1','Nos reunimos','Ritos iniciales','Llegamos como familia. Hacemos la señal de la cruz, saludamos al Señor y le pedimos perdón por nuestros pecados para empezar con el corazón limpio.'],
  ['plaza','2','Dios nos habla','Liturgia de la Palabra','Escuchamos lecturas de la Biblia y el Evangelio, que es Jesús mismo hablándonos. El sacerdote lo explica en la homilía y luego rezamos por todos.'],
- ['cena','3','Jesús se hace presente','Liturgia Eucarística','Se presentan el pan y el vino. En la consagración, por las palabras de Jesús que dice el sacerdote, se convierten en el Cuerpo y la Sangre de Cristo. Es el centro de la Misa.'],
+ ['cena','3','Jesús se hace presente','Liturgia Eucarística','Se presentan el pan y el vino. En la consagración, por las palabras de Jesús que dice el sacerdote, se convierten en el Cuerpo y la Sangre de Cristo, y se hace presente su sacrificio en la cruz. Es el centro de la Misa.'],
  ['resurreccion','4','Lo recibimos y somos enviados','Comunión y despedida','Rezamos el Padre Nuestro, nos damos la paz y quien está preparado comulga. Al final, el sacerdote nos bendice y nos envía a vivir lo que celebramos.']
 ];
-VV.RESP=[['El Señor esté con ustedes.','Y con tu espíritu.'],['Palabra de Dios.','Te alabamos, Señor.'],['Lectura del santo Evangelio según san…','Gloria a ti, Señor.'],['Palabra del Señor.','Gloria a ti, Señor Jesús.'],['Levantemos el corazón.','Lo tenemos levantado hacia el Señor.'],['Demos gracias al Señor, nuestro Dios.','Es justo y necesario.'],['Este es el sacramento de nuestra fe.','Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!'],['Este es el Cordero de Dios… Dichosos los invitados a la cena del Señor.','Señor, no soy digno de que entres en mi casa, pero una palabra tuya bastará para sanarme.'],['El Cuerpo de Cristo.','Amén.'],['Pueden ir en paz.','Demos gracias a Dios.']];
+VV.RESP=[['El Señor esté con ustedes.','Y con tu espíritu.'],['Palabra de Dios.','Te alabamos, Señor.'],['Lectura del santo Evangelio según san…','Gloria a ti, Señor.'],['Palabra del Señor.','Gloria a ti, Señor Jesús.'],['Levantemos el corazón.','Lo tenemos levantado hacia el Señor.'],['Demos gracias al Señor, nuestro Dios.','Es justo y necesario.'],['Este es el Misterio de la fe.','Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!'],['Este es el Cordero de Dios… Dichosos los invitados a la cena del Señor.','Señor, no soy digno de que entres en mi casa, pero una palabra tuya bastará para sanarme.'],['El Cuerpo de Cristo.','Amén.'],['Pueden ir en paz.','Demos gracias a Dios.']];
 VV.misa=function(){
   if(state.vvm!=='vivo')state.sub.misa='chu';
   if(state.vvm==='vivo'){state.sub.misa='vivo';return '<button class="btn ghost" data-d6="vvm" data-v="" style="margin:0 0 10px">‹ Volver a la Misa en imágenes</button>'+VV.sinSeg(VV.V0.misa())}
@@ -3432,10 +3432,10 @@ VV.misa=function(){
   h+='<h2 class="sec">La Misa en 4 partes</h2>';
   VV.PARTES.forEach(([k,n,t,s,d])=>{h+='<div class="vvparte"><div class="vvimg">'+thImg(k)+'<span class="vnum">'+n+'</span></div><div class="lbl">'+esc(s)+'</div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div>'});
   h+='<h2 class="sec">¿De pie, sentado o de rodillas?</h2><p class="d5s">Lo más común en las parroquias. Si tienes dudas, haz lo que hace la gente a tu alrededor.</p><div class="vvpos">'+
-    [['pie','De pie','Al empezar, en el Evangelio, el Credo, la oración de los fieles, desde el «Oren, hermanos» y al final.'],['sent','Sentado','En las primeras lecturas y el salmo, la homilía y mientras se preparan el pan y el vino.'],['rod','De rodillas','En la consagración, cuando el sacerdote eleva el Cuerpo y la Sangre de Cristo. Quien no puede arrodillarse, se queda de pie con respeto.']]
+    [['pie','De pie','Al empezar, en el Evangelio, el Credo, la oración de los fieles, desde el «Oren, hermanos» y al final.'],['sent','Sentado','En las primeras lecturas y el salmo, la homilía y mientras se preparan el pan y el vino.'],['rod','De rodillas','En la consagración, cuando el sacerdote eleva el Cuerpo y la Sangre de Cristo. Quien no puede arrodillarse, hace una inclinación profunda cuando el sacerdote hace la genuflexión.']]
     .map(([k,n,d])=>'<div class="card">'+VV.POS[k]+'<b>'+n+'</b><p class="small">'+esc(d)+'</p></div>').join('')+'</div>';
   h+='<h2 class="sec">Lo que respondes</h2><p class="d5s">En gris lo que dice el sacerdote; en rojo, lo que respondes tú.</p><div class="card vvresp">'+VV.RESP.map(([a,b])=>'<p><span class="mut">'+esc(a)+'</span><br><b>'+esc(b)+'</b></p>').join('')+'</div>';
-  h+='<h2 class="sec">¿Puedo comulgar?</h2><div class="card tint"><p style="margin-top:0">Para recibir la Comunión hay que estar <b>bautizado en la Iglesia católica</b>, haber hecho la <b>Primera Comunión</b>, estar <b>en gracia de Dios</b> (si hay un pecado grave, confesarse antes) y guardar <b>una hora de ayuno</b>.</p><p style="margin-bottom:0">Si aún no puedes, acércate en la fila con los <b>brazos cruzados sobre el pecho</b> para que el sacerdote te bendiga, o haz desde tu puesto una <b>comunión espiritual</b>: dile a Jesús que deseas recibirlo.</p></div>';
+  h+='<h2 class="sec">¿Puedo comulgar?</h2><div class="card tint"><p style="margin-top:0">Para recibir la Comunión hay que ser <b>católico</b>, haber hecho la <b>Primera Comunión</b>, estar <b>en gracia de Dios</b> (si hay un pecado grave, confesarse antes) y guardar <b>una hora de ayuno</b>.</p><p style="margin-bottom:0">Si aún no puedes, haz desde tu puesto una <b>comunión espiritual</b>: dile a Jesús que deseas recibirlo. En muchas parroquias también puedes acercarte con los <b>brazos cruzados sobre el pecho</b> para recibir una bendición; pregunta cómo se hace en la tuya.</p></div>';
   h+='<div class="vvcta"><b>¿Estás en Misa ahora?</b><p class="small">Te acompaño paso a paso: qué pasa y qué decir en cada momento.</p><button class="btn big" data-d6="vvm" data-v="vivo">Seguir la Misa paso a paso</button></div>';
   return h};
 
