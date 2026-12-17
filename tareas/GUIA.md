@@ -32,7 +32,7 @@ Parafrasea con tus palabras. No copies el texto bíblico: como máximo una frase
 - `evangelio.hoy`: 3 sugerencias concretas para vivirlo hoy.
 - `evangelio.pregunta`: una pregunta personal.
 - `evangelio.oracion`: 2 o 3 frases en primera persona, terminada en «Amén.».
-- `evangelio.sencillo`: el Evangelio contado para alguien que se está acercando a la fe (modo «Ven y verás» de la app): 3 frases cortas (máximo 25 palabras cada una), sin palabras técnicas, que digan qué pasó y qué nos dice Jesús hoy. Fiel al texto y a la enseñanza de la Iglesia; no inventes detalles.
+- `evangelio.sencillo`: el Evangelio contado para alguien que se está acercando a la fe (es lo primero que se ve en Hoy): 3 frases cortas (máximo 25 palabras cada una), sin palabras técnicas, que digan qué pasó y qué nos dice Jesús hoy. Fiel al texto y a la enseñanza de la Iglesia; no inventes detalles.
 - `evangelio.preguntaSencilla`: una pregunta muy simple para pensar durante el día (máximo 15 palabras).
 
 ## 3. Encuentro (`encuentro`)
