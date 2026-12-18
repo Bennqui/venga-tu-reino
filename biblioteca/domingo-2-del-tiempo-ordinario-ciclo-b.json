@@ -1,0 +1,100 @@
+{
+ "clave": "domingo-2-del-tiempo-ordinario-ciclo-b",
+ "origen": "2027-01-17",
+ "celebracionOrigen": "II Domingo del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "1 Samuel 3, 3b-10. 19",
+   "resumen": "El niño Samuel duerme en el santuario y oye que lo llaman; tres veces corre donde el sacerdote Elí, hasta que este entiende que es Dios quien llama y le enseña a responder: «Habla, Señor, que tu siervo escucha». Samuel crece y el Señor está con él."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 39(40), 2 y 4ab. 7-8a. 8b-9. 10",
+   "resumen": "El salmista agradece a Dios que lo escuchó y le puso un cántico nuevo en la boca. Entiende que Dios no quiere tanto sacrificios como un corazón disponible, y se ofrece: «Aquí estoy, Señor, para hacer tu voluntad»."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "1 Corintios 6, 13c-15a. 17-20",
+   "resumen": "San Pablo recuerda que el cuerpo no es para la impureza sino para el Señor: somos miembros de Cristo y templo del Espíritu Santo. Hemos sido comprados a gran precio, por eso hay que glorificar a Dios también con el cuerpo."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Juan 1, 35-42",
+   "resumen": "Juan el Bautista señala a Jesús como el Cordero de Dios y dos de sus discípulos lo siguen. Jesús les pregunta qué buscan y los invita: «Vengan a ver». Se quedan con él; Andrés busca a su hermano Simón, lo lleva a Jesús, y Jesús le da un nombre nuevo: Pedro."
+  }
+ ],
+ "evangelio": {
+  "cita": "Juan 1, 35-42",
+  "resumen": [
+   "Juan el Bautista estaba con dos de sus discípulos. Al ver pasar a Jesús, lo señaló y dijo: «Este es el Cordero de Dios». Los dos discípulos lo oyeron y empezaron a seguir a Jesús.",
+   "Jesús se volvió, vio que lo seguían y les preguntó qué buscaban. Ellos le preguntaron dónde vivía, y Jesús les respondió: «Vengan a ver». Fueron, vieron dónde vivía y se quedaron con él aquel día; eran como las cuatro de la tarde.",
+   "Uno de los dos era Andrés, hermano de Simón. Lo primero que hizo fue buscar a su hermano y decirle: «Hemos encontrado al Mesías». Lo llevó a Jesús, y Jesús, mirándolo, le dijo que se llamaría Cefas, que quiere decir Pedro, es decir, piedra."
+  ],
+  "contexto": "Llamar a Jesús «Cordero de Dios» recordaba a los judíos el cordero de la Pascua, cuya sangre salvó al pueblo en Egipto, y al siervo de Isaías, que va como cordero llevado al matadero. «Mesías» es la palabra hebrea que en griego se dice «Cristo»: el Ungido que Israel esperaba. Cefas es la palabra aramea para «piedra». El Evangelio de Juan anota hasta la hora del encuentro, como quien recuerda para siempre el momento que le cambió la vida.",
+  "significado": "Este domingo, ya en el Tiempo Ordinario, la Palabra nos habla de vocación. Samuel aprende a reconocer la voz de Dios con la ayuda de Elí; los discípulos descubren a Jesús gracias a Juan el Bautista, que no se queda con ellos sino que los manda hacia el Señor. La fe empieza con una pregunta de Jesús, «¿Qué buscan?», y con una invitación a estar con él, no con una teoría. Quien se encuentra con Cristo no se lo guarda: Andrés corre a buscar a su hermano. Y Jesús, al mirar a Simón, le revela quién está llamado a ser. San Pablo completa la enseñanza: toda la persona, también el cuerpo, pertenece al Señor. Responder como el salmista, «Aquí estoy», es la actitud del discípulo.",
+  "hoy": [
+   "Dedica unos minutos en silencio a decirle a Jesús, como Samuel: «Habla, Señor, que tu siervo escucha».",
+   "Piensa en quién te acercó a Jesús (como Juan o Andrés) y da gracias por esa persona; si puedes, díselo.",
+   "Invita a alguien, con sencillez, a acompañarte a Misa o a un momento de oración: «Ven y verás»."
+  ],
+  "pregunta": "Si Jesús me preguntara hoy «¿Qué buscas?», ¿qué le respondería con sinceridad?",
+  "oracion": "Señor Jesús, Cordero de Dios, quiero seguirte y quedarme contigo. Enséñame a escuchar tu voz y dame el valor de llevar a otros hacia ti. Aquí estoy para hacer tu voluntad. Amén.",
+  "sencillo": [
+   "Juan el Bautista señala a Jesús y dos de sus amigos empiezan a seguirlo.",
+   "Jesús les pregunta qué buscan y los invita a ir con él; pasan el día juntos.",
+   "Andrés lleva a su hermano Pedro a Jesús: quien conoce a Jesús quiere compartirlo."
+  ],
+  "preguntaSencilla": "¿Qué estoy buscando de verdad en mi vida?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 39(40), 2 y 4ab. 7-8a. 8b-9. 10",
+   "respuesta": "Aquí estoy, Señor, para hacer tu voluntad."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Juan",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "Los primeros discípulos: «Vengan a ver»",
+   "resumen": "Hoy no hay parábola: Juan cuenta cómo Andrés y otro discípulo siguen a Jesús, se quedan con él, y cómo Andrés le lleva a su hermano Simón, a quien Jesús llama Pedro.",
+   "ensenanza": "La fe nace de un encuentro personal con Jesús y se contagia: quien lo encuentra lleva a otros hacia él."
+  },
+  "homilia": "Escucha lo que diga el sacerdote sobre la vocación y piensa a qué te está llamando Jesús a ti en esta etapa de tu vida.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Vengan a ver.",
+   "cita": "Juan 1, 39"
+  },
+  "luces": [
+   "La fe empieza con la pregunta de Jesús: ¿qué buscas?",
+   "Seguir a Jesús es estar con él, quedarse en su casa.",
+   "Necesitamos a otros (Elí, Juan, Andrés) que nos ayuden a reconocer su voz.",
+   "Quien encuentra a Cristo no se lo guarda: lo comparte."
+  ],
+  "conexion": {
+   "cita": "Juan 21, 15-17",
+   "idea": "El mismo Simón al que Jesús dio el nombre de Pedro será confirmado por él a orillas del lago después de la resurrección. La vocación que empieza con una mirada se renueva con el amor, incluso después de la caída."
+  },
+  "ver": [
+   "¿Qué busco de verdad en mi trabajo, en mis planes y en mis ratos libres?",
+   "¿Quién en mi familia o entre mis amigos de Barquisimeto no conoce a Jesús y podría acompañarme a verlo?",
+   "¿Tengo momentos de silencio en el día para escuchar la voz de Dios?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a quienes lo buscan, aunque todavía no sepan bien qué buscan?",
+   "¿Qué virtud está en juego: la disponibilidad de decir «aquí estoy»?",
+   "¿Me atrevo a ser como Andrés, que lleva a su hermano a Jesús sin complicarse?"
+  ],
+  "actuar": [
+   "Conversión: rezar cada noche de esta semana «Habla, Señor, que tu siervo escucha» y quedarme un minuto en silencio.",
+   "Apostolado: invitar esta semana a una persona concreta a la Misa del domingo o al Encuentro.",
+   "Agradecer a quien me acercó a la fe con un mensaje o una llamada."
+  ],
+  "compartir": "Me tocó que Jesús no les da a los discípulos un discurso, sino que les dice «Vengan a ver». Yo también conocí a Jesús porque alguien me invitó. Esta semana quiero hacer lo mismo con un amigo y acompañarlo a Misa."
+ }
+}
