@@ -1,0 +1,94 @@
+{
+ "clave": "lunes-de-la-semana-2-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-18",
+ "celebracionOrigen": "Lunes de la II semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 5, 1-10",
+   "resumen": "Todo sumo sacerdote es elegido entre los hombres para ofrecer sacrificios por los pecados y sabe ser comprensivo con los débiles. Cristo no se dio a sí mismo esa gloria: el Padre lo nombró sacerdote para siempre; aprendió a obedecer sufriendo y es causa de salvación eterna para los que le obedecen."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 109(110), 1. 2. 3. 4",
+   "resumen": "El Señor invita a su Mesías a sentarse a su derecha y extiende desde Sión el poder de su cetro. Dios lo ha jurado y no se arrepiente: él es sacerdote para siempre, como Melquisedec."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 2, 18-22",
+   "resumen": "Le preguntan a Jesús por qué sus discípulos no ayunan como los de Juan y los de los fariseos. Él responde que los amigos del novio no ayunan mientras el novio está con ellos, y que a vino nuevo, odres nuevos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 2, 18-22",
+  "resumen": [
+   "Era un día en que los discípulos de Juan el Bautista y los fariseos estaban ayunando. Algunos se acercaron a Jesús y le preguntaron por qué sus discípulos no ayunaban como los demás.",
+   "Jesús les respondió con una imagen de boda: mientras el novio está con sus amigos, ellos no pueden ayunar, porque es tiempo de fiesta. Pero llegarán días en que el novio les será quitado, y entonces sí ayunarán.",
+   "Después añadió dos ejemplos de la vida diaria. Nadie remienda un vestido viejo con un pedazo de tela nueva, porque el roto se hace peor; y nadie echa vino nuevo en odres viejos, porque el vino los revienta y se pierde todo. «A vino nuevo, odres nuevos»."
+  ],
+  "contexto": "Los judíos piadosos ayunaban en el gran Día de la Expiación, y los fariseos más devotos lo hacían además dos veces por semana, como dice el fariseo de la parábola en Lucas 18, 12. Los discípulos de Juan el Bautista también ayunaban, siguiendo el estilo austero de su maestro. Los odres eran bolsas hechas de piel de animal para guardar el vino: el vino nuevo todavía fermenta y se expande, y un odre viejo, ya reseco y sin elasticidad, se rompe. En los profetas, Dios se presenta como el esposo de su pueblo; por eso, cuando Jesús se llama a sí mismo «el novio», está diciendo algo muy grande sobre quién es.",
+  "significado": "Jesús no desprecia el ayuno: anuncia que sus discípulos también ayunarán cuando él les sea quitado, es decir, después de su Pasión. Pero primero revela algo nuevo: con él ha llegado el Esposo, y estar con él es una fiesta. La primera lectura completa la idea: Cristo es el sumo sacerdote definitivo, que no se puso a sí mismo ese honor, sino que lo recibió del Padre y lo vivió obedeciendo hasta el sufrimiento. Lo que trae Jesús no es un parche para la religión vieja, sino una vida completamente nueva. Por eso necesitamos un corazón nuevo, flexible, capaz de recibir esa vida sin romperse. En este Tiempo Ordinario la pregunta es si dejamos que Jesús nos renueve por dentro o solo le pedimos que remiende lo de siempre.",
+  "hoy": [
+   "Haz un pequeño ayuno hoy (un gusto, una comida, el celular) ofrecido por amor a Jesús, no por cumplir.",
+   "Dedica cinco minutos a estar con Jesús como quien está con un amigo en una fiesta: agradécele algo concreto.",
+   "Identifica una costumbre vieja que no deja entrar la vida nueva de Jesús y da un paso para cambiarla."
+  ],
+  "pregunta": "¿Mi relación con Jesús se parece más a una fiesta con el Novio o a una lista de deberes que cumplo por costumbre?",
+  "oracion": "Señor Jesús, tú eres el Esposo que trae la alegría y el vino nuevo del Reino. Renueva mi corazón para que no sea un odre viejo y reseco, sino un lugar donde tu vida pueda crecer. Enséñame a ayunar y a hacer fiesta contigo, por amor. Amén.",
+  "sencillo": [
+   "Le preguntaron a Jesús por qué sus amigos no hacían ayuno como otros grupos religiosos.",
+   "Jesús dijo que, mientras él está con ellos, es como una boda: tiempo de alegría, no de tristeza.",
+   "Jesús trae algo nuevo: no viene a remendar lo viejo, sino a darnos un corazón nuevo."
+  ],
+  "preguntaSencilla": "¿Qué cosa nueva quiere hacer Jesús hoy en mi vida?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 109(110), 1. 2. 3. 4",
+   "respuesta": "Tú eres sacerdote eterno, según el rito de Melquisedec."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "El novio, el remiendo y el vino nuevo",
+   "resumen": "Hoy no hay parábola: ante la pregunta sobre el ayuno, Jesús se presenta como el Novio que está con sus amigos y usa dos imágenes cortas, el remiendo nuevo en vestido viejo y el vino nuevo en odres viejos.",
+   "ensenanza": "Jesús trae una vida nueva que no cabe en un corazón viejo: hay que dejarse renovar por él."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre la novedad de Jesús y piensa qué «odre viejo» de tu vida necesita cambiar.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "A vino nuevo, odres nuevos",
+   "cita": "Marcos 2, 22"
+  },
+  "luces": [
+   "Jesús es el Novio: estar con él es una fiesta.",
+   "El ayuno cristiano nace del amor y del deseo de Jesús, no de la costumbre.",
+   "Jesús no viene a remendar lo viejo, sino a hacerlo todo nuevo.",
+   "Cristo es el sumo sacerdote que aprendió a obedecer en el sufrimiento."
+  ],
+  "conexion": {
+   "cita": "2 Corintios 5, 17",
+   "idea": "San Pablo dice que quien está en Cristo es una nueva creación: lo viejo pasó y ha llegado lo nuevo. Es el vino nuevo del que habla Jesús, que pide un corazón renovado."
+  },
+  "ver": [
+   "¿Qué costumbres viejas (quejarme, juzgar, dejar todo para después) me impiden vivir con alegría mi fe?",
+   "¿Vivo mi fe en la familia y en el trabajo como algo que me alegra o como una carga?",
+   "¿Qué cristianos de otras iglesias conozco en Barquisimeto y cómo los trato?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quien cumple normas sin amor, y a quien lo busca con alegría?",
+   "¿Qué virtud está en juego: la apertura a lo nuevo, la templanza, la alegría?",
+   "¿Soy un odre flexible que se deja renovar, o rígido y reseco?"
+  ],
+  "actuar": [
+   "Conversión: elegir un ayuno pequeño esta semana y ofrecerlo por una intención concreta.",
+   "Apostolado: rezar estos días por la unidad de los cristianos y tratar con cariño a un hermano evangélico o de otra iglesia que conozca."
+  ],
+  "compartir": "Me tocó que Jesús se llame a sí mismo el Novio. Muchas veces vivo la fe como una obligación y no como una fiesta con él. Esta semana quiero ayunar en algo pequeño, pero por amor, no por cumplir."
+ }
+}
