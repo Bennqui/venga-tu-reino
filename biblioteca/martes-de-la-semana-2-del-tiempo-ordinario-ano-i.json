@@ -1,0 +1,95 @@
+{
+ "clave": "martes-de-la-semana-2-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-19",
+ "celebracionOrigen": "Martes de la II semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 6, 10-20",
+   "resumen": "Dios no olvida el amor con que sirven a los hermanos; hay que mantener el mismo empeño hasta el final. Dios hizo una promesa a Abraham y la confirmó con juramento: por eso nuestra esperanza es un ancla segura que nos une a Jesús, sacerdote eterno."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 110(111), 1-2. 4-5. 9 y 10c",
+   "resumen": "Damos gracias al Señor con todo el corazón por sus obras grandes: es compasivo, da alimento a los que lo temen y no se olvida nunca de su alianza."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 2, 23-28",
+   "resumen": "Un sábado los discípulos arrancan espigas al pasar por un sembrado, y los fariseos protestan. Jesús recuerda lo que hizo David con los panes del templo y enseña que el sábado se hizo para el hombre, y que el Hijo del hombre es dueño también del sábado."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 2, 23-28",
+  "resumen": [
+   "Un sábado Jesús caminaba con sus discípulos entre los sembrados de trigo. Mientras avanzaban, los discípulos iban arrancando espigas para comer los granos, algo que la gente pobre podía hacer en un campo ajeno.",
+   "Los fariseos se lo reprocharon a Jesús: según ellos, arrancar espigas era trabajar, y el sábado no se podía trabajar. Jesús les respondió con un ejemplo de la Escritura: cuando David y sus compañeros tuvieron hambre, entraron en la casa de Dios y comieron los panes ofrecidos, que solo podían comer los sacerdotes.",
+   "Entonces Jesús dijo una frase que cambió la manera de mirar la ley: «El sábado se hizo para el hombre, y no el hombre para el sábado». Y añadió algo todavía más grande: el Hijo del hombre es dueño también del sábado."
+  ],
+  "contexto": "El sábado era el día santo de Israel, recuerdo del descanso de Dios al crear el mundo y de la liberación de Egipto. La ley de Moisés permitía arrancar espigas con la mano en el campo de otro para calmar el hambre (Deuteronomio 23, 26), pero los maestros fariseos consideraban que hacerlo en sábado era una forma de cosechar, uno de los trabajos prohibidos. El episodio de David que cita Jesús está en el primer libro de Samuel, capítulo 21: los panes de la ofrenda, que se renovaban cada sábado ante el Señor, estaban reservados a los sacerdotes. «Hijo del hombre» es el título que Jesús usa más para hablar de sí mismo.",
+  "significado": "Jesús no desprecia el sábado: él mismo iba a la sinagoga y oraba. Lo que corrige es una forma de vivir la religión que se olvida de las personas y convierte la ley en una carga. Dios dio el día de descanso como un regalo, para que el hombre se encontrara con él y se liberara, no para atarlo. Al decir que es dueño del sábado, Jesús revela que tiene la autoridad de Dios mismo. La primera lectura nos recuerda que Dios es fiel a sus promesas y que nuestra esperanza está anclada en Jesús, el sacerdote eterno. Para los cristianos, el día del Señor es el domingo, el día de la Resurrección: no una obligación vacía, sino el encuentro que da vida a toda la semana.",
+  "hoy": [
+   "Revisa si alguna regla o costumbre tuya en casa o en el trabajo pesa más que las personas, y suaviza una hoy.",
+   "Prepara desde ya tu próximo domingo: Misa, descanso y tiempo para la familia.",
+   "Haz hoy un gesto concreto por alguien que tenga hambre o necesidad, como Jesús defendió a sus discípulos hambrientos."
+  ],
+  "pregunta": "¿Vivo mi fe como un regalo que me da vida o como una lista de reglas que me pesa?",
+  "oracion": "Señor Jesús, tú eres dueño del sábado y de toda mi vida. Líbrame de una fe fría que juzga a los demás y dame un corazón que busque, como tú, el bien de cada persona. Que cada domingo sea para mí un encuentro vivo contigo. Amén.",
+  "sencillo": [
+   "Un sábado, los amigos de Jesús tenían hambre y arrancaron unas espigas de trigo para comer.",
+   "Algunos los criticaron, porque pensaban que eso era trabajar en el día de descanso.",
+   "Jesús les dijo que el día de Dios es un regalo para el hombre, y que él es el Señor de ese día."
+  ],
+  "preguntaSencilla": "¿Cómo puedo hacer del domingo un regalo para Dios y mi familia?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 110(111), 1-2. 4-5. 9 y 10c",
+   "respuesta": "El Señor recuerda siempre su alianza."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Las espigas arrancadas en sábado",
+   "resumen": "Hoy no hay parábola: los discípulos arrancan espigas en sábado, los fariseos protestan y Jesús responde con el ejemplo de David y con una enseñanza sobre el sentido del día del Señor.",
+   "ensenanza": "La ley de Dios está al servicio de la vida del hombre, y Jesús es el Señor del sábado."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre el sentido del día del Señor y piensa cómo vives tú el domingo.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "El sábado se hizo para el hombre, y no el hombre para el sábado",
+   "cita": "Marcos 2, 27"
+  },
+  "luces": [
+   "La ley de Dios es un regalo para nuestra vida, no una carga.",
+   "Jesús mira primero a la persona y su necesidad.",
+   "Jesús es el Señor del sábado: tiene la autoridad de Dios.",
+   "Nuestra esperanza es un ancla firme, porque Dios cumple sus promesas."
+  ],
+  "conexion": {
+   "cita": "Mateo 11, 28-30",
+   "idea": "Jesús invita a los cansados y agobiados a ir a él, porque su yugo es suave y su carga ligera. Es lo mismo que enseña hoy: la vida con Dios es descanso y libertad, no un peso."
+  },
+  "ver": [
+   "¿Hay en mi familia o en mi trabajo reglas que cumplo con dureza, olvidando a las personas?",
+   "¿Cómo vivo los domingos: con Misa, descanso y familia, o como un día más?",
+   "¿Juzgo rápido a quien no cumple las normas como yo, en mi trabajo o en Barquisimeto?"
+  ],
+  "juzgar": [
+   "¿Qué pensaría Jesús de mi manera de vivir las normas y el domingo?",
+   "¿Qué virtud está en juego: la misericordia, que pone a la persona antes que la regla?",
+   "¿En qué me parezco a los fariseos que critican, y en qué a Jesús que comprende?"
+  ],
+  "actuar": [
+   "Conversión: esta semana, antes de criticar a alguien por no cumplir una norma, preguntaré qué necesita.",
+   "Apostolado: invitaré a un amigo o familiar a ir conmigo a Misa el próximo domingo.",
+   "Prepararé el domingo con tiempo para que sea de verdad día del Señor y de la familia."
+  ],
+  "compartir": "A mí me tocó ver que a veces soy muy estricto con los demás y poco comprensivo. Jesús hoy me enseña a mirar primero a la persona. Quiero que mis domingos sean de verdad un encuentro con él y no solo una obligación."
+ }
+}
