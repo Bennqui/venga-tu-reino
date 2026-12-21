@@ -1,0 +1,101 @@
+{
+ "clave": "miercoles-de-la-semana-2-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-20",
+ "celebracionOrigen": "Miércoles de la II semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 7, 1-3. 15-17",
+   "resumen": "Melquisedec, rey de Salem y sacerdote del Dios altísimo, bendijo a Abraham y recibió de él el diezmo. Es figura de Jesús, sacerdote para siempre no por una ley humana, sino por la fuerza de una vida que no se acaba."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 109(110), 1. 2. 3. 4",
+   "resumen": "Dios sienta a su derecha al Mesías, extiende su poder desde Sión y le jura que será sacerdote para siempre, como Melquisedec."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 3, 1-6",
+   "resumen": "Un sábado, en la sinagoga, Jesús pone en el centro a un hombre con la mano paralizada y pregunta si está permitido hacer el bien. Todos callan; él, dolido por la dureza de sus corazones, lo cura."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 3, 1-6",
+  "resumen": [
+   "Jesús entró otra vez en la sinagoga un sábado. Había allí un hombre que tenía una mano paralizada, y algunos vigilaban a Jesús para ver si lo curaba en el día de descanso y así poder acusarlo.",
+   "Jesús no lo hizo a escondidas. Le pidió al hombre que se pusiera en medio y preguntó a todos si en sábado se puede hacer el bien o el mal, salvar una vida o dejarla perder. Nadie quiso contestar.",
+   "Jesús los miró con ira y con tristeza, porque tenían el corazón endurecido. Luego le dijo al hombre: «Extiende tu mano». Él la extendió y quedó sana. Los fariseos salieron y empezaron a planear con los partidarios de Herodes cómo acabar con Jesús."
+  ],
+  "contexto": "Es la última de una serie de discusiones que san Marcos reúne al comienzo de su Evangelio, justo después de la escena de las espigas. San Lucas añade que se trataba de la mano derecha (Lucas 6, 6), la que casi todos usan para trabajar. Los maestros de la ley aceptaban atender en sábado a quien corría peligro de muerte, pero una mano paralizada podía esperar al día siguiente. Los herodianos eran partidarios de la familia de Herodes, gente muy distinta de los fariseos: los unió el rechazo a Jesús.",
+  "significado": "Jesús enseña que no hacer el bien que podemos hacer ya es una forma de hacer daño. El hombre de la mano paralizada estaba al margen, y Jesús lo pone en el centro: para él, la persona que sufre no es un problema ni un caso, es un hijo de Dios. Hay otra parálisis más grave en esa sinagoga, la del corazón que calla para no comprometerse. La ira de Jesús no es odio: nace del dolor de ver a sus hermanos cerrados al amor. La primera lectura lo presenta como sacerdote para siempre, con una vida que nada puede destruir, y aquí lo vemos regalando esa vida. Hacer el bien le cuesta caro, porque ese mismo día comienzan a planear su muerte. También a nosotros nos dice que extendamos la mano que tenemos encogida.",
+  "hoy": [
+   "Haz hoy el bien que has venido dejando para mañana: una llamada, una visita, una disculpa.",
+   "Fíjate en quién está al margen en tu trabajo o en tu familia y dale un lugar, una palabra o tu tiempo.",
+   "Cuando veas una injusticia pequeña, no te quedes callado por comodidad: habla con respeto y caridad."
+  ],
+  "pregunta": "¿Qué parte de mi vida está paralizada y necesito extender hoy delante de Jesús?",
+  "oracion": "Señor Jesús, tú me conoces y sabes dónde se me ha endurecido el corazón. Te extiendo mis manos para que las sanes y las uses para el bien. Que nunca me calle ni me quede quieto cuando un hermano me necesita. Amén.",
+  "sencillo": [
+   "Un día de descanso, Jesús encontró en la sinagoga a un hombre que no podía mover una mano.",
+   "Algunos no querían que lo curara ese día, pero Jesús le pidió que extendiera la mano y lo sanó.",
+   "Jesús nos dice que siempre es buen momento para hacer el bien, y que también quiere sanarnos."
+  ],
+  "preguntaSencilla": "¿Qué bien puedo hacer hoy sin dejarlo para mañana?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 109(110), 1. 2. 3. 4",
+   "respuesta": "Tú eres sacerdote eterno, según el rito de Melquisedec."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Milagro",
+   "titulo": "El hombre de la mano paralizada",
+   "resumen": "Hoy no hay parábola: en la sinagoga, un sábado, Jesús pone en medio a un hombre con la mano paralizada, pregunta si está permitido hacer el bien y lo cura delante de todos.",
+   "ensenanza": "Siempre es día para hacer el bien; lo que de verdad paraliza es un corazón endurecido."
+  },
+  "homilia": "Mientras escuchas, piensa qué bien has ido aplazando y qué te pide Jesús que extiendas hoy delante de él.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Extiende tu mano",
+   "cita": "Marcos 3, 5"
+  },
+  "luces": [
+   "Jesús pone en el centro al que estaba al margen.",
+   "Dejar de hacer el bien también hace daño.",
+   "La peor parálisis es la del corazón que calla y no se compromete.",
+   "Jesús me pide un paso de confianza: extender lo que está encogido."
+  ],
+  "conexion": {
+   "cita": "Santiago 4, 17",
+   "idea": "Santiago enseña que quien sabe hacer el bien y no lo hace comete pecado. Es la misma pregunta que Jesús hizo en la sinagoga y que nadie quiso responder."
+  },
+  "voz": {
+   "autor": "Papa Francisco",
+   "texto": "Jesús no quiere exterioridad, quiere una fe que llegue al corazón.",
+   "obra": "Ángelus, 29 de agosto de 2021",
+   "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2023/01/18.html"
+  },
+  "ver": [
+   "¿Qué bien concreto he dejado para después en mi familia o en mi trabajo?",
+   "¿A quién tengo al margen: un compañero, un familiar, un vecino de Barquisimeto?",
+   "¿Cuándo fue la última vez que me quedé callado por miedo o por comodidad?"
+  ],
+  "juzgar": [
+   "¿Cómo miraría Jesús mi silencio: con dolor, con qué invitación?",
+   "¿Qué virtud me falta más: la caridad que actúa o la valentía para dar la cara?",
+   "¿Me parezco hoy a los que vigilan, al hombre que extiende la mano o a Jesús que sana?"
+  ],
+  "actuar": [
+   "Conversión: hoy haré ese bien que he venido aplazando, antes de que termine el día.",
+   "Apostolado: me acercaré a una persona que esté sola o apartada y la invitaré a compartir un rato o a rezar juntos.",
+   "Pediré a Jesús cada mañana de esta semana que me quite la dureza del corazón."
+  ],
+  "compartir": "A mí me tocó el silencio de los que estaban en la sinagoga, porque yo también me callo a veces para no complicarme. Siento que Jesús me pide extender la mano a alguien que he dejado de lado. Esta semana quiero dar ese paso."
+ }
+}
