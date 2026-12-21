@@ -4,39 +4,39 @@
  "escudo": "assets/rc/escudo.png",
  "noticias": [
   {
+   "titulo": "Mensaje de León XIV para la Jornada Mundial de la Paz 2027: inteligencia artificial, carrera armamentística y responsabilidad política",
+   "link": "https://regnumchristi.org/es/mensaje-leon-xiv-jornada-mundial-paz-2027/",
+   "fecha": "17 de diciembre de 2026",
+   "img": "assets/rc/n1.webp"
+  },
+  {
+   "titulo": "20 jóvenes y adultos se asocian al Regnum Christi y 29 adolescentes hacen su alianza con Cristo en el ECYD",
+   "link": "https://regnumchristi.org/es/cristo-rey-en-italia-asociaciones-alianzas/",
+   "fecha": "17 de diciembre de 2026",
+   "img": "assets/rc/n2.webp"
+  },
+  {
+   "titulo": "DirCom Week 2026 en Alzgern, Alemania: Comunicar juntos al servicio de la misión",
+   "link": "https://regnumchristi.org/es/dircom-week-2026/",
+   "fecha": "15 de diciembre de 2026",
+   "img": "assets/rc/n3.webp"
+  },
+  {
    "titulo": "Papa León XIV en la fiesta de Guadalupe: «Soy pequeño, pero Dios puede hacer grandes cosas conmigo»",
    "link": "https://regnumchristi.org/es/leon-xiv-guadalupe-dios-puede-hacer-grandes-cosas/",
    "fecha": "15 de diciembre de 2026",
-   "img": "assets/rc/n1.webp"
+   "img": "assets/rc/n4.webp"
   },
   {
    "titulo": "León XIV: el árbol de Navidad y el nacimiento nos conducen al misterio de Cristo",
    "link": "https://regnumchristi.org/es/leon-xiv-arbol-de-navidad-y-pesebre/",
    "fecha": "9 de diciembre de 2026",
-   "img": "assets/rc/n2.webp"
+   "img": "assets/rc/n5.webp"
   },
   {
    "titulo": "P. Daniel Brandenburg, L.C.: el acompañamiento que recibió durante el cáncer inspira su nuevo libro",
    "link": "https://regnumchristi.org/es/cancer-libro-acompanamiento-espiritual/",
    "fecha": "9 de diciembre de 2026",
-   "img": "assets/rc/n3.webp"
-  },
-  {
-   "titulo": "Dios también cambia de domicilio: la Navidad y el desafío de seguir disponibles para la misión",
-   "link": "https://regnumchristi.org/es/navidad-y-disponibilidad-misionera/",
-   "fecha": "8 de diciembre de 2026",
-   "img": "assets/rc/n4.webp"
-  },
-  {
-   "titulo": "Curso de espiritualidad del Regnum Christi 2027: profundizar el carisma para impulsar la misión",
-   "link": "https://regnumchristi.org/es/curso-espiritualidad-regnum-christi-2027/",
-   "fecha": "3 de diciembre de 2026",
-   "img": "assets/rc/n5.webp"
-  },
-  {
-   "titulo": "«Santos 2.0»: bajar a los santos de sus pedestales y redescubrir el poder transformador de la gracia",
-   "link": "https://regnumchristi.org/es/ser-santo-2-0/",
-   "fecha": "30 de noviembre de 2026",
    "img": "assets/rc/n6.webp"
   }
  ],
