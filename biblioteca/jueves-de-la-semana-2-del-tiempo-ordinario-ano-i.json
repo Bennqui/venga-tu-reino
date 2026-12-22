@@ -1,0 +1,101 @@
+{
+ "clave": "jueves-de-la-semana-2-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-21",
+ "celebracionOrigen": "Santa Inés, virgen y mártir",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 7, 25 – 8, 6",
+   "resumen": "Jesús puede salvar para siempre a los que se acercan a Dios por medio de él, porque vive siempre para interceder por ellos. Es el sumo sacerdote santo e inocente que se ofreció una sola vez por todos y es mediador de una alianza mejor."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 39(40), 7-8a. 8b-9. 10. 17",
+   "resumen": "Dios no quiere sacrificios de animales, sino un corazón que diga: aquí estoy para hacer tu voluntad. El salmista anuncia la salvación ante la asamblea y se alegra en el Señor."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 3, 7-12",
+   "resumen": "Jesús se retira con sus discípulos junto al mar y lo sigue una multitud venida de todas partes. Cura a muchos enfermos que se le echan encima para tocarlo, y manda callar a los espíritus inmundos que gritan que él es el Hijo de Dios."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 3, 7-12",
+  "resumen": [
+   "Jesús se retiró con sus discípulos a la orilla del lago. Lo siguió una gran muchedumbre de Galilea y de Judea, y también de Jerusalén, de Idumea, del otro lado del Jordán y de la región de Tiro y Sidón: habían oído todo lo que hacía.",
+   "Había tanta gente que Jesús pidió a sus discípulos que le tuvieran preparada una barca, para que no lo aplastaran. Como había curado a muchos, todos los que sufrían algún mal se le echaban encima para tocarlo.",
+   "Cuando los espíritus inmundos lo veían, se postraban ante él y gritaban: «Tú eres el Hijo de Dios». Pero Jesús les prohibía con severidad que lo dieran a conocer."
+  ],
+  "contexto": "Después de las discusiones con los fariseos en la sinagoga, san Marcos muestra el otro lado: la gente sencilla busca a Jesús. La lista de lugares abarca casi todo el país judío y hasta tierras paganas como Tiro y Sidón, en la costa de lo que hoy es el Líbano. La orden de callar a los demonios es un rasgo típico de Marcos, que los estudiosos llaman el «secreto mesiánico»: Jesús no quiere que lo reconozcan como un mago o un caudillo, sino que la gente descubra poco a poco, y sobre todo desde la cruz, quién es de verdad.",
+  "significado": "La multitud busca a Jesús porque intuye que en él está la vida, y quiere tocarlo para quedar sana. Los demonios dicen una verdad, que es el Hijo de Dios, pero Jesús no acepta ese testimonio: saber quién es Jesús no basta si no se le ama y se le sigue. La primera lectura nos lo presenta como el sumo sacerdote que vive para interceder por nosotros y que se ofreció una vez para siempre. El salmo pone en nuestros labios su misma respuesta al Padre: aquí estoy para hacer tu voluntad. Santa Inés, a quien recordamos hoy, entendió esto siendo casi una niña: no le bastó saber de Jesús, le entregó la vida. Acercarse a él, tocarlo con fe, es lo que hacemos en cada Eucaristía.",
+  "hoy": [
+   "Acércate hoy a Jesús con fe, como la multitud: en la Misa, en una visita al Santísimo o en un rato de oración.",
+   "Pon delante de él, por su nombre, el sufrimiento de alguien que conoces y pídele que lo toque.",
+   "No te quedes en saber cosas de Jesús: haz hoy un acto concreto de amor por él, aunque nadie lo vea."
+  ],
+  "pregunta": "¿Busco a Jesús solo para que me resuelva problemas, o también para conocerlo y seguirlo?",
+  "oracion": "Señor Jesús, como aquella multitud quiero acercarme a ti y tocarte con fe. Tú vives para interceder por mí: sana lo que está herido en mi vida. Dame la valentía de santa Inés para decirte: aquí estoy para hacer tu voluntad. Amén.",
+  "sencillo": [
+   "Mucha gente de muchos lugares seguía a Jesús porque sanaba a los enfermos.",
+   "Todos querían tocarlo, y Jesús los atendía con paciencia, aunque casi lo aplastaban.",
+   "Jesús nos invita a acercarnos a él con confianza, no solo para pedir, sino para conocerlo y amarlo."
+  ],
+  "preguntaSencilla": "¿Cuándo voy a buscar hoy un rato para estar con Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 39(40), 7-8a. 8b-9. 10. 17",
+   "respuesta": "Aquí estoy, Señor, para hacer tu voluntad."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "La multitud junto al lago",
+   "resumen": "Hoy no hay parábola: una multitud venida de todas partes sigue a Jesús hasta la orilla del lago; él cura a muchos y manda callar a los espíritus que gritan que es el Hijo de Dios.",
+   "ensenanza": "No basta saber quién es Jesús: hay que acercarse a él con fe y seguirlo con amor."
+  },
+  "homilia": "Mientras escuchas, piensa con qué intención buscas tú a Jesús y qué te falta para decirle de corazón: aquí estoy para hacer tu voluntad.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Como había curado a muchos, todos los que sufrían se le echaban encima para tocarlo",
+   "cita": "Marcos 3, 10"
+  },
+  "luces": [
+   "La gente busca a Jesús porque en él hay vida.",
+   "Tocar a Jesús con fe sana; hoy lo tocamos en la Eucaristía.",
+   "Saber quién es Jesús no basta: los demonios también lo sabían.",
+   "Jesús vive para interceder por nosotros."
+  ],
+  "conexion": {
+   "cita": "Lucas 8, 43-48",
+   "idea": "La mujer enferma que toca el manto de Jesús entre la multitud queda sana por su fe. Muchos lo apretujaban, pero solo ella lo tocó de verdad: así quiere Jesús que nos acerquemos."
+  },
+  "voz": {
+   "autor": "San Ambrosio",
+   "texto": "Su consagración es superior a la edad, su virtud superior a la naturaleza.",
+   "obra": "Sobre santa Inés, citado en el santoral de Vatican News",
+   "url": "https://www.vaticannews.va/es/santos/01/21/s--ines--virgen-y-martir.html"
+  },
+  "ver": [
+   "¿Para qué busco yo a Jesús: solo cuando tengo un problema, o también en los días tranquilos?",
+   "¿Quién en mi familia o en mi trabajo está necesitando que alguien lo lleve hasta Jesús?",
+   "¿Qué cosas sé de mi fe que todavía no he hecho vida?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a esa multitud que lo busca con necesidad: con fastidio o con compasión?",
+   "¿Qué virtud está en juego: la fe que se acerca, la confianza, la coherencia?",
+   "¿Me parezco más a los que lo tocan con fe o a los que dicen la verdad sin amarla?"
+  ],
+  "actuar": [
+   "Conversión: hoy dedicaré diez minutos a estar con Jesús sin pedirle nada, solo para conocerlo.",
+   "Apostolado: invitaré a alguien que está pasando un mal momento a acompañarme a Misa o a rezar juntos.",
+   "Pediré la intercesión de santa Inés por los jóvenes de mi ciudad."
+  ],
+  "compartir": "A mí me tocó ver a tanta gente que buscaba a Jesús para tocarlo. Me di cuenta de que muchas veces sé mucho de él pero me acerco poco. Esta semana quiero buscarlo en la Eucaristía con más fe."
+ }
+}
