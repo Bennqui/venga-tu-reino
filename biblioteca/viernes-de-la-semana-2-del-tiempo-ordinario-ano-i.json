@@ -1,0 +1,101 @@
+{
+ "clave": "viernes-de-la-semana-2-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-22",
+ "celebracionOrigen": "Viernes de la II semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 8, 6-13",
+   "resumen": "Cristo es mediador de una alianza mejor, fundada en promesas mejores. Dios anuncia por el profeta una alianza nueva: escribirá su ley en los corazones, todos lo conocerán y perdonará los pecados."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 84(85), 8 y 10. 11-12. 13-14",
+   "resumen": "El salmista pide al Señor que muestre su misericordia y su salvación. Anuncia un tiempo en que la misericordia y la fidelidad se encuentran, la justicia y la paz se besan, y la tierra da su fruto."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 3, 13-19",
+   "resumen": "Jesús sube al monte, llama a los que él quiere y elige a doce para que estén con él y para enviarlos a predicar con poder sobre los demonios. El Evangelio da sus nombres, desde Simón, a quien llama Pedro, hasta Judas Iscariote, el que lo entregó."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 3, 13-19",
+  "resumen": [
+   "Jesús subió al monte y llamó a los que él quiso, y ellos fueron hacia él. No fueron ellos quienes se ofrecieron: fue él quien los eligió, uno por uno.",
+   "De entre ellos constituyó a doce, para que estuvieran con él y para enviarlos a predicar, con poder para expulsar a los demonios. Primero estar con Jesús; después, ser enviados.",
+   "San Marcos da la lista: Simón, a quien Jesús puso el nombre de Pedro; Santiago y Juan, a quienes llamó «hijos del trueno»; Andrés, Felipe, Bartolomé, Mateo, Tomás, Santiago el de Alfeo, Tadeo, Simón el Cananeo y Judas Iscariote, el que lo entregó."
+  ],
+  "contexto": "En la Biblia, el monte es lugar de encuentro con Dios: en el Sinaí, Moisés recibió la alianza para las doce tribus de Israel. Al elegir precisamente a doce, Jesús muestra que está formando el nuevo pueblo de Dios. El cambio de nombre a Simón, que pasa a llamarse Pedro (piedra), indica una misión nueva, como cuando Dios cambió el nombre de Abrán por Abraham. La lista no esconde que Judas, uno de los elegidos, lo traicionaría.",
+  "significado": "Jesús no recluta voluntarios: llama a los que él quiere, y la llamada es un regalo antes que un mérito. La primera finalidad de los Doce es estar con él; la misión nace de esa amistad, no al revés. La carta a los Hebreos anuncia hoy la alianza nueva, con la ley escrita en el corazón; en el monte Jesús reúne al pueblo de esa alianza, sobre el cimiento de los apóstoles. Los Doce son muy distintos entre sí, de carácter fuerte y con defectos, y aun así Jesús confía en ellos. La presencia de Judas en la lista nos recuerda que la llamada se puede traicionar y que hay que cuidarla cada día. También hoy Jesús llama a cada bautizado por su nombre, para estar con él y para llevarlo a los demás.",
+  "hoy": [
+   "Dedica hoy un rato a estar con Jesús, sin hacer nada más: es lo primero que pidió a los Doce.",
+   "Da gracias por tu propia llamada: tu bautismo, tu fe, tu equipo del Regnum Christi.",
+   "Reza hoy por el Papa, por tu obispo y por los sacerdotes que conoces, sucesores y colaboradores de los apóstoles."
+  ],
+  "pregunta": "¿Paso tiempo con Jesús antes de querer hacer cosas por él?",
+  "oracion": "Señor Jesús, tú me llamaste por mi nombre sin que yo lo mereciera. Enséñame a estar contigo antes de salir a hablar de ti, y no permitas que traicione nunca tu amistad. Amén.",
+  "sencillo": [
+   "Jesús subió a un monte y eligió a doce amigos para que estuvieran siempre con él.",
+   "Después los enviaría a contar a todos la buena noticia de Dios y a vencer el mal.",
+   "Jesús también te llama a ti: primero a ser su amigo, y luego a hablar de él."
+  ],
+  "preguntaSencilla": "¿Cuánto tiempo voy a pasar hoy con Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 84(85), 8 y 10. 11-12. 13-14",
+   "respuesta": "La misericordia y la fidelidad se encuentran."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Jesús elige a los Doce",
+   "resumen": "Hoy no hay parábola: en el monte, Jesús llama a los que él quiere y elige a doce apóstoles para que estén con él y para enviarlos a predicar.",
+   "ensenanza": "La misión nace de la amistad con Jesús: primero estar con él, después ser enviados."
+  },
+  "homilia": "Mientras escuchas, piensa a qué te ha llamado Jesús a ti y si le dedicas tiempo antes de ponerte a trabajar por él.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Constituyó a doce para que estuvieran con él y para enviarlos a predicar",
+   "cita": "Marcos 3, 14"
+  },
+  "luces": [
+   "Jesús llama a los que él quiere: la vocación es un regalo.",
+   "Lo primero es estar con Jesús; la misión viene después.",
+   "Jesús confía en personas muy distintas y con defectos.",
+   "La llamada se cuida cada día: también se puede traicionar."
+  ],
+  "conexion": {
+   "cita": "Juan 15, 16",
+   "idea": "En la Última Cena Jesús lo dice a los apóstoles: no me eligieron ustedes a mí, yo los elegí a ustedes para que vayan y den fruto. La iniciativa siempre es suya."
+  },
+  "voz": {
+   "autor": "San Agustín",
+   "texto": "El que sufría era Vicente, pero el que le daba tan grande valor era Dios.",
+   "obra": "Sermón sobre san Vicente, citado en el santoral de EWTN",
+   "url": "https://www.ewtn.com/es/catolicismo/santos/vicente-15106"
+  },
+  "ver": [
+   "¿Cuánto tiempo paso de verdad con Jesús en mi semana, frente a lo que hago por él?",
+   "¿A quién de mi familia, mi trabajo o mi equipo veo yo como alguien que Jesús está llamando?",
+   "¿Qué situaciones en Barquisimeto y en Venezuela necesitan hoy apóstoles valientes?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a los Doce: por lo que valen o por lo que él puede hacer en ellos?",
+   "¿Qué virtud está en juego: la fidelidad, la amistad con Cristo, la humildad de saberse elegido?",
+   "¿En qué me parezco a Pedro, que dice que sí con entusiasmo, y en qué me puedo parecer a Judas, que se fue enfriando?"
+  ],
+  "actuar": [
+   "Conversión: esta semana haré una visita al Santísimo de quince minutos, solo para estar con Jesús.",
+   "Apostolado: invitaré a un amigo a una actividad del Regnum Christi o a la Misa del domingo.",
+   "Rezaré un Padrenuestro por los sacerdotes de mi parroquia."
+  ],
+  "compartir": "Me impactó que Jesús primero llamó a los apóstoles para estar con él y solo después los envió. Yo muchas veces quiero hacer cosas por Dios sin haber rezado. Esta semana quiero empezar mis días con un rato con él."
+ }
+}
