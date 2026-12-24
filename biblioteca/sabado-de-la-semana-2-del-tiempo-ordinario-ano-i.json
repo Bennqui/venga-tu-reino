@@ -1,0 +1,95 @@
+{
+ "clave": "sabado-de-la-semana-2-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-23",
+ "celebracionOrigen": "Sábado de la II semana del Tiempo Ordinario",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hebreos 9, 2-3. 11-14",
+   "resumen": "Cristo, sumo sacerdote de los bienes definitivos, entró una sola vez en el santuario, no con sangre de animales sino con su propia sangre, y nos obtuvo una redención eterna. Su sangre purifica nuestra conciencia de las obras muertas para que demos culto al Dios vivo."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 46(47), 2-3. 6-7. 8-9",
+   "resumen": "Los pueblos aplauden y aclaman a Dios, rey de toda la tierra. El salmista invita a cantarle porque sube a su trono entre aclamaciones y reina sobre las naciones."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 3, 20-21",
+   "resumen": "Jesús vuelve a casa y se junta tanta gente que ni siquiera pueden comer. Sus parientes, al enterarse, salen a llevárselo, porque decían que estaba fuera de sí."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 3, 20-21",
+  "resumen": [
+   "Después de elegir a los Doce, Jesús volvió a casa con ellos. Pero la multitud se enteró y se juntó otra vez alrededor de él.",
+   "Era tanta la gente que buscaba a Jesús, que él y sus discípulos ni siquiera tenían tiempo para comer. Jesús no se guardaba nada: se entregaba por completo a los que llegaban.",
+   "Cuando sus parientes se enteraron, salieron a buscarlo para llevárselo, porque decían que estaba fuera de sí. Les parecía una locura una vida tan entregada."
+  ],
+  "contexto": "Es el pasaje más corto del Evangelio de Marcos que se lee en la Misa, apenas dos versículos. Marcos suele usar una técnica de «sándwich»: empieza una escena, la interrumpe con otra y luego la retoma. Aquí los parientes salen a buscar a Jesús, en los versículos siguientes los escribas lo acusan de actuar con el poder del demonio, y al final llegan su madre y sus hermanos. En la cultura de Israel, la honra de la familia era muy importante, y un pariente que llamaba la atención de las autoridades era visto como un peligro para todos. La palabra «hermanos» en la Biblia también se usa para primos y parientes cercanos.",
+  "significado": "Jesús vive tan entregado a su misión que ni siquiera tiene tiempo para comer, y eso desconcierta a los suyos. Sus parientes lo quieren, pero miden su vida con criterios solo humanos: para ellos una entrega así es exageración o locura. La carta a los Hebreos nos muestra hasta dónde llega esa entrega: Cristo ofreció su propia sangre, una sola vez y para siempre, para purificar nuestra conciencia. Lo que el mundo llama locura es el amor de Dios que no se reserva nada. San Pablo lo dirá con fuerza: la locura de la cruz es la sabiduría de Dios. También hoy quien se toma en serio el Evangelio puede ser incomprendido, a veces por los más cercanos. Jesús no rompe con su familia, pero tampoco deja que el qué dirán lo aparte de la voluntad del Padre.",
+  "hoy": [
+   "Ofrece hoy a Dios algo de tu tiempo o descanso por otra persona, como Jesús que no tenía tiempo ni para comer.",
+   "Si alguien de tu familia no entiende tu fe, respóndele con cariño y paciencia, sin discutir.",
+   "Revisa si alguna vez has juzgado como exagerada la entrega de un sacerdote, una religiosa o un amigo que sirve a Dios."
+  ],
+  "pregunta": "¿Me da miedo que los demás piensen que exagero cuando vivo mi fe?",
+  "oracion": "Señor Jesús, tú te entregaste sin guardarte nada, aunque los tuyos no te entendieran. Dame un corazón generoso que no se deje frenar por el qué dirán, y enséñame a amar a mi familia mientras te sigo. Amén.",
+  "sencillo": [
+   "Jesús volvió a casa y llegó tanta gente que no tenía tiempo ni para comer.",
+   "Sus parientes no lo entendían y decían que se había vuelto loco.",
+   "Amar como Jesús a veces parece una locura, pero es el amor más grande."
+  ],
+  "preguntaSencilla": "¿Me importa más lo que piensan los demás o lo que quiere Dios?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 46(47), 2-3. 6-7. 8-9",
+   "respuesta": "Dios asciende entre aclamaciones; el Señor, al son de trompetas."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Sus parientes dicen que está fuera de sí",
+   "resumen": "Hoy no hay parábola: tanta gente busca a Jesús que no tiene tiempo ni para comer, y sus parientes salen a llevárselo porque creen que ha perdido el juicio.",
+   "ensenanza": "El amor de Jesús no se guarda nada; lo que el mundo llama exageración es la medida del amor de Dios."
+  },
+  "homilia": "Mientras escuchas, piensa si hay algo en tu vida de fe que frenas por miedo a parecer exagerado ante tu familia o tus amigos.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Sus parientes fueron a llevárselo, porque decían que estaba fuera de sí",
+   "cita": "Marcos 3, 21"
+  },
+  "luces": [
+   "Jesús se entrega tanto que no tiene tiempo ni para comer.",
+   "Hasta los más cercanos pueden no entender una vida entregada a Dios.",
+   "El amor de Cristo parece locura a los ojos del mundo.",
+   "Seguir a Jesús no es romper con la familia, sino amarla desde Dios."
+  ],
+  "conexion": {
+   "cita": "1 Corintios 1, 18. 25",
+   "idea": "San Pablo enseña que el mensaje de la cruz es locura para los que se pierden, pero para nosotros es fuerza de Dios. La locura de Dios es más sabia que los hombres."
+  },
+  "ver": [
+   "¿Hay personas en mi familia o en mi trabajo que no entienden mi fe o mi entrada al Regnum Christi?",
+   "¿Cuánto me pesa el qué dirán cuando rezo en público, voy a Misa o hablo de Dios?",
+   "¿Conozco en Barquisimeto a alguien que se entrega tanto a los demás que otros lo critican?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a sus parientes: con rabia o con paciencia y amor?",
+   "¿Qué virtud está en juego: la fortaleza para ser fiel, la mansedumbre para no pelear, la generosidad?",
+   "¿Me parezco a los parientes de Jesús cuando critico la entrega de otros como exagerada?"
+  ],
+  "actuar": [
+   "Conversión: esta semana no esconderé un gesto de fe por vergüenza (bendecir la mesa, persignarme, ir a Misa).",
+   "Apostolado: tendré una conversación tranquila y cariñosa con un familiar que no entiende mi fe, escuchándolo primero.",
+   "Daré una hora de mi descanso a alguien que necesite ayuda."
+  ],
+  "compartir": "Me tocó ver que ni siquiera la familia de Jesús lo entendía. A veces en mi casa me dicen que exagero con la Misa y el Encuentro, y me molesto. Quiero aprender de Jesús a seguir firme sin pelear, con cariño."
+ }
+}
