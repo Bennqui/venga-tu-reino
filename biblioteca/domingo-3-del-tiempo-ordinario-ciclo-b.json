@@ -1,0 +1,107 @@
+{
+ "clave": "domingo-3-del-tiempo-ordinario-ciclo-b",
+ "origen": "2027-01-24",
+ "celebracionOrigen": "III Domingo del Tiempo Ordinario · Domingo de la Palabra de Dios",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Jonás 3, 1-5. 10",
+   "resumen": "Dios envía por segunda vez al profeta Jonás a Nínive para anunciar que la ciudad será destruida. Los ninivitas creen en Dios, ayunan y se visten de sayal; Dios ve que se apartan del mal camino y no los castiga."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 24(25), 4-5ab. 6-7bc. 8-9",
+   "resumen": "El salmista pide a Dios que le enseñe sus caminos y se acuerde de su misericordia, no de los pecados de su juventud. El Señor es bueno y recto: enseña el camino a los pecadores y guía a los humildes. Respondemos: «Señor, enséñame tus caminos»."
+  },
+  {
+   "tipo": "Segunda lectura",
+   "cita": "1 Corintios 7, 29-31",
+   "resumen": "San Pablo recuerda que el tiempo es corto: hay que vivir las alegrías, las penas, los bienes y los afectos sin quedar atados a ellos, porque este mundo, tal como lo vemos, pasa."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 1, 14-20",
+   "resumen": "Después del arresto de Juan, Jesús va a Galilea y anuncia que el tiempo se ha cumplido y el Reino de Dios está cerca. Llama a Simón y Andrés, y luego a Santiago y Juan, que dejan las redes y a su padre para seguirlo."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 1, 14-20",
+  "resumen": [
+   "Cuando Juan el Bautista fue arrestado, Jesús se fue a Galilea a proclamar el Evangelio de Dios. Su mensaje era sencillo y urgente: el tiempo se ha cumplido, el Reino de Dios está cerca; «conviértanse y crean en el Evangelio».",
+   "Caminando junto al mar de Galilea, Jesús vio a dos hermanos, Simón y Andrés, que echaban las redes al agua, porque eran pescadores. Les dijo: «Síganme y los haré pescadores de hombres». Ellos dejaron en seguida las redes y lo siguieron.",
+   "Un poco más adelante vio a Santiago y a Juan, hijos de Zebedeo, que estaban en la barca arreglando las redes. Jesús los llamó también, y ellos dejaron a su padre en la barca con los jornaleros y se fueron con él."
+  ],
+  "contexto": "Marcos es el Evangelio más breve y va al grano: tras el bautismo y las tentaciones, esta es la primera predicación de Jesús. Galilea era una región del norte, mezclada y algo despreciada por los de Jerusalén, y el lago era el centro de su vida económica: la pesca daba trabajo a familias enteras. Zebedeo tenía barca y jornaleros, es decir, un pequeño negocio; dejarlo no era poca cosa. En la Biblia, el mar representaba a veces las fuerzas del mal: ser pescador de hombres es sacar a las personas de lo que las hunde.",
+  "significado": "La primera palabra de Jesús en el Evangelio de Marcos es una invitación a la conversión, y la primera lectura muestra lo que pasa cuando un pueblo entero la acoge: Nínive cambia de vida y experimenta la misericordia de Dios. San Pablo añade la urgencia: el tiempo es corto y este mundo pasa, así que no vale la pena aferrarse a lo que no dura. Convertirse no es solo dejar el pecado; es cambiar la manera de mirar la vida y poner a Jesús en el centro. Los primeros discípulos lo entienden de golpe: dejan redes, barca y familia porque han encontrado a alguien más grande. Este domingo es también el Domingo de la Palabra de Dios: la misma Palabra que llamó a Pedro y a Andrés nos llama hoy cuando escuchamos la Escritura. El Reino no es una idea lejana, está cerca, y empieza cuando respondemos que sí.",
+  "hoy": [
+   "Lee despacio Marcos 1, 14-20 en tu Biblia y subraya la palabra que más te toque; llévala contigo durante la semana.",
+   "Piensa en una «red» que te ata (un hábito, una preocupación, el celular) y deja un rato hoy para Dios.",
+   "Invita a alguien a la Misa o comparte con él una frase del Evangelio: así se empieza a ser pescador de hombres."
+  ],
+  "pregunta": "¿Qué tendría que dejar hoy, como los discípulos dejaron sus redes, para seguir a Jesús más de cerca?",
+  "oracion": "Señor Jesús, hoy pasas por la orilla de mi vida y me dices: «Síganme». Dame la prontitud de Pedro y Andrés para dejar lo que me ata y caminar contigo. Que tu Palabra me convierta y me haga anunciar tu Reino. Amén.",
+  "sencillo": [
+   "Jesús empieza a predicar: el Reino de Dios está cerca, cambien de vida y crean en esta buena noticia.",
+   "Ve a cuatro pescadores trabajando, los llama a seguirlo, y ellos dejan todo en seguida para ir con él.",
+   "Hoy Jesús también nos llama por nuestro nombre y nos invita a seguirlo y a acercarle a otros."
+  ],
+  "preguntaSencilla": "¿Qué me pide Jesús que deje para seguirlo hoy?"
+ },
+ "misa": {
+  "segunda": true,
+  "gloria": true,
+  "credo": true,
+  "salmo": {
+   "cita": "Salmo 24(25), 4-5ab. 6-7bc. 8-9",
+   "respuesta": "Señor, enséñame tus caminos."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Encuentro",
+   "titulo": "Jesús llama a los primeros discípulos",
+   "resumen": "Hoy no hay parábola: Jesús anuncia que el Reino de Dios está cerca y, a orillas del mar de Galilea, llama a Simón, Andrés, Santiago y Juan, que dejan sus redes para seguirlo.",
+   "ensenanza": "La respuesta a Jesús es inmediata y confiada: seguirlo vale más que cualquier seguridad, y quien lo sigue se vuelve pescador de hombres."
+  },
+  "homilia": "Escucha qué dice el sacerdote sobre la conversión y sobre la Palabra de Dios, y piensa qué «red» concreta te pide Jesús dejar esta semana.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Síganme y los haré pescadores de hombres.",
+   "cita": "Marcos 1, 17"
+  },
+  "luces": [
+   "La conversión es la primera palabra de Jesús: cambiar de mirada y creer en la buena noticia.",
+   "El Reino está cerca: Dios no está lejos de mi vida diaria, de mi trabajo y mi familia.",
+   "Los discípulos responden «en seguida»: la fe no se queda en buenas intenciones.",
+   "Seguir a Jesús nos hace pescadores de hombres: el apostolado nace del encuentro."
+  ],
+  "conexion": {
+   "cita": "Isaías 6, 8",
+   "idea": "Como Isaías, que al oír la voz de Dios responde «Aquí estoy, mándame», los discípulos se ponen a disposición del Señor sin pedir garantías."
+  },
+  "voz": {
+   "autor": "Papa Francisco",
+   "texto": "La Palabra de Dios une a los creyentes y los convierte en un solo pueblo.",
+   "obra": "Carta apostólica Aperuit illis, 4 (2019)",
+   "url": "https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio-20190930_aperuit-illis.pdf",
+   "nota": "Con esta carta el Papa instituyó el Domingo de la Palabra de Dios, que se celebra hoy."
+  },
+  "ver": [
+   "¿Qué «redes» ocupan hoy mi tiempo y mi corazón: el trabajo, el dinero, las preocupaciones por la situación en Venezuela?",
+   "¿Cuánto tiempo dedico realmente a leer la Palabra de Dios durante la semana?",
+   "¿Hay alguien en mi familia, mi trabajo o mi barrio de Barquisimeto que necesite que yo le hable de Jesús?"
+  ],
+  "juzgar": [
+   "¿Cómo mira Jesús a unos pescadores sencillos y qué ve en ellos que ellos mismos no veían?",
+   "¿Qué virtud está en juego: la prontitud, la confianza, el desprendimiento?",
+   "¿Qué me impide a mí responder «en seguida» cuando siento que Dios me pide algo?"
+  ],
+  "actuar": [
+   "Conversión: leer cada día de esta semana el Evangelio de la Misa, aunque sea cinco minutos.",
+   "Apostolado: compartir con un amigo o compañero de trabajo una frase del Evangelio que me haya ayudado.",
+   "Poner la Biblia en un lugar visible de mi casa como signo de que la Palabra de Dios tiene un lugar en mi vida."
+  ],
+  "compartir": "Me impresiona que los discípulos dejaron las redes en seguida. Yo muchas veces digo que sí a Dios, pero lo dejo para después. Esta semana quiero empezar por algo pequeño: leer el Evangelio cada día antes de salir al trabajo."
+ }
+}
