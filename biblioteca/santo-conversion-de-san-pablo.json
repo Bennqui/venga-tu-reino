@@ -1,0 +1,95 @@
+{
+ "clave": "santo-conversion-de-san-pablo",
+ "origen": "2027-01-25",
+ "celebracionOrigen": "Conversión de san Pablo, apóstol",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "Hechos 22, 3-16 (o bien Hechos 9, 1-22)",
+   "resumen": "Pablo cuenta ante la multitud cómo, siendo un judío celoso educado a los pies de Gamaliel, perseguía a los seguidores del Camino. En el camino a Damasco una luz del cielo lo derribó, Jesús le habló, y Ananías le devolvió la vista y lo invitó a bautizarse para ser su testigo ante todos."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 116(117), 1. 2",
+   "resumen": "El salmo más corto de la Biblia invita a todas las naciones y a todos los pueblos a alabar al Señor, porque su misericordia con nosotros es firme y su fidelidad dura para siempre."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 16, 15-18",
+   "resumen": "Jesús resucitado envía a los Once a anunciar el Evangelio a toda la creación. Quien crea y se bautice se salvará, y a los que crean los acompañarán señales: expulsarán demonios, hablarán lenguas nuevas y sanarán a los enfermos imponiéndoles las manos."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 16, 15-18",
+  "resumen": [
+   "Jesús ya ha resucitado y se aparece a los Once apóstoles. No les da un consejo cualquiera, sino una misión que no tiene fronteras: ir por todo el mundo y anunciar la Buena Noticia a toda la creación.",
+   "Les explica lo que está en juego: el que crea y reciba el bautismo se salvará, y el que se niegue a creer se condenará. El anuncio del Evangelio no es una opinión más, sino la puerta de la salvación que Dios ofrece a todos.",
+   "Además les promete que no irán solos. A los que crean los acompañarán señales de su poder: en su nombre expulsarán demonios, hablarán lenguas nuevas, no les dañará lo que podría matarlos y, al imponer las manos a los enfermos, estos quedarán sanos."
+  ],
+  "contexto": "Este pasaje pertenece al final del Evangelio de Marcos (16, 9-20), que resume las apariciones de Jesús resucitado y su envío misionero; la Iglesia lo recibe como parte de la Sagrada Escritura inspirada. Se lee en la fiesta de la Conversión de san Pablo porque Pablo, que no fue uno de los Doce, recibió del mismo Señor resucitado el encargo de llevar el Evangelio a los paganos. El libro de los Hechos cuenta incluso que en la isla de Malta lo mordió una víbora sin hacerle daño (Hechos 28, 3-6), como Jesús había prometido a los que creyeran.",
+  "significado": "La Iglesia no celebra la conversión de ningún otro santo con una fiesta propia: solo la de Pablo, porque en ella se ve con toda claridad lo que la gracia de Dios puede hacer en una persona. El hombre que perseguía a los cristianos se convirtió en el gran apóstol de los pueblos. En la primera lectura él mismo cuenta su historia: no se convirtió por un razonamiento, sino porque se encontró con Jesús vivo, que le salió al paso en el camino. Y ese encuentro lo convirtió de inmediato en enviado, como dice el Evangelio de hoy: anunciar a Cristo en todo el mundo. El salmo resume su vida: que todas las naciones alaben al Señor. Hoy además termina la Semana de Oración por la Unidad de los Cristianos, y Pablo nos recuerda que todos los bautizados somos un solo cuerpo en Cristo. Su ejemplo nos dice que nadie está demasiado lejos para que Dios lo alcance, y que quien se encuentra con Jesús no puede quedarse callado.",
+  "hoy": [
+   "Piensa en el momento en que Jesús te salió al encuentro y dale gracias por eso con una oración sencilla.",
+   "Reza por una persona que esté lejos de Dios y que te parezca imposible de cambiar, recordando que Pablo también parecía imposible.",
+   "Reza hoy por la unidad de todos los cristianos, al cerrarse la semana dedicada a pedirla."
+  ],
+  "pregunta": "¿Qué parte de mi vida necesita todavía ser derribada del caballo para que Jesús la transforme?",
+  "oracion": "Señor Jesús, tú que saliste al encuentro de Saulo en el camino de Damasco, sal también a mi encuentro y cambia mi corazón. Dame el valor de Pablo para anunciarte sin miedo a quienes me rodean. Haz que todos los que creemos en ti seamos uno. Amén.",
+  "sencillo": [
+   "Jesús resucitado envía a sus apóstoles a contar a todo el mundo la Buena Noticia.",
+   "Promete que estará con ellos y que su poder los acompañará.",
+   "Hoy recordamos a Pablo, que pasó de perseguir a Jesús a anunciarlo por todas partes."
+  ],
+  "preguntaSencilla": "¿A quién le puedo hablar hoy de Jesús?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": true,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 116(117), 1. 2",
+   "respuesta": "Vayan al mundo entero y proclamen el Evangelio."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Escena",
+   "titulo": "Jesús resucitado envía a sus apóstoles al mundo entero",
+   "resumen": "Hoy no hay parábola: Jesús resucitado manda a los Once a anunciar el Evangelio a toda la creación y les promete que los que crean serán acompañados por señales de su poder.",
+   "ensenanza": "Quien se encuentra con Jesús vivo recibe también una misión: compartir con otros la Buena Noticia, confiando en que Él actúa con nosotros."
+  },
+  "homilia": "Escucha pensando en tu propia conversión: qué cambió en ti cuando conociste a Jesús y a quién te está enviando hoy.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "Vayan por todo el mundo y prediquen el Evangelio a toda creatura.",
+   "cita": "Marcos 16, 15"
+  },
+  "luces": [
+   "Pablo no se convirtió por una idea, sino por un encuentro con Jesús vivo.",
+   "Nadie está demasiado lejos para la gracia de Dios.",
+   "Quien se encuentra con Cristo es enviado a anunciarlo.",
+   "No vamos solos: el Señor actúa con nosotros."
+  ],
+  "conexion": {
+   "cita": "Gálatas 1, 13-16",
+   "idea": "Pablo mismo cuenta que perseguía con furia a la Iglesia, pero que Dios, que lo había elegido desde el seno de su madre, quiso revelarle a su Hijo para que lo anunciara entre los paganos. La conversión es iniciativa de Dios, y siempre lleva a la misión."
+  },
+  "ver": [
+   "¿Hay en mi trabajo o en mi familia alguien de quien pienso que nunca va a cambiar?",
+   "¿Qué cosas de mi vida pasada todavía me pesan y me hacen sentir que no sirvo para anunciar a Cristo?",
+   "¿Cómo vivo la relación con cristianos de otras iglesias que conozco en Barquisimeto?"
+  ],
+  "juzgar": [
+   "¿Cómo miró Jesús a Saulo, que lo perseguía: con rechazo o con un amor que lo llamaba a algo más?",
+   "¿Qué virtudes están en juego: la humildad para dejarme corregir, la docilidad, el celo apostólico?",
+   "¿Dejo que Jesús me derribe de mis seguridades, o prefiero seguir por mi camino aunque esté equivocado?"
+  ],
+  "actuar": [
+   "Conversión: identificar un hábito o una actitud que Jesús me pide cambiar y dar hoy un primer paso concreto.",
+   "Apostolado: hablarle esta semana de mi fe a una persona alejada de Dios, sin juzgarla, contándole lo que Cristo ha hecho en mí.",
+   "Rezar un Padre Nuestro por la unidad de los cristianos."
+  ],
+  "compartir": "Me impresiona que Pablo, que perseguía a los cristianos, terminara siendo el que más anunció a Jesús. Eso me da esperanza por mí y por gente que quiero que está lejos de Dios. Quiero rezar esta semana por un amigo que se alejó de la Iglesia."
+ }
+}
