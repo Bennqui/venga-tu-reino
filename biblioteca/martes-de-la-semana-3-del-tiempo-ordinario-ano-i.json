@@ -1,0 +1,94 @@
+{
+ "clave": "martes-de-la-semana-3-del-tiempo-ordinario-ano-i",
+ "origen": "2027-01-26",
+ "celebracionOrigen": "San Timoteo y san Tito, obispos",
+ "lecturas": [
+  {
+   "tipo": "Primera lectura",
+   "cita": "2 Timoteo 1, 1-8",
+   "resumen": "Pablo, desde la prisión, da gracias a Dios por la fe sincera de Timoteo, que antes vivieron su abuela Loida y su madre Eunice. Le pide que reavive el don que recibió por la imposición de las manos, porque Dios no nos dio un espíritu de cobardía, sino de fortaleza, de amor y de dominio propio."
+  },
+  {
+   "tipo": "Salmo responsorial",
+   "cita": "Salmo 95(96), 1-2a. 2b-3. 7-8a. 10",
+   "resumen": "Toda la tierra está invitada a cantar un cántico nuevo al Señor y a anunciar día tras día su salvación y sus maravillas a todos los pueblos."
+  },
+  {
+   "tipo": "Evangelio",
+   "cita": "Marcos 3, 31-35",
+   "resumen": "La madre y los parientes de Jesús llegan y lo mandan llamar desde afuera. Jesús mira a los que están sentados a su alrededor y dice que quien cumple la voluntad de Dios es su hermano, su hermana y su madre."
+  }
+ ],
+ "evangelio": {
+  "cita": "Marcos 3, 31-35",
+  "resumen": [
+   "Jesús estaba en una casa rodeado de mucha gente que lo escuchaba sentada a su alrededor. En eso llegaron su madre y sus parientes; se quedaron afuera y mandaron a alguien a llamarlo.",
+   "Le avisaron: tu madre y tus hermanos están afuera y te buscan. Jesús respondió con una pregunta que sorprendió a todos: ¿quién es mi madre y quiénes son mis hermanos?",
+   "Luego miró a los que estaban sentados en círculo a su alrededor y dijo: «Estos son mi madre y mis hermanos». Y explicó que el que cumple la voluntad de Dios, ese es su hermano, su hermana y su madre."
+  ],
+  "contexto": "En el lenguaje de la Biblia, «hermanos» puede significar también primos y parientes cercanos; la Iglesia enseña que María permaneció siempre virgen y que Jesús es su único hijo. Marcos cuenta poco antes (3, 21) que algunos de sus parientes pensaban que Jesús estaba fuera de sí y querían llevárselo. Jesús no desprecia a su familia: muestra que en el Reino de Dios nace una familia nueva, unida no por la sangre sino por la fe y la obediencia al Padre. María es la primera de esa familia, porque fue la que mejor escuchó y cumplió la Palabra de Dios.",
+  "significado": "Jesús abre su casa a todos: cualquiera que haga la voluntad de Dios puede llamarse su hermano o su hermana. Esto no aleja a María, sino que la pone en primer lugar, porque ella dijo: hágase en mí según tu palabra. Hoy la Iglesia celebra a Timoteo y a Tito, dos hombres que no eran parientes de Pablo y que, sin embargo, él llamaba hijos queridos: así es la familia que nace de la fe. La primera lectura muestra además que la fe se transmite en casa, como pasó de Loida a Eunice y de Eunice a Timoteo. Ser de la familia de Jesús no es un título, es una manera de vivir: escuchar al Padre y obedecerle cada día. Por eso el Evangelio nos invita a preguntarnos no solo si estamos cerca de Jesús, sino si estamos haciendo lo que Dios quiere.",
+  "hoy": [
+   "Antes de empezar el día, pregúntale a Dios en una frase qué quiere de ti hoy, y trata de cumplirlo en algo concreto.",
+   "Da gracias por la persona que te enseñó la fe (una abuela, una madre, un amigo) y dile hoy, si puedes, que se lo agradeces.",
+   "Trata como hermano en la fe a alguien de tu parroquia o de tu equipo con quien casi no hablas: salúdalo, pregúntale cómo está o reza por él."
+  ],
+  "pregunta": "¿Qué estoy haciendo hoy para cumplir la voluntad de Dios y no solo para estar cerca de él?",
+  "oracion": "Señor Jesús, gracias por llamarme hermano tuyo y por darme una familia en la fe. Enséñame, como a María, a escuchar la voluntad del Padre y a cumplirla con alegría, y aviva en mí el don que recibí, como Timoteo. Amén.",
+  "sencillo": [
+   "Un día la madre y los parientes de Jesús llegaron a buscarlo mientras él enseñaba a mucha gente.",
+   "Jesús dijo que todos los que hacen lo que Dios quiere son su madre, sus hermanos y sus hermanas.",
+   "Hoy nos dice que podemos ser de su familia si escuchamos a Dios y hacemos lo que él nos pide."
+  ],
+  "preguntaSencilla": "¿Qué cosa buena me pide Dios hoy?"
+ },
+ "misa": {
+  "segunda": false,
+  "gloria": false,
+  "credo": false,
+  "salmo": {
+   "cita": "Salmo 95(96), 1-2a. 2b-3. 7-8a. 10",
+   "respuesta": "Cuenten las maravillas del Señor a todas las naciones."
+  },
+  "evangelioIntro": "Lectura del santo Evangelio según san Marcos",
+  "relato": {
+   "tipo": "Enseñanza",
+   "titulo": "La verdadera familia de Jesús",
+   "resumen": "Hoy no hay parábola: cuando le avisan que su madre y sus parientes lo buscan, Jesús mira a los que lo escuchan y enseña que quien cumple la voluntad de Dios es su hermano, su hermana y su madre.",
+   "ensenanza": "La familia de Jesús la forman los que escuchan al Padre y hacen lo que él quiere; María es la primera de todos."
+  },
+  "homilia": "Mientras escuchas, piensa en quién te transmitió la fe y en qué te está pidiendo hoy el Padre para ser de verdad de la familia de Jesús.",
+  "fieles": "Te rogamos, óyenos."
+ },
+ "encuentro": {
+  "frase": {
+   "texto": "El que cumple la voluntad de Dios, ese es mi hermano, mi hermana y mi madre.",
+   "cita": "Marcos 3, 35"
+  },
+  "luces": [
+   "Jesús abre su familia a todos los que hacen la voluntad de Dios.",
+   "María es la primera de esa familia, porque escuchó y cumplió la Palabra.",
+   "La fe se recibe en casa y se transmite, como de Loida a Eunice y a Timoteo.",
+   "Hay que reavivar el don recibido: Dios nos da espíritu de fortaleza, de amor y de dominio propio."
+  ],
+  "conexion": {
+   "cita": "Lucas 11, 27-28",
+   "idea": "Cuando una mujer alaba a la madre de Jesús, él responde que dichosos son los que escuchan la Palabra de Dios y la cumplen. Es la misma enseñanza de hoy, y María es quien mejor la vivió."
+  },
+  "ver": [
+   "¿Quién me transmitió la fe en mi familia, y la estoy transmitiendo yo a los míos?",
+   "En mi trabajo y con mis amigos, ¿se nota que soy de la familia de Jesús por cómo actúo?",
+   "En mi comunidad de Barquisimeto, ¿trato a los demás católicos como hermanos o como desconocidos?"
+  ],
+  "juzgar": [
+   "¿Cómo ve Jesús a quien lo busca de verdad para hacer lo que Dios quiere?",
+   "¿Qué virtud está en juego: la obediencia a Dios, la fidelidad, la fortaleza para no tener vergüenza de la fe?",
+   "¿En qué decisión concreta me cuesta hoy decir: que se haga tu voluntad y no la mía?"
+  ],
+  "actuar": [
+   "Conversión: cada mañana de esta semana voy a decirle a Dios: ¿qué quieres de mí hoy?, y voy a cumplir una cosa concreta.",
+   "Apostolado: voy a escribir o llamar a la persona que me enseñó la fe para darle gracias, y a invitar a alguien de mi familia a rezar conmigo."
+  ],
+  "compartir": "A mí me llamó la atención que Jesús dice que su familia son los que hacen la voluntad de Dios. Me di cuenta de que a veces estoy cerca de Dios por costumbre, pero no le pregunto qué quiere. Quiero empezar cada día preguntándoselo, como hacía María."
+ }
+}
